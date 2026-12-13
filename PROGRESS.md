@@ -1,10 +1,15 @@
-## Current Gate Status (2026-12-13)
+## Current Gate Status (2026-12-13 — Phase 3 + 3-Agent Adversarial Audit)
 
-- `CONTENTY/scripts/check_repo.py`: **PASS** exit 0 (33 Python + 1 MJS scripts, 0 `.sh`, 0 wikilinks, 0 leak tokens, 20 JSON valid)
+- `CONTENTY/scripts/check_repo.py`: **PASS** exit 0 (34 Python + 1 MJS scripts, 0 `.sh`, 0 wikilinks, 0 leak tokens incl. `sis`, 20 JSON valid)
 - `CONTENTY/scripts/doctor.py --json`: **PASS** exit 0 (`python` 3.12.10, `ffmpeg` 9.1, `ffprobe`, `node` v26.12.1)
-- `sis/scripts/studio_status.py --json`: **PASS** exit 0 (12/12 channels parsed)
-- `sis/.claude/settings.json` hook guard (`stage_gate.py hook-check`): **PASS** exit 2 (blocks unauthorized `channels/*.json` edits)
-- `sis/scripts/factory.py` E2E `pass-test-uk` pilot (`new` -> `data_ok` -> `audio_ok` -> `sample_ok` -> `qc_gate` -> `build_publish_pack` -> `social_qc` -> `yt_title_lint --strict` -> `yt_upload --dry-run` -> `check`): **PASS** exit 0 (`all_gates_passed=True`, `privacy=private`, `notify=False`, `paidPlacement=False`, 4/4 SHA-256 receipts verified)
+- `CONTENTY/scripts/fact_check.py --dry-run`: **PASS** exit 0 (`verdict=DRY_RUN`, `answer=0` preserved, duplicate options & unknown provider fail-closed exit 2)
+- `CONTENTY/scripts/stage_gate.py hook-check`: **PASS** exit 2 (blocks `Edit`, `TargetFile`, `Bash` writes to `channels/*.json`, and `Stop` dirty-tree guard)
+- `sis/scripts/factory.py status --json` & `studio_status.py --json`: **PASS** exit 0 (5 locked channels: `life-in-uk`, `meditasyon`, `pass-test-tx`, `pass-test-uk`, `stoic-discipline`; 12/12 `CHANNEL.md` parsed)
+
+## 2026-12-13 — Phase 3 & 3-Agent Audit Hardening
+
+- **Touched areas**: Added `fact_check.py`, `thumbnail-16x9` (`1280x720`, `<2MB` guard) in `CONTENTY`; added `channels/{life-in-uk,meditasyon}.json` and wired `fact_check.py` + `rendered` stage in `sis/scripts/factory.py`; applied fixes from `Agent`/`Worker`/`Challenger` audit (`publish_adapter.py --channel` propagation, `yt_upload.py` title/date/description sanitization, `fact_check.py` strict `Supported` + multi-provider enforcement, `stage_gate.py` `Bash`/`Stop`/`job_id`/`stage` hardening, `build_publish_pack.py` carousel report & digest invalidation, `render_carousel.mjs` `$`-safe templating, `qc_gate.py` square-shorts rejection, `setup.ps1` `npm --prefix` & `profiles/` sync).
+- **Evidence**: Full regression & red-team suite PASS after final edit; `core/` submodule synced to `CONTENTY` HEAD.
 
 ## 2026-12-13 — Phase 1 & Phase 2: Fail-Closed Harness, Multi-Channel Locks & E2E Pilot Proof
 

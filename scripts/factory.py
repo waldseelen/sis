@@ -84,11 +84,11 @@ def cmd_new(args: argparse.Namespace) -> int:
         return 2
     engine = _engine_scripts()
     date_tag = dt.datetime.now().strftime("%Y-%m-%d")
-    job_id = args.job_id or f"{date_tag}-{args.channel}-{_slugify(args.topic)[:24]}"
+    job_id = _slugify(args.job_id) if args.job_id else f"{date_tag}-{args.channel}-{_slugify(args.topic)[:24]}"
     jobs_base = ROOT / "jobs"
     res = subprocess.run(
         [sys.executable, str(engine / "init_project.py"), job_id, "--channel", str(ch_path), "--base", str(jobs_base)],
-        capture_output=True, text=True, check=False,
+        capture_output=True, text=True, encoding="utf-8", errors="replace", check=False,
     )
     if res.returncode != 0:
         print(res.stderr or res.stdout, file=sys.stderr)
@@ -128,14 +128,18 @@ def cmd_check(args: argparse.Namespace) -> int:
 
     receipts_dir = job_dir / "receipts"
     receipt_files = sorted(receipts_dir.glob("*.json")) if receipts_dir.is_dir() else []
+    cur_stage = str(state.get("current_stage") or "draft")
+    req_idx = STAGE_FLOW.index(cur_stage) if cur_stage in STAGE_FLOW else 0
+    required_stages = [s for s in STAGE_FLOW[1:req_idx + 1] if (receipts_dir / f"{s}.json").is_file() or s == cur_stage]
+    stages_to_check = sorted(set(required_stages) | {rf.stem for rf in receipt_files})
+
     results: dict[str, dict] = {}
-    all_ok = bool(receipt_files)
-    for rf in receipt_files:
-        stage = rf.stem
+    all_ok = bool(stages_to_check)
+    for stage in stages_to_check:
         cmd = [sys.executable, str(engine / "stage_gate.py"), "verify", "--job-dir", str(job_dir), "--stage", stage, "--json"]
         if ch_path and ch_path.is_file():
             cmd.extend(["--channel", str(ch_path)])
-        res = subprocess.run(cmd, capture_output=True, text=True, check=False)
+        res = subprocess.run(cmd, capture_output=True, text=True, encoding="utf-8", errors="replace", check=False)
         try:
             data = json.loads(res.stdout)
         except json.JSONDecodeError:
@@ -161,9 +165,10 @@ def _next_command(job_id: str, channel_id: str, current_stage: str, engine: Path
     jdir = f"jobs/{job_id}"
     ch = f"channels/{channel_id}.json"
     cmds = {
-        "data_ok": f"python {engine / 'stage_gate.py'} record --job-dir {jdir} --stage data_ok --verdict PASS --artifact {jdir}/00-source/questions.json --channel {ch}",
+        "data_ok": f"python {engine / 'fact_check.py'} --input {jdir}/00-source/questions.json --channel {ch} --out-report {jdir}/05-exports/data_ok.json --json",
         "audio_ok": f"python {engine / 'audio_verify.py'} --manifest {jdir}/04-audio/tts/manifest.json --channel {ch} --out-report {jdir}/05-exports/audio_ok.json --json",
         "sample_ok": f"node {engine / 'render_carousel.mjs'} {jdir}/03-graphics/slides.json --format video-16x9 --canary 2 --out {jdir}/03-graphics/canary --json",
+        "rendered": f"python {engine / 'vrender.py'} {jdir}/06-metadata/edit.json {jdir}/05-exports/final.mp4",
         "qc_passed": f"python {engine / 'qc_gate.py'} {jdir}/05-exports/final.mp4 --channel {ch} --out-report {jdir}/05-exports/qc_video.json --json",
         "uploaded_private": f"python {engine / 'yt_upload.py'} --video {jdir}/05-exports/final.mp4 --title \"<TITLE>\" --channel {ch} --dry-run --json",
     }

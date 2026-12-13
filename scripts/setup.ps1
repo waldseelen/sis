@@ -45,6 +45,8 @@ function Link-Antigravity {
   New-Item -ItemType Directory -Path $dest -Force | Out-Null
   Copy-Item (Join-Path $Core "plugins\contenty-studio\plugin.json") $dest -Force
   Copy-Item (Join-Path $Core "plugins\contenty-studio\README.md") $dest -Force
+  Copy-Item (Join-Path $Core "plugins\contenty-studio\mcp_config.template.json") $dest -Force
+  Ensure-JunctionOrCopy -Source (Join-Path $Core "plugins\contenty-studio\profiles") -Dest (Join-Path $dest "profiles")
   Ensure-JunctionOrCopy -Source (Join-Path $Core "plugins\contenty-studio\rules") -Dest (Join-Path $dest "rules")
   Ensure-JunctionOrCopy -Source (Join-Path $Core "skills") -Dest (Join-Path $dest "skills")
   Write-Host "[Antigravity] Eklenti ve core skill'ler baglandi -> $dest"
@@ -74,8 +76,14 @@ switch ($Target) {
   }
 }
 
+if ((Test-Path (Join-Path $Core "package.json")) -and -not (Test-Path (Join-Path $Core "node_modules\playwright")) -and (Get-Command "npm" -ErrorAction SilentlyContinue)) {
+  Write-Host "Node bagimliliklari yukleniyor (npm --prefix core install)..."
+  npm --prefix $Core install --no-audit --no-fund
+}
+
 $DoctorScript = Join-Path $Core "scripts\doctor.py"
 if (Test-Path $DoctorScript) {
   Write-Host "Ortam saglik kontrolu calistiriliyor (doctor.py)..."
   python $DoctorScript
+  if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
 }

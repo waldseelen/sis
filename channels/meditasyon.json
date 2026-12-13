@@ -1,0 +1,46 @@
+{
+  "schema_version": "1.0.0",
+  "channel_id": "meditasyon",
+  "display_name": "Ambient & Deep Sleep Meditation",
+  "lang": "en",
+  "video": {
+    "fps": 30,
+    "width": 1920,
+    "height": 1080,
+    "profile": "youtube"
+  },
+  "audio": {
+    "lufs_min": -19.0,
+    "lufs_max": -17.0,
+    "true_peak_max": -1.0
+  },
+  "tts": {
+    "backend": "kokoro",
+    "voice": "am_onyx",
+    "speed": 0.9
+  },
+  "template_path": "templates/carousel/video-16x9.html",
+  "thumbnail_owner": "html_template",
+  "official_sources": [
+    {
+      "name": "CC0 Ambient Audio Stems & Sleep Sound Library",
+      "url": "https://freesound.org/",
+      "edition_date": "2026-01"
+    }
+  ],
+  "vidiq_rules": [
+    "Title <= 60 chars stating duration (3 Hours / 8 Hours) and mood",
+    "Thumbnail text <= 3 words with calm dark atmospheric contrast",
+    "Long-only channel: never upload Shorts",
+    "Single VSL link only in description; zero external social links",
+    "Schedule private draft 1-2h early at :15 or :45 before sleep peak"
+  ],
+  "youtube": {
+    "category_id": "10",
+    "default_language": "en",
+    "notify_subscribers": false,
+    "made_for_kids": false,
+    "contains_synthetic_media": true,
+    "token_path": ".secrets/meditasyon_token.json"
+  }
+}

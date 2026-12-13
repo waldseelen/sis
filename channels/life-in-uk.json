@@ -1,0 +1,46 @@
+{
+  "schema_version": "1.0.0",
+  "channel_id": "life-in-uk",
+  "display_name": "Life in the UK Test Prep",
+  "lang": "en",
+  "video": {
+    "fps": 30,
+    "width": 1920,
+    "height": 1080,
+    "profile": "youtube"
+  },
+  "audio": {
+    "lufs_min": -16.0,
+    "lufs_max": -14.0,
+    "true_peak_max": -1.0
+  },
+  "tts": {
+    "backend": "kokoro",
+    "voice": "am_onyx",
+    "speed": 1.0
+  },
+  "template_path": "templates/carousel/video-16x9.html",
+  "thumbnail_owner": "html_template",
+  "official_sources": [
+    {
+      "name": "GOV.UK Life in the UK Official Test Guide",
+      "url": "https://www.gov.uk/life-in-the-uk-test",
+      "edition_date": "2026-01"
+    }
+  ],
+  "vidiq_rules": [
+    "Title <= 60 chars with Life in the UK Test keyword in first 40 chars",
+    "Thumbnail text 1-4 words max and never duplicate title words",
+    "First 2 description lines summarize chapters and exact mock exam count",
+    "Include chapters starting at 00:00 with >= 3 sections",
+    "Keep Question N/24 badge consistent on every slide"
+  ],
+  "youtube": {
+    "category_id": "27",
+    "default_language": "en",
+    "notify_subscribers": false,
+    "made_for_kids": false,
+    "contains_synthetic_media": true,
+    "token_path": ".secrets/life-in-uk_token.json"
+  }
+}
