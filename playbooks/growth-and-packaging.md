@@ -1,81 +1,75 @@
-# YouTube Büyüme, Hook, Paketleme ve Yayın Oyun Kitabı
+# İzlenme ve Paketleme Oyun Kitabı
 
-Bu rehber, 0 → 1000+ abone ve kalıcı gelir (evergreen + yüksek retention) için bağlayıcı strateji standartlarını belirler.
+Dört kanalın ortak büyüme rehberi. Kanala özel plan: `channels/<kanal>/IZLENME.md`. Çelişkide sahibinin kuralları (`KURALLAR.md`, `ORTAK_KURALLAR.md`) üstündür.
 
----
-
-## 1. Fikir Seçimi, Niş Harmanlama ve Doğrulama
-
-1. **Kanıtlanmış Fikir Kuralı:** Sıfırdan riskli fikir uydurma; başka dillerde bile olsa son 1 yılda tuttuğu kanıtlanmış fikirleri esas al.
-2. **Niş Daraltma & Harmanlama (Ikigai + Sıfır Rekabet):**
-   - Ana konuyu benzer bir yan nişle harmanla (ör. **Stoacılık + Disiplin + Meditasyon**).
-   - İki alanın en çok izlenen kanallarını ve en popüler videolarını bulup tek kanalda birleştirerek iki kitleyi birden al.
-   - **Evergreen önceliği:** Her zaman aranan, zamansız konular seç (Stoacılık, temel finans, sağlık, uyku/meditasyon).
-   - **Yatay TV & Yaşlı İzleyici Avantajı:** Videolar televizyondan yoğun izlendiği için 16:9 yatay yüksek çözünürlük (mümkünse 4K / keskin 1080p+) ve uzun süreler avantaj sağlar; yaşlı kitle videoları sonuna kadar izleme eğilimindedir.
-3. **Triple-C & Fikir Çiftçiliği:**
-   - Rakip kanalları tara → içerik türlerini kategorize et → en çok izlenen 3–5 formatı çıkar → 3 aylık içerik takvimini ilk videoyu bile çekmeden planla.
-4. **Fikir Eleme Filtresi (4 Soru):**
-   - Bu fikrin izlendiğine dair somut kanıt var mı?
-   - **Google Trends → YouTube Arama** filtresinde gerçek talep ve kitle görünüyor mu?
-   - Mevcut imkânlarla haftada en az 1 video tutarlılığıyla sürdürülebilir mi?
-   - Başlık + kapak + akış tek pakete dönüşebiliyor mu?
-   - En değerli fikir: *Yüksek başarı olasılığı × kısa süre × düşük üretim eforu* (örn. Stoic Discipline).
+**Tek ölçü:** bu iş daha çok insanın videoyu açmasını ya da daha uzun izlemesini sağlıyor mu? Sağlamıyorsa sona kalır.
 
 ---
 
-## 2. Hook, Retention (%92 Hedefi) ve Senaryo Omurgası
+## 1. Önce fikir
+1. Aynı konuda son 1 yılda kanıtlanmış video bulunur: abonesine göre çok izlenen küçük kanal ve alanın en büyük kanalı (`playbooks/competitor-remake.md`).
+2. Ortak yönleri alınır (konu, süre, başlık kalıbı, kapak düzeni, ilk 10 saniye); metin, soru, görsel ve müzik bizimdir.
+3. Her kanalda **tek ana format** uzun süre sürdürülür. İncelenen büyük kanalların ortak yönü: bir formatı yüzlerce kez, her seferinde yeni içerikle yapmaları.
+4. Zamansız konu seçilir; yıl yalnız izleyicinin aradığı yerde (sınav) yazılır.
 
-> **Temel Kural:** İzlenme sayısını belirleyen ana etken kamera veya ağır edit değil, **fikir + kanca + senaryo akışıdır**.
+## 2. Başlık ve kapak (tek paket)
+- Başlık ve kapak, **video yapılmadan önce** yazılır. Güçlü bir paket çıkmıyorsa fikir değişir.
+- Aranan kelime başlığın başında; seri numarası gerekiyorsa sonda (sahibinin kanal kuralı ayrıca bir düzen istiyorsa o uygulanır).
+- Kapak başlığı tekrar etmez, tamamlar. Tek odak, 2-4 büyük kelime, yüksek karşıtlık.
+- **Telefon testi:** kapak 160 piksel genişliğe küçültülür; yazı okunmuyor ya da konu anlaşılmıyorsa yeniden yapılır.
+- Kapağın vaadi videoda vardır. Kaynağı olmayan oran yazılmaz ("%90 kalıyor" gibi).
+- Kontrol: `core/scripts/yt_title_lint.py --title "<BAŞLIK>" --thumb "<KAPAK YAZISI>" --json`
 
-### İlk 2–3 Saniye ve İlk 10 Saniye
-- **3'lü Kanca:** İlk saniyede **işitsel** (vurucu cümle) + **görsel** (merak ettiren sahne/simge) + **yazımsal** (ekranda destek metni) birlikte vurur.
-- **Başlık & Kapak Doğrulaması:** Giriş, thumbnail ve başlığın vaadini anında karşılar; izleyici yanlış yere geldiğini hissetmez.
-- **Basitlik & Duygu:** Bir çocuğun bile anlayacağı netlikte, **"sen"** diliyle ve ilk cümleden duygu tetikleyerek doğrudan konuya gir (**önce aksiyon, sonra bağlam**).
-- Puanlama komutu: `python3 core/scripts/yt_hookscore.py --hook "<ilk cumle>" --json`
+## 3. İlk 30 saniye
+- İlk kare ve ilk cümle, kapak ile başlığın vaadini karşılar. Selamlama, logo girişi ve kanal tanıtımı yok.
+- Sözlü videoda kanca en çok 5 saniye; ses, yazı ve görüntü aynı şeyi söyler. Sonra hemen içerik.
+- Uyku ve müzikte kanca yoktur: ses ve sahne ilk saniyeden tam hâliyle başlar.
+- Kanca puanı: `core/scripts/yt_hookscore.py --hook "<ilk cümle>" --json`
 
-### HPC Sistemi & Açık Döngüler (Open Loops)
-1. **H (Hook):** Merak boşluğu aç, videoyu bitirince ne kazanacağını net söyle, benzersizliği/araştırma emeğini/kanıtı göster.
-2. **P (Progression — Damla Damla Bağlam):**
-   - İzleyiciyi erken ve zamansız ödüllendirme.
-   - Bir soruyu çözerken yeni bir açık döngü aç; ritmi, vurguyu ve tonlamayı canlı tut (tekdüze robotik okuma yapma, sohbet/sinema anlatımı kur).
-   - **4 Parçalı Seri Girişi:** (1) Selamlama → (2) Tek cümleyle serinin/olayın özeti → (3) Güncelleme → (4) İlk hedef (önceki bölümü izlemeyen bile anlasın).
-3. **C (Climax & Son Cümle Köprüsü):**
-   - Vaat edilen esas ödülü videonun sonunda ver ve izleyiciyi tatmin et.
-   - **Son Cümle Köprüsü:** Video biterken yeni bir soru/problem aç ve çözümünün kanalındaki bir sonraki videoda olduğunu vaat et (otomatik sonraki videoya geçiş).
+## 4. Sonuna kadar izletme
+- Açıklamalar kısa: tek cümle, tek neden. Uzayan açıklama izleyiciyi kaçıran ilk şüphelidir.
+- Ekranda aynı görüntü uzun süre donmaz; her hareketin bir anlamı olur.
+- Ortada ilerleme hissi verilir (kaçıncı soru, kaçıncı parça).
+- Son cümle kanaldaki **belirli** bir sonraki videoya bağlanır; bitiş ekranında o video durur.
 
----
+## 5. Yayın
+1. Kapak, başlık, açıklama, bölümler, oynatma listesi, bitiş ekranı ve sabit yorum hazır olmadan yükleme yok.
+2. Önce gizli yükleme; telif ve bildirim kontrolü; sahibinin izlemesi ve onayı; sonra yayın.
+3. Açıklamanın ilk 2 satırı aranan kelimelerle videoyu anlatır. Açıklamada tek yönlendirme bağlantısı olur.
+4. Bölüm adları içeriği söyler ("Giriş" değil), `00:00` ile başlar, en az 3 bölüm.
+5. Etiket için zaman ve kredi harcanmaz; birkaç doğru etiket yeter (YouTube: etiketin keşfe etkisi çok az).
+6. Saat: izleyicinin yoğun olduğu saatten yaklaşık 1 saat önce, `:15` ya da `:45`.
+7. Shorts yalnız Pass Test kanallarında; her biri ilgili uzun videoya bağlanır.
+8. Sıklık: kaliteyi koruyabildiğin, aksatmadığın tempo. YouTube, yüklemeler arası süre ile izlenme artışı arasında ilişki bulmadığını yazar; alışılandan seyrek yükleme ise düşüş nedeni olabilir.
 
-## 3. Thumbnail + Başlık + VSL Paketlemesi
+## 6. Yayından sonra: ne zaman, neye bakılır
 
-### Thumbnail (Küçük Resim) Kuralları
-- **Sadelik:** Karmaşık grafik/logo kalabalığını at. Tek konu + duygu/simge + **3–4 kelimelik** kalın, yüksek kontrastlı metin.
-- **Merak Boşluğu (FOMO):** İzleyicinin bildiği ile bilmediği arasında köprü kur; imkânsız veya çarpıcı görünen bir iddiayı görselleştir.
-- **Renk Uyumu:** Videonun iç renk paletiyle uyumlu olsun (seri bölümlerde mavi/yeşil gibi tutarlı vurgu paletleri).
-- **Tekrar Yasağı:** Başlıkta geçen kelimeleri thumbnail yazısında tekrar etme (`python3 core/scripts/yt_title_lint.py`).
+| Zaman | Bakılan | Karar |
+| :--- | :--- | :--- |
+| 48-72 saat | İlk 30 saniyede kalanlar, düşüşün olduğu saniye | Düşüş nerede ise sonraki videoda orası değişir |
+| Yeterli gösterim gelince | Tıklanma oranı **ve** izlenme süresi birlikte | Tıklanma düşük, izleme iyi: kapak testi. Tıklanma iyi, izleme düşük: vaat ya da giriş sorunu |
+| 2-3 hafta | Aynı kanalın diğer videolarıyla karşılaştırma | İyi giden formatın devamı yapılır; kötü gideni silme, aylar sonra da açılabilir |
 
-### Açıklama, VSL Stratejisi ve SEO
-- **VSL (Virtual Sales Letter) Tek Link Kuralı:** Kanaldaki en ikna edici, abone olmaya ve ürüne/sonraki adıma en çok yönlendiren tek bir "ana video" belirlenir; diğer tüm videoların açıklamasına **yalnızca bu tek link** konur (dış Instagram/X/Facebook linkleri sadece kanal biyografisinde kalır — izleyiciyi YouTube dışına kaçırma).
-- **Altın İlk 2 Satır:** Açıklamanın ilk 2 satırı anahtar kelimelerle videoyu özetlemelidir.
-- **Gerçek Chapter Başlıkları:** "Giriş / Gelişme / Sonuç" değil, o an videoda tam olarak ne anlatıldığını yaz (`00:00` ile başla, >=3 bölüm, >=10 sn — `core/scripts/caption_and_chapters.py`).
-- **Oynatma Listeleri:** Arama motoru gibi konu kümelerine ayır.
-- **Küresel Erişim:** Farklı dillerde `.srt` altyazı ekle (`en`, `es`, `de`, `tr`) ve YouTube Studio'da **otomatik dublajı** aktif et.
+- Yayının ilk saatlerindeki tıklanma oranıyla karar verilmez. YouTube'a göre kanalların yarısı %2-10 arasındadır; sabit eşik yoktur.
+- Sonuç `channels/<kanal>/KAYIT.md` dosyasına yazılır; her videodan **tek** ders çıkarılır.
 
----
+### Kapak ve başlık testi (YouTube "Test & Compare")
+- En çok 3 seçenek, 2 haftaya kadar. Kazananı tıklanma değil **izlenme süresi payı** belirler.
+- Her testte tek şey değişir. Test sürerken başlık ya da kapak elle değiştirilmez, test durur.
+- Bütün kapaklar en az 1280x720 olur. Shorts ve gizli videoda çalışmaz.
+- "Kazanan" çıkmadıysa sonuç kanıt sayılmaz.
 
-## 4. Kanal Sağlığı, Yükleme ve Yayın Sonrası Disiplin
+## 7. vidIQ ile YouTube Studio çelişirse
+1. YouTube politikası.
+2. Sahibinin en son açık kararı.
+3. Kanalın kendi ölçümü: önce kapak testi, sonra yeterli gösterimli istatistik.
+4. YouTube Yardım Merkezi.
+5. Studio'daki sohbet yardımcısı ve vidIQ koçu: ikisi de yalnız **tahmindir**, biri diğerinden üstün değildir. YouTube, sohbet yardımcısının cevaplarının kendi görüşü olmadığını yazar.
 
-- **1000 İzlenme Altı Koruması (Bot Gibi Görünme):**
-  - Sıfır yeni mail ile hemen video atma; hesaptan daha önce izleme, beğeni, yorum yaparak doğal geçmiş oluştur.
-  - Kanal ayarlarını (genel niş anahtar kelimeleri, yükleme varsayılanlarında 3 soru: *ne hakkında, kime yardım, hangi konular*, SEO ağırlıklı uzun Hakkında yazısı, profil & banner) yaptıktan sonra **1–2 gün bekle**.
-- **Yükleme Protokolü:**
-  1. Önce **`private` (gizli)** yükle, 1–2 saat beklet.
-  2. YouTube Studio → Analiz → İzleyicilerin YouTube'da olduğu zamanlar (mor alan) → zirve saatten **~1 saat önce** ve **çeyrek geçe (`:15` veya `:45`)** yayına al.
-- **Yayın Sonrası Yapılmayacaklar:**
-  - Kendi videonu açıp 5–10 sn bakıp çıkma (ilk izleyicilerden biri sensin; retention düşer).
-  - Sonuna kadar izlemeyecek eş/dost/gruba link atma.
-  - 2–3 haftadan önce başlık/thumbnail değiştirme; erken kaos verisine göre video silme (bazı videolar aylar sonra patlar).
-  - Asla izlenme/abone satın alma.
-  - Shorts (`<=59 sn`) ve uzun videoları aynı kanala karıştırma.
-- **Topluluk & Monetizasyon:**
-  - Sabit yoruma tartışma başlatacak soru sabitle; yorum yapanlara samimi yanıt verip karşı soru sor (sesli yanıt özelliği dahil); kötü yorum varsa iyi yorumlara cevap verip üste taşı.
-  - Doğrudan gelir için 4 sütun: **kurslar, koçluk, danışmanlık, dijital ürünler**.
+## 8. Para kazanmayı tehlikeye atma
+- YouTube "özgün olmayan içerik" kuralı, kalıptan çoğaltılmış ve çok az değer katan videoları uygun görmez. Şablon aynı kalabilir; soru, açıklama, sahne, müzik ve kapak her videoda yeni olur.
+- Yapay zekâ ile üretilmiş gerçekçi görüntü ve müzikte YouTube'un bildirim kutusu doldurulur.
+- Para kazanma şartları Studio'nun "Para kazanma" sayfasından kontrol edilir; duyumla plan yapılmaz.
+- İzlenme, abone satın alınmaz; sonuna kadar izlemeyecek kişiye bağlantı atılmaz.
+
+Resmî kaynaklar: [başlık ve kapak ipuçları](https://support.google.com/youtube/answer/12340300), [kapak testi](https://support.google.com/youtube/answer/13861714), [tıklanma oranı](https://support.google.com/youtube/answer/7628154), [izleyici tutma](https://support.google.com/youtube/answer/9314415), [performans soruları](https://support.google.com/youtube/answer/141805), [etiketler](https://support.google.com/youtube/answer/146402), [para kazanma kuralları](https://support.google.com/youtube/answer/1311392), [sohbet yardımcısı](https://support.google.com/youtube/answer/16291691).

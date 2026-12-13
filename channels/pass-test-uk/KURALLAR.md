@@ -9,15 +9,18 @@ Birleşik Krallık ehliyet yazılı sınav soruları ve Life in the UK sınavı 
 - Yalnız resmî, güncel hükümet kitabı (GOV.UK Highway Code / DVSA; Life in the UK resmî kitabı); sürüm ve tarih not edilir.
 - Üretimden önce 5 ücretsiz yapay zekâ teftişi; "yanlış" diyenden kanıt istenir ve kayda alınır. Teftiş bitmeden üretim yok.
 - Aynı soru tekrar edilmez; şık sırasını ya da birkaç kelimeyi değiştirmek yeni soru sayılmaz.
-- Sorular özgündür. Önce konu konu testler, sonra karışık testler; son kalınan yer kaydedilir.
+- Sorular özgündür. Önce konu konu testler, sonra karışık testler; son kalınan yer kaydedilir. İstisna (13.12.2026): Life in the UK'da konu testleri en sona bırakılır.
 
 ## Video yapısı
-- Kanca en fazla 5 saniye, her videoda farklı; uzun giriş konuşması yok.
+- Kanca en fazla 5 saniye, her videoda farklı; heyecanlandırıcı, şok edici ya da meydan okuyucu; uzun giriş konuşması yok.
 - Geri sayım yok. "Pick A, B or C" yok.
-- Yanlış şıklar kırmızıyla çizilir, küçük tabelası gösterilir, kısa ve net açıklanır; doğru cevap en sonda.
+- Yanlış şıklar kırmızıyla çizilir, küçük tabelası gösterilir, kısa ve net açıklanır; doğru cevap en sonda, yeşil tikle gösterilir ve o da kısa, net açıklanır.
 - Ses ile ekrandaki yazı tam senkron.
 - Shorts: tek soru, yaklaşık 35 sn, uzun videoya bağlanır.
-- Videoların içeriği tamamen İngilizce.
+- Videoların içeriği tamamen İngilizce. Ayrıca aynı videonun, İngilizcenin yanında Türkçesi de ekranda görünen bir sürümü yapılır (İngiltere'deki Türk izleyiciler için; 13.12.2026).
+- Referans alınan videolar kayda geçer; aynı bilgi tekrar sorulmaz.
+- Referansta en çok izlenenden başlanır; yalnız mavi kapaklı videolar (diğerleri çok eski).
+- Soru ve doğru cevap aynı bilgiyi korur; kelimeler birebir kullanılmaz.
 
 ## Görsel ve kapak
 - ChatGPT'nin hazırladığı soru şablonu; tabela alanı ve şıklar büyük, açıklama tabelanın altında.
@@ -38,6 +41,11 @@ Birleşik Krallık ehliyet yazılı sınav soruları ve Life in the UK sınavı 
 - Oynatma listeleri ayrı: "UK Driving Theory Test 2026" ve "Life in the UK Test 2026".
 - Life in the UK serileri: British History, Government & Law.
 - Yayın İngiltere akşamı: hafta içi 18:00-20:30, hafta sonu 16:15 (UK saati).
+
+## Life in the UK başlık ve açıklama (13.12.2026)
+- Yıl olarak 2027 yazılır.
+- Kural: referanstakinin aynısı yapılır; yapılamıyorsa en yakını yapılır.
+- Kalan düzen referans kanaldaki gibi (başlıkta EXAM sıra numarası dahil); yukarıdaki "seri numarası yok" kuralının yerine geçer.
 
 ## İrlanda
 - Henüz kural yok.

@@ -2,6 +2,13 @@
 
 Bu çalışma alanı **4 YouTube kanalını** (`pass-test-us`, `pass-test-uk`, `sleep`, `after-dark`) tek elden yöneten otonom yapım fabrikasıdır. Çekirdek motor (`CONTENTY`): varsa `core/scripts/`, yoksa `../CONTENTY/scripts/` kullanılır. Teknik sahibi **Buğra**, operatör **içerik üreticisidir (teknik jargon gösterme)**.
 
+## §0. Birinci Öncelik: Görünürlük ve İzlenme
+- Her kararda önce şu sorulur: bu iş daha çok insanın videoyu açmasını ya da daha uzun izlemesini sağlıyor mu? Sağlamıyorsa sona kalır.
+- Sıra: **yayına yakın videoyu bitir** → kapak ve başlığı güçlendir → yeni video yap → araç ve altyapı. Bitmiş video rafta bekletilmez; eksikleri kapatılıp onaya sunulur.
+- Başlık ve kapak fikri, video yapılmadan önce yazılır (`channels/<kanal>/IZLENME.md`).
+- Yayından sonra ölçüm `channels/<kanal>/KAYIT.md` dosyasına yazılır ve sonraki videoyu değiştirir.
+- Bu öncelik doğruluk teftişini, telif kurallarını ve sahibinin yayın onayını **aşamaz**.
+
 ## §1. Oturum Başlangıcı (1 İş = 1 Temiz Sohbet)
 - Her video işi için yeni sohbet aç; uzun tek sohbette birden fazla video biriktirme.
 - Açılışta **yalnızca** şu 3 küçük dosyayı oku:
@@ -11,6 +18,19 @@ Bu çalışma alanı **4 YouTube kanalını** (`pass-test-us`, `pass-test-uk`, `
 - `logs/events.jsonl` dosyasını oturum başında **asla okuma**; yalnızca olay ekle.
 
 - **Zorunlu (her işte):** `channels/ORTAK_KURALLAR.md` ve aktif kanalın `channels/<kanal>/KURALLAR.md` dosyası okunur. Kanal sahibinin kuralları bu dosyadaki genel varsayılanlarla çelişirse sahibinin kuralı geçerlidir.
+- **İşe göre okunacak ek dosya (hepsini birden okuma):**
+
+| İş | Dosya |
+| :--- | :--- |
+| Fikir, başlık, kapak, yayın planı | `channels/<kanal>/IZLENME.md`, `playbooks/growth-and-packaging.md` |
+| Görüntü ve kapak tasarımı | `channels/<kanal>/TASARIM.md` |
+| Daha önce ne yapıldı, ne tekrar edilmez | `channels/<kanal>/KAYIT.md` |
+| Soru seçimi (Pass Test) | `channels/<kanal>/sorular/README.md` |
+| Uyku hikâyesi / müzik | `channels/sleep/HIKAYE_FORMULU.md`, `channels/after-dark/MUZIK_TARIFI.md` |
+| Rakip inceleme | `playbooks/competitor-remake.md`, `scripts/rakip_analiz.py` |
+| Ses ve müzik aracı | `playbooks/tts-and-music-stack.md` |
+| Üretime başlamadan | `playbooks/uretim-dersleri.md` |
+- `IZLENME.md` ve `TASARIM.md` öneridir; `KURALLAR.md` ile çelişirse `KURALLAR.md` geçerlidir.
 
 ## §2. Operatör Kısa Komutları
 - `DEVAM`: Rapor verme; `state/queue.json` içindeki aktif işin sıradaki aşamasını hemen çalıştır.
@@ -24,8 +44,8 @@ Bu çalışma alanı **4 YouTube kanalını** (`pass-test-us`, `pass-test-uk`, `
 Her aşama `stage_gate.py record` ile SHA-256 fişi (`jobs/<id>/receipts/<stage>.json`) almadan sonraki aşamaya geçemez:
 1. `data_ok`: resmî el kitabı `jobs/<id>/00-source/handbook.pdf` olarak indirilir; `scripts/fact_check_sis.py` soru, şık, cevap ve açıklamayı 5 ayrı teftişçiye denetletir (`--run-gemini`, `--api`, ücretsiz sohbetlerden `--import`). 5'ten az teftişçi = `FAIL`. Teftişçi cevabı asla elle uydurulmaz.
 2. `audio_ok`: Kilitli `channel.tts` sesi + `audio_verify.py`. Azure anahtarı varsa `scripts/tts_azure.py` (resmî ücretsiz katman), yoksa `tts_local.py --allow-unofficial-online` (yalnız taslak).
-3. `sample_ok`: En uzun 2 slayt için `render_carousel.mjs --canary 2` (taşma/font sıfır hata). Pass Test kanallarında onaylı Remotion şablonu (yerelde `../factory/pass_test_sablon_yedek`, depoya girmez) ile en uzun 2 sorudan örnek kare alınır.
-4. `rendered` → `qc_passed`: Tam render + `scripts/qc_sis.py <video> --channel ... --out-report ...` (FPS, çözünürlük, LUFS, 3x2 temas).
+3. `sample_ok`: En uzun 2 slayt için `render_carousel.mjs --canary 2` (taşma/font sıfır hata). Pass Test kanallarında Remotion şablonu (`templates/pass-test/`) ile en uzun 2 sorudan örnek kare alınır.
+4. `rendered` → `qc_passed`: Tam render + `scripts/qc_sis.py <video> --channel ... --out-report ...` (FPS, çözünürlük, LUFS, 3x2 temas). Ardından `scripts/izle_dinle.py` ile yapay zekâ izleyici görüşü alınır; bu görüş sahibinin son izlemesinin yerine geçmez.
 5. `uploaded_private`: `yt_upload.py` / `publish_adapter.py` ile yalnızca **`private`** taslak yükleme.
 
 ## §4. Git / Dur Matrisi & Yapımcı Dili

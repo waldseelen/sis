@@ -18,7 +18,7 @@ Aktif 4 kanal: **`pass-test-us`** · **`pass-test-uk`** · **`sleep`** · **`aft
 
 ## Bilmen Gereken 5 Altın Kural
 1. **Onayın Olmadan Yayınlanmaz:** Hiçbir video senin son onayın olmadan herkese açık (`public`) yapılmaz; her zaman önce **gizli taslak** yüklenir.
-2. **Shorts ve Uzun Videolar Ayrı Kanalda:** Aynı kanala hem kısa (Shorts) hem uzun video atılmaz.
+2. **Kısa Videolar:** Yalnız Pass Test kanallarında yapılır ve her biri uzun videoya bağlanır. Uyku ve müzik kanallarında kısa video yok.
 3. **Sıfır Ucuz Çizim / AI Slop:** Asistan profil, banner ve kapaklarda kendi başına basit çizim yapamaz; her kanalın kendi kilitli renk ve tasarım dilini kullanır.
-4. **Ekstra Ücretli Uygulama Yok:** ElevenLabs, Suno, Udio kullanılmaz; her şey ücretsiz ve telifsiz araçlarla hazırlanır.
+4. **Ekstra Ücretli Uygulama Yok:** Yeni ödeme yapılmaz. Tek istisna After Dark için zaten var olan Suno aboneliğin.
 5. **Giriş Ekranı Çıkarsa:** YouTube/Google giriş ekranı çıkarsa sadece girişi yapıp *"girdim, devam et"* yaz — gerisini asistan tamamlar.

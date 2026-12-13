@@ -41,6 +41,8 @@ Desteklenen ajanlar: **Antigravity**, **Claude Code**, **OpenCode**.
 | `channels/sleep` | Meditasyon, uyku hikâyeleri, ambiyans | `KURALLAR.md` |
 | `channels/after-dark` | R&B uzun playlist | `KURALLAR.md` |
 
+Her kanal klasöründe: `KURALLAR.md` (sahibinin kuralları), `IZLENME.md` (izlenme planı), `TASARIM.md` (görüntü reçetesi), `KAYIT.md` (yapılanlar ve dersler).
+
 Ortak kurallar: `channels/ORTAK_KURALLAR.md`
 
 ---
@@ -49,6 +51,8 @@ Ortak kurallar: `channels/ORTAK_KURALLAR.md`
 - Kurallar ve kapılar: `CLAUDE.md`
 - Mimari ve çekirdek bağı: `ARCHITECTURE.md`
 - Teknik sözleşmeler: `SPEC.md`
-- Strateji & paketleme rehberi: `playbooks/growth-and-packaging.md`
+- İzlenme ve paketleme: `playbooks/growth-and-packaging.md`
+- Tekrar etmeyecek hatalar: `playbooks/uretim-dersleri.md`
+- Soru videosu şablonu: `templates/pass-test/README.md`
 - Rakip analiz & yeniden yazım: `playbooks/competitor-remake.md`
-- Ücretsiz yerel TTS & müzik yığını: `playbooks/tts-and-music-stack.md`
+- Ses ve müzik araçları: `playbooks/tts-and-music-stack.md`

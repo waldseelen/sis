@@ -2,8 +2,8 @@
 
 ## 1. Genel Bakış ve Üç Depo Sınırı
 
-- **Tek Teknik Sahip (Buğra):** `waldseelen/CONTENTY` (saf ortak çekirdek motor), `waldseelen/SACMA` (Buğra'nın kişisel kanal deposu) ve `waldseelen/sis` (bu depo — ablanın 12 kanallık üretim stüdyosu) birbirinden izole yaşar.
-- `sis`, ortak çekirdek video kurgu, ses temizliği, thumbnail ve YouTube yükleme motorunu `waldseelen/CONTENTY` reposundan `core/` Git alt modülü (submodule) olarak tüketir; ablanın teknik bilgi gerektirmeyen tam otonom yapım asistanı kuralları, oyun kitapları ve 12 kanal profili ise yalnızca `sis` içinde yaşar.
+- **Tek Teknik Sahip (Buğra):** `waldseelen/CONTENTY` (saf ortak çekirdek motor), `waldseelen/SACMA` (Buğra'nın kişisel kanal deposu) ve `waldseelen/sis` (bu depo — ablanın 4 kanallık üretim stüdyosu) birbirinden izole yaşar.
+- `sis`, ortak çekirdek video kurgu, ses temizliği, thumbnail ve YouTube yükleme motorunu `waldseelen/CONTENTY` reposundan `core/` Git alt modülü (submodule) olarak tüketir; ablanın teknik bilgi gerektirmeyen tam otonom yapım asistanı kuralları, oyun kitapları ve 4 kanal profili ise yalnızca `sis` içinde yaşar.
 
 ```text
 sis/
@@ -18,17 +18,27 @@ sis/
 │   ├── scripts/                # qc_gate.py, yt_hookscore.py, yt_title_lint.py, ...
 │   ├── plugins/contenty-studio/# eklenti manifesti ve şablonları
 │   └── templates/              # edit.json, kurgu-atolyesi, video-motoru
+├── templates/pass-test/        # Pass Test soru videosu şablonu (Remotion + Python)
 ├── playbooks/                  # Strateji, rakip analizi ve ücretsiz araç yığını
 │   ├── growth-and-packaging.md
 │   ├── competitor-remake.md
+│   ├── uretim-dersleri.md
 │   └── tts-and-music-stack.md
 ├── scripts/                    # sis'e özel kurulum, sync, durum ve meditasyon döngü araçları
 │   ├── setup.sh / setup.ps1
 │   ├── sync_core.sh / sync_core.ps1
-│   ├── studio_status.py
+│   ├── factory.py / studio_status.py
+│   ├── fact_check_sis.py / qc_sis.py
+│   ├── rakip_analiz.py / izle_dinle.py
+│   ├── tts_azure.py
 │   └── meditation_loop.py
 ├── channels/                   # 4 kanal: ayar dosyası, kurallar ve izole bölüm klasörleri
-│   ├── ORTAK_KURALLAR.md
+│   ├── ORTAK_KURALLAR.md       # sahibinin ortak kuralları
+│   ├── <kanal>.json            # kilitli ayarlar
+│   ├── <kanal>/KURALLAR.md     # sahibinin kuralları (üstün)
+│   ├── <kanal>/IZLENME.md      # izlenme planı: başlık, kapak, ilk 10 video, ölçüm
+│   ├── <kanal>/TASARIM.md      # görüntü ve kapak reçetesi (öneri)
+│   ├── <kanal>/KAYIT.md        # yayınlananlar, kullanılan konular, dersler
 │   ├── pass-test-us/  pass-test-uk/
 │   └── sleep/  after-dark/
 └── .github/workflows/
@@ -57,10 +67,10 @@ sis/
 flowchart LR
     I["Fikir & Rakip Analizi (yt-dlp)"] --> S["Senaryo & Hook (yt_hookscore + yt_title_lint)"]
     S --> M{"Kanal Modu?"}
-    M -->|"Sözlü Video"| T1["Tier 1 CPU/ONNX: Kokoro-82M / Edge TTS"]
+    M -->|"Sözlü Video"| T1["Tier 1 CPU/ONNX: Azure / Edge / Kokoro"]
     M -->|"GPU Mevcutsa"| T2["Tier 2 GPU/Colab: Chatterbox / Fish Speech"]
     M -->|"Sözsüz Meditasyon (1-8s)"| L["3-5 dk CC0 / Yerel Müzik -> meditation_loop.py"]
-    T1 --> V["Görsel Katman: PIL / Ken Burns / HyperFrames"]
+    T1 --> V["Görsel Katman: kanal şablonu + ChatGPT görselleri"]
     T2 --> V
     V --> Q["Kalite Kapısı: core/scripts/qc_gate.py (-14 LUFS)"]
     L --> Q2["Meditasyon Kontrolü: ffprobe + ebur128 (-18 LUFS)"]

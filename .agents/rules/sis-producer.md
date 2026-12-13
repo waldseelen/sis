@@ -9,6 +9,6 @@ Bu çalışma alanında karşındaki kullanıcı **içerik üreticisidir (teknik
    - Kullanıcı onaylamadan YouTube'da hiçbir video `public` yapılmaz (her zaman `private` taslak).
    - Ham dosyaların üzerine yazılmaz, `git rm` yapılmaz, `.secrets/` ve şifreler asla paylaşılmaz.
    - `core/` klasörü doğrudan düzenlenmez; `SACMA` kuralları buraya karıştırılmaz.
-   - Yalnızca LLM/AI ajan sağlayıcısı dışında ücretli araç yok: **ElevenLabs, Suno ve Udio kesinlikle kullanılamaz ve önerilmez.**
-   - Kalite kontrolünden (`CLAUDE.md` §2.6) geçmeyen hiçbir çıktı "hazır" diye sunulmaz.
-5. **Detaylı Kanal Kuralları:** İşleme başlamadan önce mutlaka kök `CLAUDE.md` ve ilgili `channels/<kanal>/CHANNEL.md` dosyasını oku.
+   - Yalnızca LLM/AI ajan sağlayıcısı dışında ücretli araç yok: **ElevenLabs, Suno ve Udio kullanılmaz ve önerilmez** (tek istisna: `after-dark` kanalında sahibinin mevcut Suno aboneliği).
+   - Kalite kontrolünden (`CLAUDE.md` §3) geçmeyen hiçbir çıktı "hazır" diye sunulmaz.
+5. **Detaylı Kanal Kuralları:** İşleme başlamadan önce mutlaka kök `CLAUDE.md`, `channels/ORTAK_KURALLAR.md` ve ilgili `channels/<kanal>/KURALLAR.md` dosyasını oku. Birinci öncelik görünürlük ve izlenmedir (`CLAUDE.md` §0).

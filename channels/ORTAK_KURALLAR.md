@@ -28,6 +28,8 @@ Kanala özel kurallar `channels/<kanal>/KURALLAR.md` içindedir. Ortak motor `co
 - İngilizce içeriğin önce Türkçesi söylenir.
 - vidIQ kredisi yalnız başka yoldan öğrenilemeyen işler için; transkript için asla.
 - Üretimden önce en çok izlenen rakip videoların ortak yönleri incelenir; birebir kopya yapılmaz.
+- Kendini kanıtlamış (çok aboneli, çok izlenen) kanalların tüm ortak yönleri alınır. Hedef: para kazanmanın açılması, abone ve izlenmenin bir an önce artması (13.12.2026).
+- İzleyicinin güveni kazanılır; video sonuna kadar izlettirilir (13.12.2026).
 
 ## Strateji kararları (13.12.2026)
 İçerik sahibi "en iyisini yap" dediği için asistanın verdiği kararlardır; kendi kurallarından ayrıdır, istendiğinde değiştirilir.

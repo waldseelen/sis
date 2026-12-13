@@ -1,52 +1,33 @@
-# %100 Ücretsiz ve Yerel Seslendirme, Müzik ve Görsel Motor Yığını
+# Ses, Müzik ve Görüntü Araçları (4 kanal)
 
-Bu doküman **Windows 11 ince kasa NPU'lu ASUS Vivobook** hedef donanımına göre tasarlanmıştır.
-> **Kural:** Yeni laptop hazır olana kadar hiçbir ağır model veya pip paketi otomatik indirilmez; burada yalnızca kullanılacak araç kararları ve iki katmanlı donanım yönlendirmesi kilitlenir.
+İlke: önce ücretsiz ve ticari kullanıma açık araç. Yeni ödeme yok. ElevenLabs ve Udio kullanılmaz; Suno yalnız `after-dark` kanalında sahibinin mevcut aboneliğiyle.
 
----
+## Kanala göre seçim
 
-## 1. Seslendirme (TTS) — Robotik Olmayan Ücretsiz İnsan Sesi
+| Kanal | Anlatım sesi | Müzik | Görüntü |
+| :--- | :--- | :--- | :--- |
+| `pass-test-us` | Andrew (`en-US-AndrewNeural`), sakin sabit hız | Sözsüz, çok hafif, konuşmanın en az 20 dB altında | `templates/pass-test/` |
+| `pass-test-uk` | Sonia (`en-GB-SoniaNeural`), sakin sabit hız | Sözsüz, çok hafif ya da yok | `templates/pass-test/` |
+| `sleep` | Ambiyansta yok; hikâyede sakin erkek ses (Kokoro `am_onyx`) | Özgün piyano ve ambient; yağmur ve hışırtı **sesi** yok | Fotogerçekçi, gerçekten hareketli sahne |
+| `after-dark` | Yok | Vokalli R&B (`channels/after-dark/MUZIK_TARIFI.md`) | Her Vol. için ayrı gece mekânı |
 
-> [!CAUTION] Yasaklı Ücretli / Freemium Araçlar (ElevenLabs Kullanılamaz)
-> Yalnızca LLM/AI ajan sağlayıcısı dışında hiçbir araca bütçe ayrılmaz ve **ElevenLabs kullanılamaz** (ücretsiz planı ticari YouTube monetizasyon hakkı vermez, ücretli abonelik de bütçe dışıdır). Tüm kanallarda yalnızca aşağıdaki %100 ücretsiz açık kaynak yığın kullanılır.
+Geçerli ses ayarı kanal kilidindedir (`channels/<kanal>.json`).
 
-### Katman 1 — CPU / ONNX (İnce Kasa Laptopta Kesin Çalışır — Varsayılan)
-1. **Kokoro-82M (`kokoro-onnx` — Apache-2.0):**
-   - **Neden 1 numara:** İngilizce doğallığı çok yüksek, robotik değil, GPU gerektirmeden CPU'da bile gerçek zamanlıdan hızlı çalışır, ticari kullanımı tamamen serbesttir.
-   - **Kullanılan kanallar:** `#06 Stoic Discipline` (İngilizce), `#01 Ehliyet Pass Test`, `#02 Magnificent Empress`, `#05 Meditasyon` (varsa kısa giriş).
-   - **Üretim sözleşmesi:** `core/skills/audio-and-roughcut/SKILL.md` içindeki `manifest.json` süre sözleşmesiyle sahne bazlı senkronlanır.
-2. **Edge TTS (`edge-tts` Python paketi):**
-   - **Rolü:** Türkçe kanallar (`#03 Finans`, `#04 Sağlık`, `#08`–`#12`) için sıfır GPU yüküyle hızlı neural seslendirme (Kokoro henüz Türkçe desteklemediği için).
+## Anlatım sesi
+1. **Azure resmî ücretsiz katmanı** (`scripts/tts_azure.py`): Andrew ve Sonia için ilk tercih. Uzun videolar bununla yapılır. Anahtarlar `AZURE_SPEECH_KEY` ve `AZURE_SPEECH_REGION`.
+2. **Edge çevrimiçi ses** (`core/scripts/tts_local.py --allow-unofficial-online`): aynı sesler, resmî olmayan bağlantı. Uzun üretimde yarıda kestiği görüldü; yalnız kısa taslak ve Shorts provası.
+3. **Kokoro** (bilgisayarda çalışır, Apache-2.0): uyku hikâyesi ve yedek. Türkçe desteklemez.
 
-### Katman 2 — GPU / Opsiyonel İleri Ses Klonlama (VRAM Yeterliyse veya Ücretsiz Colab)
-3. **Chatterbox (Resemble AI — MIT)** & **Fish Speech (MIT):**
-   - Kısa bir ses örneğinden zero-shot ses klonlama ve vurgu/nefes (`[sigh]`, duraksama) kontrolü sunar.
-   - İnce kasa laptopta GPU VRAM'i sınırlıysa ücretsiz Google Colab üzerinde bölüm sesleri üretilip WAV olarak yerel kurguya alınır.
+Kurallar: klon ses yok; dakikada 120-130 kelime; tek sabit hız; yazı sese göre hizalanır; son karar sahibinin kulağıyla.
 
----
+## Müzik
+1. YouTube Audio Library, Pixabay ve Freesound'da `CC0` olanlar; her parçanın kaynağı ve lisansı işin ses klasöründe kayda geçer.
+2. Bilgisayarda üretim (Stable Audio Open, ACE-Step, MusicGen): kullanmadan önce **o sürümün lisansı ticari kullanım için kontrol edilir**; MusicGen'in hazır modeli ticari kullanıma kapalıdır.
+3. `after-dark`: mevcut Suno aboneliği, ticari hakkı olan indirme; şarkı başına abonelik kanıtı saklanır.
+4. Uzatma: `scripts/meditation_loop.py` parçayı yumuşak geçişle uzatır. Tek bir kısa parçayı saatlerce döndürmek yerine birkaç farklı parça birleştirilir (hem izlenme hem para kazanma için).
 
-## 2. Müzik ve Ambiyans AI — Sözsüz Stoic & Meditasyon
+## Ses seviyesi
+Kanal kilidindeki aralık geçerlidir: Pass Test -16..-14, Cozy Ambience -19..-17, After Dark -15..-13; tepe en çok -1. Yüklemeden önce `scripts/qc_sis.py` ile ölçülür.
 
-> [!CAUTION] Suno & Udio Kullanılamaz
-> Yalnızca LLM/AI ajan sağlayıcısı dışında ücretli abonelik açılmaz; **Suno ve Udio (ücretli veya ücretsiz) kullanılamaz** (ücretsiz planlarda ticari hak platforma aittir ve YouTube Content ID/telif riski doğurur).
-
-### Katman 1 — Sıfır Telif + Düşük Donanım Yükü (Varsayılan)
-1. **YouTube Audio Library + Pixabay / Freesound `CC0` Stem'leri:**
-   - Derin ambient pad, yağmur, şömine, rüzgar ve minimal piyano katmanları yerel olarak birleştirilir (`04-audio/sources.json` lisans kaydıyla).
-2. **8 Saatlik Dikişsiz Döngü Tekniği (`scripts/meditation_loop.py`):**
-   - Hiçbir AI tek seferde 8 saat müzik üretmez. 3–5 dakikalık temiz bir stem üretilir/seçilir; `ffmpeg` `acrossfade` filtresiyle sıfır tıkırtıyla 1–8 saate uzatılır (`-18 LUFS`, `-1.0 dBTP`).
-
-### Katman 2 — Yerel Açık Kaynak Müzik Üretimi (GPU veya Colab)
-3. **Stable Audio Open 1.0:** Sözsüz ambient, drone, sinematik atmosfer ve ses tasarımı için en temiz açık kaynak modellerden biri.
-4. **MusicGen (Meta AudioCraft):** Kısa (30 sn–3 dk) tematik arka plan döngüleri için.
-5. **ACE-Step:** Daha uzun enstrümantal parçalar üretmek için açık kaynak alternatif.
-
----
-
-## 3. Yüzsüz Görsel & Kurgu Motorları (`core/` Üzerinden)
-
-Her kanal formatına göre `core/skills/faceless-and-shorts/SKILL.md` seçicisi uygulanır:
-- **Basit/Hızlı Bilgi & Alıntı (`#01`, `#03`, `#04`, `#06` Mod A):** `PIL + PNG + FFmpeg` (Ken Burns `--zoom in`, sıfır Node yükü) veya `HyperFrames` (HTML/CSS/GSAP).
-- **Sözsüz Meditasyon (`#05`, `#06` Mod B):** Tek yüksek çözünürlüklü statik/hafif nefes alan görsel + `scripts/meditation_loop.py`.
-- **Hikâye / Çizgi Film / Masal (`#08`–`#12`):** `core/skills/video-prompt-builder/SKILL.md` ile sahne akışı + açık kaynak yerel ComfyUI (`FUTURE.md` bölüm 6) veya ücretsiz/CC0 illüstrasyon katmanları.
-- **Altyazı & Zaman Damgası:** Yerel `faster-whisper` (`core/scripts/transcribe.py`, `int8` CPU dostu) + `core/scripts/caption_and_chapters.py`.
+## Görsel
+Kapak, profil ve ana görseller ChatGPT ile üretilir. Kodla çizilmiş görsel kullanılmaz. Altyazı ve zaman damgası: `core/scripts/transcribe.py`, `core/scripts/caption_and_chapters.py`.
