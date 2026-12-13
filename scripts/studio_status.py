@@ -55,7 +55,7 @@ def scan_channels() -> list[dict[str, object]]:
 
 
 def main() -> int:
-    parser = argparse.ArgumentParser(description="Inspect all 12 sis channels.")
+    parser = argparse.ArgumentParser(description="Inspect all 4 sis channels.")
     parser.add_argument("--json", action="store_true", help="Print JSON output")
     args = parser.parse_args()
 

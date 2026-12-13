@@ -34,3 +34,7 @@ jobs/*/02-cut/*
 jobs/*/03-graphics/*
 jobs/*/04-audio/*
 jobs/*/05-exports/*
+
+# Public repo: job files hold local paths, handbook text and reviewer replies
+jobs/
+*.pdf

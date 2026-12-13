@@ -165,13 +165,18 @@ def _next_command(job_id: str, channel_id: str, current_stage: str, engine: Path
     jdir = f"jobs/{job_id}"
     ch = f"channels/{channel_id}.json"
     cmds = {
-        "data_ok": f"python {engine / 'fact_check.py'} --input {jdir}/00-source/questions.json --channel {ch} --out-report {jdir}/05-exports/data_ok.json --json",
+        "data_ok": f"python scripts/fact_check_sis.py --input {jdir}/00-source/questions.json --handbook {jdir}/00-source/handbook.pdf --channel {ch} --run-gemini --out-report {jdir}/05-exports/data_ok.json --json",
         "audio_ok": f"python {engine / 'audio_verify.py'} --manifest {jdir}/04-audio/tts/manifest.json --channel {ch} --out-report {jdir}/05-exports/audio_ok.json --json",
         "sample_ok": f"node {engine / 'render_carousel.mjs'} {jdir}/03-graphics/slides.json --format video-16x9 --canary 2 --out {jdir}/03-graphics/canary --json",
         "rendered": f"python {engine / 'vrender.py'} {jdir}/06-metadata/edit.json {jdir}/05-exports/final.mp4",
-        "qc_passed": f"python {engine / 'qc_gate.py'} {jdir}/05-exports/final.mp4 --channel {ch} --out-report {jdir}/05-exports/qc_video.json --json",
+        "qc_passed": f"python scripts/qc_sis.py {jdir}/05-exports/final.mp4 --channel {ch} --out-report {jdir}/05-exports/qc_video.json --json",
         "uploaded_private": f"python {engine / 'yt_upload.py'} --video {jdir}/05-exports/final.mp4 --title \"<TITLE>\" --channel {ch} --dry-run --json",
     }
+    if channel_id == "pass-test-us":
+        # Approved Remotion template, kept outside the public repo. PT_CONTENT picks the question file.
+        build = "python ../factory/pass_test_sablon_yedek/build_long1.py"
+        cmds["sample_ok"] = f"{build} --skip-render  (PT_CONTENT={jdir}/00-source/content.json, tam yol)"
+        cmds["rendered"] = f"{build}  (PT_CONTENT={jdir}/00-source/content.json, tam yol)"
     return nxt, cmds.get(nxt, f"python scripts/factory.py check --job-id {job_id} --json")
 
 

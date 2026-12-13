@@ -1,6 +1,6 @@
 # sis — Çok Kanallı YouTube Üretim Stüdyosu
 
-`waldseelen/CONTENTY` çekirdek motoru (`core/` submodule) üzerine kurulu, **12 kanallı**, %100 ücretsiz/yerel odaklı tam otonom YouTube üretim stüdyosu.
+`waldseelen/CONTENTY` çekirdek motoru (`core/` submodule) üzerine kurulu, **4 kanallı**, %100 ücretsiz/yerel odaklı tam otonom YouTube üretim stüdyosu.
 
 > **İçerik üreticisiysen (teknik detaylarla uğraşmak istemiyorsan):** Doğrudan **`BASLA.md`** dosyasını aç — tüm hazır istek örnekleri orada. Ajan tüm teknik işleri arka planda kendisi halleder.
 
@@ -34,20 +34,14 @@ Desteklenen ajanlar: **Antigravity**, **Claude Code**, **OpenCode**.
 
 ## Kanal Envanteri (`channels/`)
 
-| # | Klasör | Niş / Odak | Öncelik / Durum |
-| :---: | :--- | :--- | :--- |
-| 01 | `channels/01-ehliyet-pass-test` | Ehliyet Yazılı Sınavları (USA/UK/CA yaşlı sürücüler) | Aktif |
-| 02 | `channels/02-magnificent-empress` | Dişilik, ilişki tavsiyeleri, feminen müzik | Açıldı (henüz yükleme yok) |
-| 03 | `channels/03-finans` | Para yönetimi, yatırım, yüksek RPM finans eğitimi | Planlı |
-| 04 | `channels/04-saglik` | Bilimsel sağlık bilgileri | Planlı |
-| 05 | `channels/05-meditasyon` | Rahatlama, uyku, 1–8 saat sözsüz meditasyon | Planlı |
-| **06** | **`channels/06-stoic-discipline`** | **Stoacılık, disiplin, alışkanlık, sözsüz Stoic meditasyon** | **★ ÖNCELİK 1** |
-| 07 | `channels/07-bagimsiz-muzik` | Bağımsız çok türden müzik | Planlı |
-| 08 | `channels/08-ibretlik-hikayeler` | İbretlik yetişkin hikâyeleri (Sırlar Dünyası tarzı) | Planlı |
-| 09 | `channels/09-cizgi-film` | Çizgi film içerikleri | Planlı |
-| 10 | `channels/10-masal-anlatimi` | Masal anlatımı | Planlı |
-| 11 | `channels/11-hikaye-anlatimi` | Hikâye anlatımı | Planlı |
-| 12 | `channels/12-sesli-kitap` | Sesli kitap | Planlı |
+| Klasör | İçerik | Kurallar |
+| :--- | :--- | :--- |
+| `channels/pass-test-us` | ABD eyalet ehliyet yazılı sınav soruları | `KURALLAR.md` |
+| `channels/pass-test-uk` | UK ehliyet yazılı sınavı ve Life in the UK | `KURALLAR.md` |
+| `channels/sleep` | Meditasyon, uyku hikâyeleri, ambiyans | `KURALLAR.md` |
+| `channels/after-dark` | R&B uzun playlist | `KURALLAR.md` |
+
+Ortak kurallar: `channels/ORTAK_KURALLAR.md`
 
 ---
 

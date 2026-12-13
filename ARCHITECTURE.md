@@ -27,10 +27,10 @@ sis/
 │   ├── sync_core.sh / sync_core.ps1
 │   ├── studio_status.py
 │   └── meditation_loop.py
-├── channels/                   # 12 kanal profili ve izole bölüm klasörleri
-│   ├── 01-ehliyet-pass-test/
-│   ├── ...
-│   └── 12-sesli-kitap/
+├── channels/                   # 4 kanal: ayar dosyası, kurallar ve izole bölüm klasörleri
+│   ├── ORTAK_KURALLAR.md
+│   ├── pass-test-us/  pass-test-uk/
+│   └── sleep/  after-dark/
 └── .github/workflows/
     └── sync-core.yml           # core/ submodule güncelleme otomasyonu
 ```

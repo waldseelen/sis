@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "channel_id": "after-dark",
-  "display_name": "After Dark",
+  "display_name": "After Dark RnB",
   "lang": "en",
   "video": {
     "fps": 30,
@@ -20,7 +20,7 @@
     "speed": 1.0
   },
   "template_path": "templates/carousel/video-16x9.html",
-  "thumbnail_owner": "html_template",
+  "thumbnail_owner": "external",
   "official_sources": [
     {
       "name": "CC0 / Royalty-Free R&B Instrumental Stems & Licensed Tracks",
@@ -29,11 +29,11 @@
     }
   ],
   "vidiq_rules": [
-    "Title <= 60 chars with R&B mood/genre and playlist duration",
-    "Thumbnail text <= 3 words with moody editorial typography and zero title repeats",
-    "Long-only channel: never upload Shorts",
-    "Verify seamless track transitions and zero copyright/Content ID conflicts",
-    "Schedule private draft 1-2h early at :15 or :45 before late-night peak"
+    "Title <= 60 chars with R&B mood and duration or Vol number; no artist names, 'dark r&b mix', 'dark chill r&b' or 'midnight r&b'",
+    "Cover 2-3 large words, never equal to the title",
+    "Long-only, 60+ min (prefer 90+), 1-2s crossfades, no silence, full groove within 15s",
+    "Timestamped tracklist from 00:00; verify licences and zero Content ID conflicts",
+    "Private draft 1-2h early at :15 or :45 before late-night peak"
   ],
   "youtube": {
     "category_id": "10",
@@ -44,21 +44,27 @@
     "token_path": ".secrets/after-dark_token.json"
   },
   "visual_brand": {
-    "primary_hex": "#1F131A",
-    "accent_hex": "#E09F3E",
-    "bg_hex": "#0B080C",
-    "ink_hex": "#F5EFE6",
+    "primary_hex": "#14163A",
+    "accent_hex": "#B79CED",
+    "bg_hex": "#08070C",
+    "ink_hex": "#F2ECFA",
     "display_font": "Playfair Display",
     "body_font": "Inter",
     "monogram": "AD",
-    "image_style": "moody late-night urban R&B editorial photography, rainy city window reflections, warm tungsten bokeh, 35mm film grain aesthetic",
+    "image_style": "photorealistic fashion-editorial night city scene, crescent moon and sound wave motif, purple, night navy, black and lilac palette, natural skin, controlled light",
     "banned_visuals": [
       "no PIL or raw SVG illustrations",
       "no cheap cyberpunk neon pink/cyan slop",
       "no purple gradient",
       "no clipart",
       "no text baked into base image",
-      "no backdrop-filter blur"
+      "no backdrop-filter blur",
+      "no burgundy or red palette",
+      "no plastic skin or faces",
+      "no crown or excessive gold",
+      "no rainy car window",
+      "no equalizer bars",
+      "no static image"
     ]
   }
 }

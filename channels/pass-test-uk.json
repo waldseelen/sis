@@ -15,12 +15,12 @@
     "true_peak_max": -1.0
   },
   "tts": {
-    "backend": "kokoro",
-    "voice": "am_onyx",
-    "speed": 1.0
+    "backend": "edge",
+    "voice": "en-GB-SoniaNeural",
+    "speed": 0.94
   },
   "template_path": "templates/carousel/video-16x9.html",
-  "thumbnail_owner": "html_template",
+  "thumbnail_owner": "external",
   "official_sources": [
     {
       "name": "GOV.UK Official DVSA Theory Test & Highway Code",
@@ -39,11 +39,11 @@
     }
   ],
   "vidiq_rules": [
-    "Title <= 60 chars with UK Theory Test or Life in the UK keyword in first 40 chars",
-    "Thumbnail text 1-4 words max and never duplicate title words",
-    "All questions, options, and short explanations must pass multi-model fact_check.py",
-    "Include chapters starting at 00:00 with >= 3 sections",
-    "Keep Question N/Total badge and difficulty label consistent on every slide"
+    "Title <= 60 chars with UK Theory Test or Life in the UK keyword in first 40 chars; cover text 1-4 large words, never equal to the title",
+    "Questions, options and explanations pass 5 free AI reviewers (scripts/fact_check_sis.py); never repeat a question",
+    "Hook max 5 seconds then question 1; no countdown; no 'Pick A, B or C'",
+    "Wrong options struck through in red with a short reason, correct answer last; Question N/Total badge throughout",
+    "Include chapters starting at 00:00 with >= 3 sections"
   ],
   "youtube": {
     "category_id": "27",
@@ -61,14 +61,16 @@
     "display_font": "Oswald",
     "body_font": "Inter",
     "monogram": "UK",
-    "image_style": "crisp British motorway, official UK road sign, or historic UK documentary photography, deep navy and amber contrast, clean negative space on left",
+    "image_style": "photorealistic British road scene, Union Jack in a corner, neatly arranged official UK traffic signs, deep navy and amber contrast, clean space for large text",
     "banned_visuals": [
       "no PIL or raw SVG illustrations",
       "no neon glow",
       "no purple gradient",
       "no clipart or cartoon cars",
       "no text baked into base image",
-      "no backdrop-filter blur"
+      "no backdrop-filter blur",
+      "no static image",
+      "no plain whiteboard look"
     ]
   }
 }

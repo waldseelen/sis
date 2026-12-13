@@ -10,6 +10,8 @@ Bu çalışma alanı **4 YouTube kanalını** (`pass-test-us`, `pass-test-uk`, `
   3. Aktif iş durumu `jobs/<job_id>/state.json` (varsa)
 - `logs/events.jsonl` dosyasını oturum başında **asla okuma**; yalnızca olay ekle.
 
+- **Zorunlu (her işte):** `channels/ORTAK_KURALLAR.md` ve aktif kanalın `channels/<kanal>/KURALLAR.md` dosyası okunur. Kanal sahibinin kuralları bu dosyadaki genel varsayılanlarla çelişirse sahibinin kuralı geçerlidir.
+
 ## §2. Operatör Kısa Komutları
 - `DEVAM`: Rapor verme; `state/queue.json` içindeki aktif işin sıradaki aşamasını hemen çalıştır.
 - `YENI <kanal> <konu>`: `init_project.py --channel channels/<kanal>.json` ile iş aç, `data_ok` kapısını geç ve dur.
@@ -20,10 +22,10 @@ Bu çalışma alanı **4 YouTube kanalını** (`pass-test-us`, `pass-test-uk`, `
 
 ## §3. Önce Kapı, Sonra Render (Fail-Closed Sıra)
 Her aşama `stage_gate.py record` ile SHA-256 fişi (`jobs/<id>/receipts/<stage>.json`) almadan sonraki aşamaya geçemez:
-1. `data_ok`: `channel.official_sources` ile güncel resmî kaynak doğrulaması.
-2. `audio_ok`: Kilitli `channel.tts` ile ses + `audio_verify.py` (LUFS + Whisper telaffuz farkı).
-3. `sample_ok`: En uzun 2 slayt için `render_carousel.mjs --canary 2` (taşma/font sıfır hata).
-4. `rendered` → `qc_passed`: Tam render + `qc_gate.py --channel ... --out-report ...` (FPS, çözünürlük, LUFS, 3x2 temas).
+1. `data_ok`: resmî el kitabı `jobs/<id>/00-source/handbook.pdf` olarak indirilir; `scripts/fact_check_sis.py` soru, şık, cevap ve açıklamayı 5 ayrı teftişçiye denetletir (`--run-gemini`, `--api`, ücretsiz sohbetlerden `--import`). 5'ten az teftişçi = `FAIL`. Teftişçi cevabı asla elle uydurulmaz.
+2. `audio_ok`: Kilitli `channel.tts` sesi + `audio_verify.py`. Azure anahtarı varsa `scripts/tts_azure.py` (resmî ücretsiz katman), yoksa `tts_local.py --allow-unofficial-online` (yalnız taslak).
+3. `sample_ok`: En uzun 2 slayt için `render_carousel.mjs --canary 2` (taşma/font sıfır hata). Pass Test kanallarında onaylı Remotion şablonu (yerelde `../factory/pass_test_sablon_yedek`, depoya girmez) ile en uzun 2 sorudan örnek kare alınır.
+4. `rendered` → `qc_passed`: Tam render + `scripts/qc_sis.py <video> --channel ... --out-report ...` (FPS, çözünürlük, LUFS, 3x2 temas).
 5. `uploaded_private`: `yt_upload.py` / `publish_adapter.py` ile yalnızca **`private`** taslak yükleme.
 
 ## §4. Git / Dur Matrisi & Yapımcı Dili
@@ -37,6 +39,6 @@ Her aşama `stage_gate.py record` ile SHA-256 fişi (`jobs/<id>/receipts/<stage>
 
 ## §5. Kesin Yasaklar ve Kanal Koruması
 - **Bulut Sandbox & Chrome Hack Yasağı:** `/home/claude` içine kalıcı betik yazma; YouTube yüklemelerinde Chrome DOM hack / parçalama kullanma (`yt_upload.py` kullan).
-- **Kilit & Kural İhlali Yasağı:** `KILITLE` komutu olmadan `channels/*.json` değiştirme; ücretli ses/müzik (**ElevenLabs, Suno, Udio**) kullanma veya önerme; `core/` dosyalarını düzenleme; `git rm` ve `SACMA` karışımı yasak.
-- **Yalancı Doğrulama & AI Slop Görsel Yasağı:** Çalıştırmadığın kontrole "tamam" deme; her `PASS` iddiası fiş dosyasına dayanmalıdır. Python PIL veya ham SVG ile profil/banner/kapak çizmek **kesinlikle yasaktır**; taban görsel `gen_image.py` ile metinsiz üretilir, yazı kompozisyonu `render_brand_kit.mjs` ile `channel.visual_brand` kilidine göre basılır. `channel.thumbnail_owner` dış araç ise kapağı kendin çizme.
-- **Kanal Disiplini:** Aynı kanala hem Shorts hem uzun atılmaz. Açıklamada tek VSL linki, başlık ≠ kapak kelimeleri, yayın `:15`/`:45` önerisi korunur. Araç 30 sn'den uzun takılırsa 2 satırda bildir.
+- **Kilit & Kural İhlali Yasağı:** `KILITLE` komutu olmadan `channels/*.json` değiştirme; ücretli ses/müzik (**ElevenLabs, Suno, Udio**) kullanma veya önerme (tek istisna: `after-dark` kanalında sahibinin mevcut Suno aboneliği; ticari hakkı olan indirme, yeni ödeme yok); `core/` dosyalarını düzenleme; `git rm` ve `SACMA` karışımı yasak.
+- **Yalancı Doğrulama & AI Slop Görsel Yasağı:** Çalıştırmadığın kontrole "tamam" deme; her `PASS` iddiası fiş dosyasına dayanmalıdır. Python PIL veya ham SVG ile profil/banner/kapak çizmek **kesinlikle yasaktır**; kapak, profil ve ana görseller ChatGPT ile üretilir (`gen_image.py` kullanılmaz: çağırdığı model kapatıldı); yazı ve slayt düzeni `channel.visual_brand` kilidine göre kanal şablonuyla basılır. `channel.thumbnail_owner` dış araç ise kapağı kendin çizme.
+- **Kanal Disiplini:** Aynı kanala hem Shorts hem uzun atılmaz; tek istisna Pass Test kanalları (uzun videoya bağlı Shorts). Açıklamada tek VSL linki, başlık ≠ kapak kelimeleri, yayın `:15`/`:45` önerisi korunur. Araç 30 sn'den uzun takılırsa 2 satırda bildir.
