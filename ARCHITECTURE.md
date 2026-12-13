@@ -69,7 +69,7 @@ flowchart LR
     S --> M{"Kanal Modu?"}
     M -->|"Sözlü Video"| T1["Tier 1 CPU/ONNX: Azure / Edge / Kokoro"]
     M -->|"GPU Mevcutsa"| T2["Tier 2 GPU/Colab: Chatterbox / Fish Speech"]
-    M -->|"Sözsüz Meditasyon (1-8s)"| L["3-5 dk CC0 / Yerel Müzik -> meditation_loop.py"]
+    M -->|"Sözsüz Meditasyon (1-8s)"| L["Birden çok özgün/CC0 parça -> meditation_loop.py"]
     T1 --> V["Görsel Katman: kanal şablonu + ChatGPT görselleri"]
     T2 --> V
     V --> Q["Kalite Kapısı: core/scripts/qc_gate.py (-14 LUFS)"]

@@ -1,0 +1,1209 @@
+[
+  {
+    "id": "us-lp01",
+    "state": "US",
+    "topic": "Regulatory sign",
+    "question": "What does this sign mean?",
+    "options": [
+      "Pass with care",
+      "Do not pass",
+      "No right turn"
+    ],
+    "answer_index": 2,
+    "explanation": "The picture in the red circle shows what you cannot do.",
+    "wrong_reasons": {
+      "0": "That is the pass with care sign.",
+      "1": "That is the do not pass sign."
+    },
+    "sign": "R3-1 | no_right_turn",
+    "option_signs": [
+      "R4-2 | pass_with_care",
+      "R4-1 | do_not_pass",
+      "R3-1 | no_right_turn"
+    ],
+    "source": "FHWA MUTCD 11th Edition, R3-1, Chapter 2b PDF page 26",
+    "review_status": "seen_by_3_of_5_text_only",
+    "used_in": [
+      "34 Road Signs You MUST Know to Pass (cvEwW7OrK0E, yayında; kaynak dosyadan çıkarım)",
+      "30 işaret videosu (üretildi, yayınlanmadı)"
+    ]
+  },
+  {
+    "id": "us-lp04",
+    "state": "US",
+    "topic": "Regulatory sign",
+    "question": "What does this sign mean?",
+    "options": [
+      "Left lane must turn left",
+      "No pedestrian crossing",
+      "Trucks are not allowed"
+    ],
+    "answer_index": 1,
+    "explanation": "Pedestrians must not cross the road at this location.",
+    "wrong_reasons": {
+      "0": "That is the left lane must turn left sign.",
+      "2": "That is the no truck sign."
+    },
+    "sign": "R9-3 | no_ped_crossing",
+    "option_signs": [
+      "R3-7 | lane_turn_left",
+      "R9-3 | no_ped_crossing",
+      "R5-2 | no_trucks"
+    ],
+    "source": "FHWA MUTCD 11th Edition, R9-3, Chapter 2b PDF page 43",
+    "review_status": "seen_by_3_of_5_text_only",
+    "used_in": [
+      "34 Road Signs You MUST Know to Pass (cvEwW7OrK0E, yayında; kaynak dosyadan çıkarım)",
+      "30 işaret videosu (üretildi, yayınlanmadı)"
+    ]
+  },
+  {
+    "id": "us-lp06",
+    "state": "US",
+    "topic": "Warning sign",
+    "question": "What does this sign mean?",
+    "options": [
+      "Suggested safe speed 35 miles per hour",
+      "Divided highway ahead",
+      "T intersection ahead"
+    ],
+    "answer_index": 2,
+    "explanation": "The road ends at a T intersection, so you must turn left or right.",
+    "wrong_reasons": {
+      "0": "That is the advisory speed plaque.",
+      "1": "That is the divided highway sign."
+    },
+    "sign": "W2-4 | t_intersection",
+    "option_signs": [
+      "W13-1P | advisory_35",
+      "W6-1 | divided_highway",
+      "W2-4 | t_intersection"
+    ],
+    "source": "FHWA MUTCD 11th Edition, W2-4, Chapter 2c PDF page 35",
+    "review_status": "seen_by_3_of_5_text_only",
+    "used_in": [
+      "34 Road Signs You MUST Know to Pass (cvEwW7OrK0E, yayında; kaynak dosyadan çıkarım)",
+      "30 işaret videosu (üretildi, yayınlanmadı)"
+    ]
+  },
+  {
+    "id": "us-lp07",
+    "state": "US",
+    "topic": "Warning sign",
+    "question": "What does this sign mean?",
+    "options": [
+      "Deer may cross the road",
+      "Cross road ahead",
+      "Railroad crossing ahead"
+    ],
+    "answer_index": 2,
+    "explanation": "Look. Listen. Slow down and prepare to stop.",
+    "wrong_reasons": {
+      "0": "That is the deer crossing sign.",
+      "1": "That is the cross road sign."
+    },
+    "sign": "W10-1 | railroad",
+    "option_signs": [
+      "W11-3 | deer",
+      "W2-1 | cross_road",
+      "W10-1 | railroad"
+    ],
+    "source": "FHWA MUTCD 11th Edition, W10-1, part8 PDF page 16",
+    "review_status": "seen_by_3_of_5_text_only",
+    "used_in": [
+      "34 Road Signs You MUST Know to Pass (cvEwW7OrK0E, yayında; kaynak dosyadan çıkarım)",
+      "30 işaret videosu (üretildi, yayınlanmadı)"
+    ]
+  },
+  {
+    "id": "us-lp08",
+    "state": "US",
+    "topic": "Warning sign",
+    "question": "What does this sign mean?",
+    "options": [
+      "Right turn ahead",
+      "Bump",
+      "Added lane"
+    ],
+    "answer_index": 0,
+    "explanation": "The road turns to the right. Slow down before the turn.",
+    "wrong_reasons": {
+      "1": "That is the bump sign.",
+      "2": "That is the added lane sign."
+    },
+    "sign": "W1-1R | right_turn_ahead",
+    "option_signs": [
+      "W1-1R | right_turn_ahead",
+      "W8-1 | bump",
+      "W4-3 | added_lane"
+    ],
+    "source": "FHWA MUTCD 11th Edition, W1-1R, Chapter 2c PDF page 9",
+    "review_status": "seen_by_3_of_5_text_only",
+    "used_in": [
+      "34 Road Signs You MUST Know to Pass (cvEwW7OrK0E, yayında; kaynak dosyadan çıkarım)",
+      "30 işaret videosu (üretildi, yayınlanmadı)"
+    ]
+  },
+  {
+    "id": "us-lp09",
+    "state": "US",
+    "topic": "Regulatory sign",
+    "question": "What does this sign mean?",
+    "options": [
+      "No parking any time",
+      "No left turn",
+      "Wrong way"
+    ],
+    "answer_index": 2,
+    "explanation": "When it is safe, back out or turn around.",
+    "wrong_reasons": {
+      "0": "That is the no parking any time sign.",
+      "1": "That is the no left turn sign."
+    },
+    "sign": "R5-1a | wrong_way",
+    "option_signs": [
+      "R7-1 | no_parking",
+      "R3-2 | no_left_turn",
+      "R5-1a | wrong_way"
+    ],
+    "source": "FHWA MUTCD 11th Edition, R5-1a, Chapter 2b PDF page 45",
+    "review_status": "seen_by_3_of_5_text_only",
+    "used_in": [
+      "34 Road Signs You MUST Know to Pass (cvEwW7OrK0E, yayında; kaynak dosyadan çıkarım)",
+      "30 işaret videosu (üretildi, yayınlanmadı)"
+    ]
+  },
+  {
+    "id": "us-lp10",
+    "state": "US",
+    "topic": "School sign",
+    "question": "What does this sign mean?",
+    "options": [
+      "Divided highway ends",
+      "Railroad crossing ahead",
+      "School zone"
+    ],
+    "answer_index": 2,
+    "explanation": "You are near a school. Slow down and watch for children.",
+    "wrong_reasons": {
+      "0": "That is the divided highway ends sign.",
+      "1": "That is the railroad crossing sign."
+    },
+    "sign": "S1-1 | school_zone",
+    "option_signs": [
+      "W6-2 | divided_highway_ends",
+      "W10-1 | railroad",
+      "S1-1 | school_zone"
+    ],
+    "source": "FHWA MUTCD 11th Edition, S1-1, part7r1 PDF page 5",
+    "review_status": "seen_by_3_of_5_text_only",
+    "used_in": [
+      "34 Road Signs You MUST Know to Pass (cvEwW7OrK0E, yayında; kaynak dosyadan çıkarım)",
+      "30 işaret videosu (üretildi, yayınlanmadı)"
+    ]
+  },
+  {
+    "id": "us-lp11",
+    "state": "US",
+    "topic": "Regulatory sign",
+    "question": "What does this sign mean?",
+    "options": [
+      "Keep right of the obstruction",
+      "No parking here",
+      "No pedestrian crossing"
+    ],
+    "answer_index": 1,
+    "explanation": "A red circle with a red line through it shows what you cannot do.",
+    "wrong_reasons": {
+      "0": "That is the keep right sign.",
+      "2": "That is the no pedestrian crossing sign."
+    },
+    "sign": "R8-3 | no_parking_here",
+    "option_signs": [
+      "R4-7 | keep_right_obstruction",
+      "R8-3 | no_parking_here",
+      "R9-3 | no_ped_crossing"
+    ],
+    "source": "FHWA MUTCD 11th Edition, R8-3, Chapter 2b PDF page 60",
+    "review_status": "seen_by_3_of_5_text_only",
+    "used_in": [
+      "34 Road Signs You MUST Know to Pass (cvEwW7OrK0E, yayında; kaynak dosyadan çıkarım)",
+      "30 işaret videosu (üretildi, yayınlanmadı)"
+    ]
+  },
+  {
+    "id": "us-lp12",
+    "state": "US",
+    "topic": "Regulatory sign",
+    "question": "What does this sign mean?",
+    "options": [
+      "Slow down and be ready to stop",
+      "Come to a full stop",
+      "Weight limit"
+    ],
+    "answer_index": 0,
+    "explanation": "Let any vehicle, bicyclist or pedestrian pass before you go.",
+    "wrong_reasons": {
+      "1": "That is the stop sign.",
+      "2": "That is the weight limit sign."
+    },
+    "sign": "R1-2 | yield",
+    "option_signs": [
+      "R1-2 | yield",
+      "R1-1 | stop",
+      "R12-1 | weight_limit_10t"
+    ],
+    "source": "FHWA MUTCD 11th Edition, R1-2, Chapter 2b PDF page 10",
+    "review_status": "seen_by_3_of_5_text_only",
+    "used_in": [
+      "34 Road Signs You MUST Know to Pass (cvEwW7OrK0E, yayında; kaynak dosyadan çıkarım)",
+      "30 işaret videosu (üretildi, yayınlanmadı)"
+    ]
+  },
+  {
+    "id": "us-lp13",
+    "state": "US",
+    "topic": "Regulatory sign",
+    "question": "What does this sign mean?",
+    "options": [
+      "Railroad crossing",
+      "One way traffic",
+      "Slower traffic keep right"
+    ],
+    "answer_index": 1,
+    "explanation": "Traffic on this road moves only in the direction of the arrow.",
+    "wrong_reasons": {
+      "0": "That is the railroad crossing sign.",
+      "2": "That is the slower traffic keep right sign."
+    },
+    "sign": "R6-1 | one_way",
+    "option_signs": [
+      "W10-1 | railroad",
+      "R6-1 | one_way",
+      "R4-3 | slower_keep_right"
+    ],
+    "source": "FHWA MUTCD 11th Edition, R6-1",
+    "review_status": "seen_by_3_of_5_text_only",
+    "used_in": [
+      "34 Road Signs You MUST Know to Pass (cvEwW7OrK0E, yayında; kaynak dosyadan çıkarım)",
+      "30 işaret videosu (üretildi, yayınlanmadı)"
+    ]
+  },
+  {
+    "id": "us-lp15",
+    "state": "US",
+    "topic": "Warning sign",
+    "question": "What does this sign mean?",
+    "options": [
+      "Narrow bridge ahead",
+      "Dead end",
+      "Deer may cross the road"
+    ],
+    "answer_index": 0,
+    "explanation": "The bridge is narrow. Slow down.",
+    "wrong_reasons": {
+      "1": "That is the dead end sign.",
+      "2": "That is the deer crossing sign."
+    },
+    "sign": "W5-2 | narrow_bridge",
+    "option_signs": [
+      "W5-2 | narrow_bridge",
+      "W14-1 | dead_end",
+      "W11-3 | deer"
+    ],
+    "source": "FHWA MUTCD 11th Edition, W5-2, Chapter 2c PDF page 25",
+    "review_status": "seen_by_3_of_5_text_only",
+    "used_in": [
+      "34 Road Signs You MUST Know to Pass (cvEwW7OrK0E, yayında; kaynak dosyadan çıkarım)",
+      "30 işaret videosu (üretildi, yayınlanmadı)"
+    ]
+  },
+  {
+    "id": "us-lp16",
+    "state": "US",
+    "topic": "Warning sign",
+    "question": "What does this sign mean?",
+    "options": [
+      "Horses or riders may cross ahead",
+      "Pavement ends",
+      "Y intersection ahead"
+    ],
+    "answer_index": 0,
+    "explanation": "Slow down and give them space.",
+    "wrong_reasons": {
+      "1": "That is the pavement ends sign.",
+      "2": "That is the Y intersection sign."
+    },
+    "sign": "W11-7 | horses",
+    "option_signs": [
+      "W11-7 | horses",
+      "W8-3 | pavement_ends",
+      "W2-5 | y_intersection"
+    ],
+    "source": "FHWA MUTCD 11th Edition, W11-7, Chapter 2c PDF page 49",
+    "review_status": "seen_by_3_of_5_text_only",
+    "used_in": [
+      "34 Road Signs You MUST Know to Pass (cvEwW7OrK0E, yayında; kaynak dosyadan çıkarım)",
+      "30 işaret videosu (üretildi, yayınlanmadı)"
+    ]
+  },
+  {
+    "id": "us-lp17",
+    "state": "US",
+    "topic": "Regulatory sign",
+    "question": "What does this sign mean?",
+    "options": [
+      "Do not enter",
+      "Weight limit",
+      "Trucks are not allowed"
+    ],
+    "answer_index": 2,
+    "explanation": "Trucks may not use this road.",
+    "wrong_reasons": {
+      "0": "That is the do not enter sign.",
+      "1": "That is the weight limit sign."
+    },
+    "sign": "R5-2 | no_trucks",
+    "option_signs": [
+      "R5-1 | do_not_enter",
+      "R12-1 | weight_limit_10t",
+      "R5-2 | no_trucks"
+    ],
+    "source": "FHWA MUTCD 11th Edition, R5-2, Chapter 2b PDF page 43",
+    "review_status": "seen_by_3_of_5_text_only",
+    "used_in": [
+      "34 Road Signs You MUST Know to Pass (cvEwW7OrK0E, yayında; kaynak dosyadan çıkarım)",
+      "30 işaret videosu (üretildi, yayınlanmadı)"
+    ]
+  },
+  {
+    "id": "us-lp18",
+    "state": "US",
+    "topic": "Warning sign",
+    "question": "What does this sign mean?",
+    "options": [
+      "Hill ahead",
+      "Slippery when wet",
+      "Right turn ahead"
+    ],
+    "answer_index": 0,
+    "explanation": "Slow down on the hill.",
+    "wrong_reasons": {
+      "1": "That is the slippery when wet sign.",
+      "2": "That is the right turn sign."
+    },
+    "sign": "W7-1 | hill",
+    "option_signs": [
+      "W7-1 | hill",
+      "W8-5 | slippery",
+      "W1-1R | right_turn_ahead"
+    ],
+    "source": "FHWA MUTCD 11th Edition, W7-1, Chapter 2c PDF page 23",
+    "review_status": "seen_by_3_of_5_text_only",
+    "used_in": [
+      "34 Road Signs You MUST Know to Pass (cvEwW7OrK0E, yayında; kaynak dosyadan çıkarım)",
+      "30 işaret videosu (üretildi, yayınlanmadı)"
+    ]
+  },
+  {
+    "id": "us-lp19",
+    "state": "US",
+    "topic": "Warning sign",
+    "question": "What does this sign mean?",
+    "options": [
+      "Deer may cross the road",
+      "Divided highway ahead",
+      "Lane ends"
+    ],
+    "answer_index": 2,
+    "explanation": "The left lane ends. If you are in that lane, merge right when it is safe.",
+    "wrong_reasons": {
+      "0": "That is the deer crossing sign.",
+      "1": "That is the divided highway sign."
+    },
+    "sign": "W4-2L | lane_ends_left",
+    "option_signs": [
+      "W11-3 | deer",
+      "W6-1 | divided_highway",
+      "W4-2L | lane_ends_left"
+    ],
+    "source": "FHWA MUTCD 11th Edition, W4-2L, Chapter 2c PDF page 38",
+    "review_status": "seen_by_3_of_5_text_only",
+    "used_in": [
+      "34 Road Signs You MUST Know to Pass (cvEwW7OrK0E, yayında; kaynak dosyadan çıkarım)",
+      "30 işaret videosu (üretildi, yayınlanmadı)"
+    ]
+  },
+  {
+    "id": "us-lp20",
+    "state": "US",
+    "topic": "Warning sign",
+    "question": "What does this sign mean?",
+    "options": [
+      "Right turn ahead",
+      "Right lane ends",
+      "Low shoulder ahead"
+    ],
+    "answer_index": 2,
+    "explanation": "The road edge is lower than the pavement.",
+    "wrong_reasons": {
+      "0": "That is the right turn sign.",
+      "1": "That is the right lane ends sign."
+    },
+    "sign": "W8-9 | low_shoulder",
+    "option_signs": [
+      "W1-1R | right_turn_ahead",
+      "W4-2R | right_lane_ends",
+      "W8-9 | low_shoulder"
+    ],
+    "source": "FHWA MUTCD 11th Edition, W8-9, Chapter 2c PDF page 30",
+    "review_status": "seen_by_3_of_5_text_only",
+    "used_in": [
+      "34 Road Signs You MUST Know to Pass (cvEwW7OrK0E, yayında; kaynak dosyadan çıkarım)",
+      "30 işaret videosu (üretildi, yayınlanmadı)"
+    ]
+  },
+  {
+    "id": "us-lp21",
+    "state": "US",
+    "topic": "Warning sign",
+    "question": "What does this sign mean?",
+    "options": [
+      "One lane bridge ahead",
+      "Advisory exit speed 25 mph",
+      "No outlet"
+    ],
+    "answer_index": 0,
+    "explanation": "The bridge has only one lane. Watch for oncoming traffic.",
+    "wrong_reasons": {
+      "1": "That is the advisory exit speed sign.",
+      "2": "That is the no outlet sign."
+    },
+    "sign": "W5-3 | one_lane_bridge",
+    "option_signs": [
+      "W5-3 | one_lane_bridge",
+      "W13-2 | exit_speed_25",
+      "W14-2 | no_outlet"
+    ],
+    "source": "FHWA MUTCD 11th Edition, W5-3, Chapter 2c PDF page 25",
+    "review_status": "seen_by_3_of_5_text_only",
+    "used_in": [
+      "34 Road Signs You MUST Know to Pass (cvEwW7OrK0E, yayında; kaynak dosyadan çıkarım)",
+      "30 işaret videosu (üretildi, yayınlanmadı)"
+    ]
+  },
+  {
+    "id": "us-lp24",
+    "state": "US",
+    "topic": "Regulatory sign",
+    "question": "What does this sign mean?",
+    "options": [
+      "Yield",
+      "No turns of any kind",
+      "One way traffic"
+    ],
+    "answer_index": 1,
+    "explanation": "Do not turn at this intersection.",
+    "wrong_reasons": {
+      "0": "That is the yield sign.",
+      "2": "That is the one way sign."
+    },
+    "sign": "R3-3 | no_turns",
+    "option_signs": [
+      "R1-2 | yield",
+      "R3-3 | no_turns",
+      "R6-1 | one_way"
+    ],
+    "source": "FHWA MUTCD 11th Edition, R3-3, Chapter 2b PDF page 26",
+    "review_status": "seen_by_3_of_5_text_only",
+    "used_in": [
+      "34 Road Signs You MUST Know to Pass (cvEwW7OrK0E, yayında; kaynak dosyadan çıkarım)",
+      "30 işaret videosu (üretildi, yayınlanmadı)"
+    ]
+  },
+  {
+    "id": "us-lp27",
+    "state": "US",
+    "topic": "Warning sign",
+    "question": "What does this sign mean?",
+    "options": [
+      "Y intersection ahead",
+      "Traffic signal ahead",
+      "School zone"
+    ],
+    "answer_index": 0,
+    "explanation": "The road splits in two. Choose your lane early.",
+    "wrong_reasons": {
+      "1": "That is the traffic signal ahead sign.",
+      "2": "That is the school zone sign."
+    },
+    "sign": "W2-5 | y_intersection",
+    "option_signs": [
+      "W2-5 | y_intersection",
+      "W3-3 | traffic_signal",
+      "S1-1 | school_zone"
+    ],
+    "source": "FHWA MUTCD 11th Edition, W2-5, Chapter 2c PDF page 35",
+    "review_status": "seen_by_3_of_5_text_only",
+    "used_in": [
+      "34 Road Signs You MUST Know to Pass (cvEwW7OrK0E, yayında; kaynak dosyadan çıkarım)",
+      "30 işaret videosu (üretildi, yayınlanmadı)"
+    ]
+  },
+  {
+    "id": "us-lp28",
+    "state": "US",
+    "topic": "Regulatory sign",
+    "question": "What does this sign mean?",
+    "options": [
+      "Slower traffic keep right",
+      "Pass with care",
+      "No turn on red"
+    ],
+    "answer_index": 0,
+    "explanation": "If you are traveling slower than other traffic, keep right.",
+    "wrong_reasons": {
+      "1": "That is the pass with care sign.",
+      "2": "That is the no turn on red sign."
+    },
+    "sign": "R4-3 | slower_keep_right",
+    "option_signs": [
+      "R4-3 | slower_keep_right",
+      "R4-2 | pass_with_care",
+      "R10-11 | no_turn_on_red"
+    ],
+    "source": "FHWA MUTCD 11th Edition, R4-3, Chapter 2b PDF page 39",
+    "review_status": "seen_by_3_of_5_text_only",
+    "used_in": [
+      "34 Road Signs You MUST Know to Pass (cvEwW7OrK0E, yayında; kaynak dosyadan çıkarım)",
+      "30 işaret videosu (üretildi, yayınlanmadı)"
+    ]
+  },
+  {
+    "id": "us-lp29",
+    "state": "US",
+    "topic": "Regulatory sign",
+    "question": "What does this sign mean?",
+    "options": [
+      "Left lane must turn left",
+      "Stop here on red",
+      "No turns of any kind"
+    ],
+    "answer_index": 1,
+    "explanation": "When the signal is red, stop at the indicated line and wait there.",
+    "wrong_reasons": {
+      "0": "That is the left lane must turn left sign.",
+      "2": "That is the no turns sign."
+    },
+    "sign": "R10-6 | stop_here_on_red",
+    "option_signs": [
+      "R3-7 | lane_turn_left",
+      "R10-6 | stop_here_on_red",
+      "R3-3 | no_turns"
+    ],
+    "source": "FHWA MUTCD 11th Edition, R10-6, Chapter 2b PDF page 68",
+    "review_status": "seen_by_3_of_5_text_only",
+    "used_in": [
+      "34 Road Signs You MUST Know to Pass (cvEwW7OrK0E, yayında; kaynak dosyadan çıkarım)",
+      "30 işaret videosu (üretildi, yayınlanmadı)"
+    ]
+  },
+  {
+    "id": "us-lp30",
+    "state": "US",
+    "topic": "Warning sign",
+    "question": "What does this sign mean?",
+    "options": [
+      "No outlet",
+      "Deer may cross the road",
+      "Detour"
+    ],
+    "answer_index": 0,
+    "explanation": "This road or group of roads has no other exit.",
+    "wrong_reasons": {
+      "1": "That is the deer crossing sign.",
+      "2": "That is the detour plaque."
+    },
+    "sign": "W14-2 | no_outlet",
+    "option_signs": [
+      "W14-2 | no_outlet",
+      "W11-3 | deer",
+      "M4-8P | detour"
+    ],
+    "source": "FHWA MUTCD 11th Edition, W14-2, Chapter 2c PDF page 25",
+    "review_status": "seen_by_3_of_5_text_only",
+    "used_in": [
+      "34 Road Signs You MUST Know to Pass (cvEwW7OrK0E, yayında; kaynak dosyadan çıkarım)",
+      "30 işaret videosu (üretildi, yayınlanmadı)"
+    ]
+  },
+  {
+    "id": "us-lp31",
+    "state": "US",
+    "topic": "Warning sign",
+    "question": "What does this sign mean?",
+    "options": [
+      "Winding road ahead",
+      "Slippery when wet",
+      "Bicycles may cross ahead"
+    ],
+    "answer_index": 0,
+    "explanation": "Several curves in a row. Reduce your speed.",
+    "wrong_reasons": {
+      "1": "That is the slippery when wet sign.",
+      "2": "That is the bicycle crossing sign."
+    },
+    "sign": "W1-5 | winding_road",
+    "option_signs": [
+      "W1-5 | winding_road",
+      "W8-5 | slippery",
+      "W11-1 | bicycle_crossing"
+    ],
+    "source": "FHWA MUTCD 11th Edition, W1-5, Chapter 2c PDF page 9",
+    "review_status": "seen_by_3_of_5_text_only",
+    "used_in": [
+      "34 Road Signs You MUST Know to Pass (cvEwW7OrK0E, yayında; kaynak dosyadan çıkarım)",
+      "30 işaret videosu (üretildi, yayınlanmadı)"
+    ]
+  },
+  {
+    "id": "us-lp32",
+    "state": "US",
+    "topic": "Warning sign",
+    "question": "What does this sign mean?",
+    "options": [
+      "T intersection ahead",
+      "Divided highway ahead",
+      "Bump"
+    ],
+    "answer_index": 1,
+    "explanation": "A median will separate the two directions of traffic.",
+    "wrong_reasons": {
+      "0": "That is the T intersection sign.",
+      "2": "That is the bump sign."
+    },
+    "sign": "W6-1 | divided_highway",
+    "option_signs": [
+      "W2-4 | t_intersection",
+      "W6-1 | divided_highway",
+      "W8-1 | bump"
+    ],
+    "source": "FHWA MUTCD 11th Edition, W6-1, Chapter 2c PDF page 25",
+    "review_status": "seen_by_3_of_5_text_only",
+    "used_in": [
+      "34 Road Signs You MUST Know to Pass (cvEwW7OrK0E, yayında; kaynak dosyadan çıkarım)",
+      "30 işaret videosu (üretildi, yayınlanmadı)"
+    ]
+  },
+  {
+    "id": "us-lp34",
+    "state": "US",
+    "topic": "Warning sign",
+    "question": "What does this sign mean?",
+    "options": [
+      "Merging traffic",
+      "Pavement ends",
+      "Truck crossing"
+    ],
+    "answer_index": 0,
+    "explanation": "Another lane joins yours. Check for vehicles entering.",
+    "wrong_reasons": {
+      "1": "That is the pavement ends sign.",
+      "2": "That is the truck crossing sign."
+    },
+    "sign": "W4-1 | merge",
+    "option_signs": [
+      "W4-1 | merge",
+      "W8-3 | pavement_ends",
+      "W8-6 | trucks_crossing"
+    ],
+    "source": "FHWA MUTCD 11th Edition, W4-1, Chapter 2c PDF page 38",
+    "review_status": "seen_by_3_of_5_text_only",
+    "used_in": [
+      "34 Road Signs You MUST Know to Pass (cvEwW7OrK0E, yayında; kaynak dosyadan çıkarım)",
+      "30 işaret videosu (üretildi, yayınlanmadı)"
+    ]
+  },
+  {
+    "id": "us-rp1",
+    "state": "US",
+    "topic": "Warning sign",
+    "question": "What does this sign mean?",
+    "options": [
+      "Dip",
+      "Pavement ends",
+      "Uneven lanes ahead"
+    ],
+    "answer_index": 1,
+    "explanation": "The paved road becomes gravel or dirt ahead. Slow down before the surface changes.",
+    "wrong_reasons": {
+      "0": "That is the dip sign.",
+      "2": "That is the uneven lanes sign."
+    },
+    "sign": "W8-3 | pavement_ends",
+    "option_signs": [
+      "W8-2 | dip",
+      "W8-3 | pavement_ends",
+      "W8-11 | uneven_lanes"
+    ],
+    "source": "FHWA MUTCD 11th Edition, W8-3, Chapter 2c PDF page 30",
+    "review_status": "seen_by_3_of_5_text_only",
+    "used_in": [
+      "30 işaret videosu (üretildi, yayınlanmadı)"
+    ]
+  },
+  {
+    "id": "us-rp2",
+    "state": "US",
+    "topic": "Warning sign",
+    "question": "What does this sign mean?",
+    "options": [
+      "Cross road ahead",
+      "Dead end",
+      "Bump"
+    ],
+    "answer_index": 1,
+    "explanation": "The road ends with no through route. Plan a turnaround.",
+    "wrong_reasons": {
+      "0": "That is the cross road sign.",
+      "2": "That is the bump sign."
+    },
+    "sign": "W14-1 | dead_end",
+    "option_signs": [
+      "W2-1 | cross_road",
+      "W14-1 | dead_end",
+      "W8-1 | bump"
+    ],
+    "source": "FHWA MUTCD 11th Edition, W14-1, Chapter 2c PDF page 25",
+    "review_status": "seen_by_3_of_5_text_only",
+    "used_in": [
+      "30 işaret videosu (üretildi, yayınlanmadı)"
+    ]
+  },
+  {
+    "id": "us-rp3",
+    "state": "US",
+    "topic": "Warning sign",
+    "question": "What does this sign mean?",
+    "options": [
+      "Stop ahead",
+      "Yield ahead",
+      "Traffic signal ahead"
+    ],
+    "answer_index": 2,
+    "explanation": "A traffic signal is ahead. Be ready to stop.",
+    "wrong_reasons": {
+      "0": "That is the stop ahead sign.",
+      "1": "That is the yield ahead sign."
+    },
+    "sign": "W3-3 | traffic_signal",
+    "option_signs": [
+      "W3-1 | stop_ahead",
+      "W3-2 | yield_ahead",
+      "W3-3 | traffic_signal"
+    ],
+    "source": "FHWA MUTCD 11th Edition, W3-3, Chapter 2c PDF page 33",
+    "review_status": "seen_by_3_of_5_text_only",
+    "used_in": [
+      "30 işaret videosu (üretildi, yayınlanmadı)"
+    ]
+  },
+  {
+    "id": "us-rp4",
+    "state": "US",
+    "topic": "Warning sign",
+    "question": "What does this sign mean?",
+    "options": [
+      "Bicycles may cross ahead",
+      "Pedestrian crossing ahead",
+      "Cross road ahead"
+    ],
+    "answer_index": 1,
+    "explanation": "People on foot may cross here. Slow down and watch for them.",
+    "wrong_reasons": {
+      "0": "That is the bicycle crossing sign.",
+      "2": "That is the cross road sign."
+    },
+    "sign": "W11-2 | pedestrian_crossing",
+    "option_signs": [
+      "W11-1 | bicycle_crossing",
+      "W11-2 | pedestrian_crossing",
+      "W2-1 | cross_road"
+    ],
+    "source": "FHWA MUTCD 11th Edition, W11-2, Chapter 2c PDF page 49",
+    "review_status": "seen_by_3_of_5_text_only",
+    "used_in": [
+      "30 işaret videosu (üretildi, yayınlanmadı)"
+    ]
+  },
+  {
+    "id": "us-rp6",
+    "state": "US",
+    "topic": "Warning sign",
+    "question": "What does this sign mean?",
+    "options": [
+      "Dip",
+      "Bump",
+      "Railroad crossing ahead"
+    ],
+    "answer_index": 1,
+    "explanation": "A raised bump is ahead. Slow down.",
+    "wrong_reasons": {
+      "0": "That is the dip sign.",
+      "2": "That is the railroad crossing sign."
+    },
+    "sign": "W8-1 | bump",
+    "option_signs": [
+      "W8-2 | dip",
+      "W8-1 | bump",
+      "W10-1 | railroad"
+    ],
+    "source": "FHWA MUTCD 11th Edition, W8-1, Chapter 2c PDF page 30",
+    "review_status": "seen_by_3_of_5_text_only",
+    "used_in": [
+      "30 işaret videosu (üretildi, yayınlanmadı)"
+    ]
+  },
+  {
+    "id": "us-sh02",
+    "state": "US",
+    "topic": "Regulatory sign",
+    "question": "What does this sign mean?",
+    "options": [
+      "Wrong way",
+      "Weight limit 10 tons",
+      "Road closed"
+    ],
+    "answer_index": 2,
+    "explanation": "Do not drive past this sign. Take another route.",
+    "wrong_reasons": {
+      "0": "That is the wrong way sign.",
+      "1": "That is the weight limit sign."
+    },
+    "sign": "R11-2 | road_closed",
+    "option_signs": [
+      "R5-1a | wrong_way",
+      "R12-1 | weight_limit_10t",
+      "R11-2 | road_closed"
+    ],
+    "source": "FHWA MUTCD 11th Edition, R11-2",
+    "review_status": "seen_by_1_of_5",
+    "used_in": [
+      "34 Road Signs You MUST Know to Pass (cvEwW7OrK0E, yayında; kaynak dosyadan çıkarım)",
+      "Short 02 (aday üretildi, yayınlanmadı)"
+    ]
+  },
+  {
+    "id": "us-sh03",
+    "state": "US",
+    "topic": "Warning sign",
+    "question": "What does this sign mean?",
+    "options": [
+      "Narrow bridge ahead",
+      "Slippery when wet",
+      "Y intersection ahead"
+    ],
+    "answer_index": 1,
+    "explanation": "Slow down. Wet pavement can make you skid.",
+    "wrong_reasons": {
+      "0": "That is the narrow bridge sign.",
+      "2": "That is the Y intersection sign."
+    },
+    "sign": "W8-5 | slippery",
+    "option_signs": [
+      "W5-2 | narrow_bridge",
+      "W8-5 | slippery",
+      "W2-5 | y_intersection"
+    ],
+    "source": "FHWA MUTCD 11th Edition, W8-5, Chapter 2c PDF page 30",
+    "review_status": "seen_by_1_of_5",
+    "used_in": [
+      "34 Road Signs You MUST Know to Pass (cvEwW7OrK0E, yayında; kaynak dosyadan çıkarım)",
+      "Short 03 (aday üretildi, yayınlanmadı)"
+    ]
+  },
+  {
+    "id": "us-sh05",
+    "state": "US",
+    "topic": "Warning sign",
+    "question": "What does this sign mean?",
+    "options": [
+      "Bump ahead",
+      "Trucks crossing ahead",
+      "Deer may cross the road"
+    ],
+    "answer_index": 2,
+    "explanation": "Slow down and watch the sides of the road, especially at night.",
+    "wrong_reasons": {
+      "0": "That is the bump sign.",
+      "1": "That is the truck crossing sign."
+    },
+    "sign": "W11-3 | deer",
+    "option_signs": [
+      "W8-1 | bump",
+      "W8-6 | trucks_crossing",
+      "W11-3 | deer"
+    ],
+    "source": "FHWA MUTCD 11th Edition, W11-3, Chapter 2c PDF page 49",
+    "review_status": "seen_by_1_of_5",
+    "used_in": [
+      "34 Road Signs You MUST Know to Pass (cvEwW7OrK0E, yayında; kaynak dosyadan çıkarım)",
+      "Short 05 (aday üretildi, yayınlanmadı)"
+    ]
+  },
+  {
+    "id": "us-sh14",
+    "state": "US",
+    "topic": "Regulatory sign",
+    "question": "What does this sign mean?",
+    "options": [
+      "Do not pass",
+      "Road closed",
+      "Come to a full stop"
+    ],
+    "answer_index": 2,
+    "explanation": "Stop at the limit line before the crosswalk or the intersection.",
+    "wrong_reasons": {
+      "0": "That is the do not pass sign.",
+      "1": "That is the road closed sign."
+    },
+    "sign": "R1-1 | stop",
+    "option_signs": [
+      "R4-1 | do_not_pass",
+      "R11-2 | road_closed",
+      "R1-1 | stop"
+    ],
+    "source": "FHWA MUTCD 11th Edition, R1-1, Chapter 2b PDF page 10",
+    "review_status": "seen_by_1_of_5",
+    "used_in": [
+      "34 Road Signs You MUST Know to Pass (cvEwW7OrK0E, yayında; kaynak dosyadan çıkarım)",
+      "Short 14 (aday üretildi, yayınlanmadı)"
+    ]
+  },
+  {
+    "id": "us-sh23",
+    "state": "US",
+    "topic": "Warning sign",
+    "question": "What does this sign mean?",
+    "options": [
+      "Trucks crossing ahead",
+      "Emergency vehicle ahead",
+      "Bump ahead"
+    ],
+    "answer_index": 0,
+    "explanation": "Watch for trucks entering or crossing the road.",
+    "wrong_reasons": {
+      "1": "That is the emergency vehicle sign.",
+      "2": "That is the bump sign."
+    },
+    "sign": "W8-6 | trucks_crossing",
+    "option_signs": [
+      "W8-6 | trucks_crossing",
+      "W11-8 | emergency_vehicle",
+      "W8-1 | bump"
+    ],
+    "source": "FHWA MUTCD 11th Edition, W8-6, Chapter 2c PDF page 47",
+    "review_status": "seen_by_1_of_5",
+    "used_in": [
+      "34 Road Signs You MUST Know to Pass (cvEwW7OrK0E, yayında; kaynak dosyadan çıkarım)",
+      "Short 23 (aday üretildi, yayınlanmadı)"
+    ]
+  },
+  {
+    "id": "us-sh33",
+    "state": "US",
+    "topic": "Warning sign",
+    "question": "What does this sign mean?",
+    "options": [
+      "Railroad crossing ahead",
+      "Added lane",
+      "Hill ahead"
+    ],
+    "answer_index": 1,
+    "explanation": "A new lane begins ahead on the right.",
+    "wrong_reasons": {
+      "0": "That is the railroad crossing sign.",
+      "2": "That is the hill sign."
+    },
+    "sign": "W4-3 | added_lane",
+    "option_signs": [
+      "W10-1 | railroad",
+      "W4-3 | added_lane",
+      "W7-1 | hill"
+    ],
+    "source": "FHWA MUTCD 11th Edition, W4-3, Chapter 2c PDF page 38",
+    "review_status": "seen_by_1_of_5",
+    "used_in": [
+      "34 Road Signs You MUST Know to Pass (cvEwW7OrK0E, yayında; kaynak dosyadan çıkarım)",
+      "Short 33 (aday üretildi, yayınlanmadı)"
+    ]
+  },
+  {
+    "id": "us-shape01",
+    "state": "US",
+    "topic": "Sign shapes and colors",
+    "question": "What does an eight-sided sign always mean?",
+    "options": [
+      "Yield",
+      "Stop",
+      "Railroad ahead"
+    ],
+    "answer_index": 1,
+    "explanation": "The octagon is used only for the STOP sign.",
+    "wrong_reasons": {
+      "0": "Yield is a triangle that points down.",
+      "2": "The railroad advance warning sign is round."
+    },
+    "sign": "R1-1",
+    "option_signs": [],
+    "source": "FHWA MUTCD 11th Edition, Section 2A (shapes: Table 2A-1; colors: Table 2A-5)",
+    "review_status": "seen_by_1_of_5",
+    "used_in": [
+      "Road Signs Lesson 1 (Tbbl9OFaoaA, yayında)"
+    ]
+  },
+  {
+    "id": "us-shape02",
+    "state": "US",
+    "topic": "Sign shapes and colors",
+    "question": "What does a round yellow sign with an X and two letters R mean?",
+    "options": [
+      "Crossroad ahead",
+      "Railroad crossing ahead",
+      "Hospital"
+    ],
+    "answer_index": 1,
+    "explanation": "The round shape is used only for the railroad advance warning sign.",
+    "wrong_reasons": {
+      "0": "The crossroad sign is a yellow diamond with a plus symbol.",
+      "2": "Hospital is a blue service sign."
+    },
+    "sign": "W10-1",
+    "option_signs": [],
+    "source": "FHWA MUTCD 11th Edition, Section 2A (shapes: Table 2A-1; colors: Table 2A-5)",
+    "review_status": "seen_by_1_of_5",
+    "used_in": [
+      "Road Signs Lesson 1 (Tbbl9OFaoaA, yayında)"
+    ]
+  },
+  {
+    "id": "us-shape03",
+    "state": "US",
+    "topic": "Sign shapes and colors",
+    "question": "A pennant-shaped sign is on the left side of the road. What does it mean?",
+    "options": [
+      "Passing zone begins",
+      "No passing zone",
+      "Narrow road"
+    ],
+    "answer_index": 1,
+    "explanation": "The pennant shape is used only for NO PASSING ZONE.",
+    "wrong_reasons": {
+      "0": "It does not mark the start of a passing zone.",
+      "2": "A narrow road is shown on a yellow diamond."
+    },
+    "sign": "W14-3",
+    "option_signs": [],
+    "source": "FHWA MUTCD 11th Edition, Section 2A (shapes: Table 2A-1; colors: Table 2A-5)",
+    "review_status": "seen_by_1_of_5",
+    "used_in": [
+      "Road Signs Lesson 1 (Tbbl9OFaoaA, yayında)"
+    ]
+  },
+  {
+    "id": "us-shape04",
+    "state": "US",
+    "topic": "Sign shapes and colors",
+    "question": "What does a five-sided sign mean?",
+    "options": [
+      "School",
+      "Hospital",
+      "Park"
+    ],
+    "answer_index": 0,
+    "explanation": "The pentagon is the school sign shape.",
+    "wrong_reasons": {
+      "1": "Hospital is a blue service sign.",
+      "2": "Parks use brown signs."
+    },
+    "sign": "S1-1",
+    "option_signs": [],
+    "source": "FHWA MUTCD 11th Edition, Section 2A (shapes: Table 2A-1; colors: Table 2A-5)",
+    "review_status": "seen_by_1_of_5",
+    "used_in": [
+      "Road Signs Lesson 1 (Tbbl9OFaoaA, yayında)"
+    ]
+  },
+  {
+    "id": "us-shape05",
+    "state": "US",
+    "topic": "Sign shapes and colors",
+    "question": "What does an orange diamond sign warn you about?",
+    "options": [
+      "A school",
+      "Road work",
+      "Driver services"
+    ],
+    "answer_index": 1,
+    "explanation": "Orange is the color for temporary traffic control and work zones.",
+    "wrong_reasons": {
+      "0": "School warning signs are fluorescent yellow-green.",
+      "2": "Driver services are shown on blue signs."
+    },
+    "sign": "Orange warning diamond",
+    "option_signs": [],
+    "source": "FHWA MUTCD 11th Edition, Section 2A (shapes: Table 2A-1; colors: Table 2A-5)",
+    "review_status": "seen_by_1_of_5",
+    "used_in": [
+      "Road Signs Lesson 1 (Tbbl9OFaoaA, yayında)"
+    ]
+  },
+  {
+    "id": "us-shape06",
+    "state": "US",
+    "topic": "Sign shapes and colors",
+    "question": "What color are signs that show directions and distances?",
+    "options": [
+      "Green",
+      "Blue",
+      "Brown"
+    ],
+    "answer_index": 0,
+    "explanation": "Guide signs use white letters on green.",
+    "wrong_reasons": {
+      "1": "Blue is for driver services.",
+      "2": "Brown is for recreation areas."
+    },
+    "sign": "Green guide sign",
+    "option_signs": [],
+    "source": "FHWA MUTCD 11th Edition, Section 2A (shapes: Table 2A-1; colors: Table 2A-5)",
+    "review_status": "seen_by_1_of_5",
+    "used_in": [
+      "Road Signs Lesson 1 (Tbbl9OFaoaA, yayında)"
+    ]
+  },
+  {
+    "id": "us-shape07",
+    "state": "US",
+    "topic": "Sign shapes and colors",
+    "question": "What should you do at a triangle sign that points down?",
+    "options": [
+      "Stop every time",
+      "Slow down and let others go first",
+      "Speed up to merge"
+    ],
+    "answer_index": 1,
+    "explanation": "It is the YIELD sign: slow down and give the right-of-way.",
+    "wrong_reasons": {
+      "0": "A full stop every time is the rule of a different sign.",
+      "2": "Speeding up ignores the right-of-way."
+    },
+    "sign": "R1-2",
+    "option_signs": [],
+    "source": "FHWA MUTCD 11th Edition, Section 2A (shapes: Table 2A-1; colors: Table 2A-5)",
+    "review_status": "seen_by_1_of_5",
+    "used_in": [
+      "Road Signs Lesson 1 (Tbbl9OFaoaA, yayında)"
+    ]
+  }
+]

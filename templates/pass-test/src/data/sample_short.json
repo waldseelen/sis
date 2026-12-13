@@ -1,0 +1,339 @@
+{
+ "id": "S_Q03",
+ "questionNo": 3,
+ "total": 34,
+ "hook": "What does this sign mean?",
+ "hookText": "Check the sign, then check your lane.",
+ "sign": "slippery",
+ "options": [
+  {
+   "letter": "A",
+   "text": "Narrow bridge ahead",
+   "sign": "narrow_bridge"
+  },
+  {
+   "letter": "B",
+   "text": "Slippery when wet",
+   "sign": "slippery"
+  },
+  {
+   "letter": "C",
+   "text": "Y intersection ahead",
+   "sign": "y_intersection"
+  }
+ ],
+ "correct": "B",
+ "audioSrc": "",
+ "timeline": {
+  "counterAt": 4.167,
+  "optionsEnd": 14.547,
+  "explainStart": 16.255,
+  "explainEnd": 23.695,
+  "strikes": [
+   {
+    "letter": "A",
+    "at": 16.255
+   },
+   {
+    "letter": "C",
+    "at": 20.195
+   }
+  ],
+  "answerStartAt": 25.243,
+  "answerAt": 25.983,
+  "endAt": 38.682,
+  "optionAt": [
+   8.587,
+   10.627,
+   11.967
+  ],
+  "optionWords": [
+   [
+    {
+     "text": "Narrow",
+     "at": 8.587
+    },
+    {
+     "text": "bridge",
+     "at": 8.847
+    },
+    {
+     "text": "ahead",
+     "at": 9.207
+    }
+   ],
+   [
+    {
+     "text": "Slippery",
+     "at": 10.847
+    },
+    {
+     "text": "when",
+     "at": 11.187
+    },
+    {
+     "text": "wet",
+     "at": 11.507
+    }
+   ],
+   [
+    {
+     "text": "Y",
+     "at": 13.127
+    },
+    {
+     "text": "intersection",
+     "at": 13.467
+    },
+    {
+     "text": "ahead",
+     "at": 13.947
+    }
+   ]
+  ],
+  "headlineWords": [
+   {
+    "text": "What",
+    "at": 6.187
+   },
+   {
+    "text": "does",
+    "at": 6.247
+   },
+   {
+    "text": "this",
+    "at": 6.487
+   },
+   {
+    "text": "sign",
+    "at": 6.707
+   },
+   {
+    "text": "mean?",
+    "at": 7.027
+   }
+  ],
+  "explainText": "Not A. That is the narrow bridge sign. Not C. That is the Y intersection sign.",
+  "explainWords": [
+   {
+    "text": "Not",
+    "at": 16.255
+   },
+   {
+    "text": "A.",
+    "at": 16.495
+   },
+   {
+    "text": "That",
+    "at": 17.535
+   },
+   {
+    "text": "is",
+    "at": 17.875
+   },
+   {
+    "text": "the",
+    "at": 18.015
+   },
+   {
+    "text": "narrow",
+    "at": 18.175
+   },
+   {
+    "text": "bridge",
+    "at": 18.415
+   },
+   {
+    "text": "sign.",
+    "at": 18.775
+   },
+   {
+    "text": "Not",
+    "at": 20.195
+   },
+   {
+    "text": "C.",
+    "at": 20.475
+   },
+   {
+    "text": "That",
+    "at": 21.735
+   },
+   {
+    "text": "is",
+    "at": 22.015
+   },
+   {
+    "text": "the",
+    "at": 22.155
+   },
+   {
+    "text": "Y",
+    "at": 22.315
+   },
+   {
+    "text": "intersection",
+    "at": 22.575
+   },
+   {
+    "text": "sign.",
+    "at": 23.055
+   }
+  ],
+  "answerText": "The answer is B. Slippery when wet.",
+  "answerWords": [
+   {
+    "text": "The",
+    "at": 25.243
+   },
+   {
+    "text": "answer",
+    "at": 25.403
+   },
+   {
+    "text": "is",
+    "at": 25.683
+   },
+   {
+    "text": "B.",
+    "at": 25.983
+   },
+   {
+    "text": "Slippery",
+    "at": 26.203
+   },
+   {
+    "text": "when",
+    "at": 26.583
+   },
+   {
+    "text": "wet.",
+    "at": 26.863
+   }
+  ],
+  "answerExplain": "Slow down. Wet pavement can make you skid.",
+  "answerExplainWords": [
+   {
+    "text": "Slow",
+    "at": 28.525
+   },
+   {
+    "text": "down.",
+    "at": 28.885
+   },
+   {
+    "text": "Wet",
+    "at": 30.385
+   },
+   {
+    "text": "pavement",
+    "at": 30.525
+   },
+   {
+    "text": "can",
+    "at": 30.945
+   },
+   {
+    "text": "make",
+    "at": 31.225
+   },
+   {
+    "text": "you",
+    "at": 31.465
+   },
+   {
+    "text": "skid.",
+    "at": 31.705
+   }
+  ],
+  "hookWords": [
+   {
+    "text": "Check",
+    "at": 0.318
+   },
+   {
+    "text": "the",
+    "at": 0.598
+   },
+   {
+    "text": "sign,",
+    "at": 0.798
+   },
+   {
+    "text": "then",
+    "at": 1.578
+   },
+   {
+    "text": "check",
+    "at": 1.898
+   },
+   {
+    "text": "your",
+    "at": 2.178
+   },
+   {
+    "text": "lane.",
+    "at": 2.458
+   }
+  ],
+  "closingAt": 33.862,
+  "closingText": "Want all thirty four signs? Watch the full test in the long video.",
+  "closingWords": [
+   {
+    "text": "Want",
+    "at": 33.862
+   },
+   {
+    "text": "all",
+    "at": 34.122
+   },
+   {
+    "text": "thirty",
+    "at": 34.402
+   },
+   {
+    "text": "four",
+    "at": 34.402
+   },
+   {
+    "text": "signs?",
+    "at": 34.922
+   },
+   {
+    "text": "Watch",
+    "at": 36.722
+   },
+   {
+    "text": "the",
+    "at": 36.922
+   },
+   {
+    "text": "full",
+    "at": 37.122
+   },
+   {
+    "text": "test",
+    "at": 37.362
+   },
+   {
+    "text": "in",
+    "at": 37.662
+   },
+   {
+    "text": "the",
+    "at": 37.862
+   },
+   {
+    "text": "long",
+    "at": 37.982
+   },
+   {
+    "text": "video.",
+    "at": 38.222
+   }
+  ]
+ },
+ "source": {
+  "basis": ""
+ }
+}

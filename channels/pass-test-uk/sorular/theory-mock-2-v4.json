@@ -1,0 +1,1252 @@
+[
+  {
+    "id": "uk-theory-mock2-01",
+    "series": "uk-driving-theory",
+    "topic": "Safety margins",
+    "question": "What is the typical overall stopping distance for a car travelling at 30 mph?",
+    "options": [
+      "12 metres (40 feet)",
+      "36 metres (118 feet)",
+      "53 metres (175 feet)",
+      "23 metres (75 feet)"
+    ],
+    "answer_index": 3,
+    "explanation": "About 9 m thinking distance plus about 14 m braking distance gives about 23 m.",
+    "wrong_reasons": {
+      "0": "Far too short: thinking distance alone is about 9 metres, leaving only about 3 metres to brake.",
+      "1": "That is the typical stopping distance at 40 mph, not 30 mph.",
+      "2": "That is the typical stopping distance at 50 mph, not 30 mph."
+    },
+    "sign": null,
+    "source": "GOV.UK Highway Code / DVSA; exact rule not recorded",
+    "review_status": "seen_by_4_of_5",
+    "used_in": [
+      "theory-mock-2-v4 (produced, not published)"
+    ]
+  },
+  {
+    "id": "uk-theory-mock2-02",
+    "series": "uk-driving-theory",
+    "topic": "Road and traffic signs",
+    "question": "What does this sign mean?",
+    "options": [
+      "No stopping (clearway)",
+      "No vehicles allowed",
+      "No entry",
+      "One-way street"
+    ],
+    "answer_index": 2,
+    "explanation": "A red circle with a horizontal white bar means vehicles may not enter.",
+    "wrong_reasons": {
+      "0": "A 'no stopping' sign is a blue disc with a red cross, not a white bar.",
+      "1": "A 'no vehicles' sign is a plain white disc with a red ring and no bar.",
+      "3": "One-way signs are rectangular and show a white arrow, not a red circle."
+    },
+    "sign": "Red circle with a white horizontal bar across the middle",
+    "source": "GOV.UK Highway Code / DVSA; exact rule not recorded",
+    "review_status": "seen_by_4_of_5",
+    "used_in": [
+      "theory-mock-2-v4 (produced, not published)"
+    ]
+  },
+  {
+    "id": "uk-theory-mock2-03",
+    "series": "uk-driving-theory",
+    "topic": "Attitude",
+    "question": "A driver is following you very closely on a country road. What should you do?",
+    "options": [
+      "Flash your brake lights repeatedly",
+      "Slow down gently and leave a bigger gap in front of you",
+      "Speed up to get away from them",
+      "Brake suddenly to make them back off"
+    ],
+    "answer_index": 1,
+    "explanation": "A bigger gap ahead gives you more room to slow smoothly, which reduces the risk if the driver behind cannot stop in time.",
+    "wrong_reasons": {
+      "0": "This can distract or provoke the other driver and does not make the road any safer.",
+      "2": "Driving faster than is safe for the road to escape someone raises your own risk.",
+      "3": "Sudden braking invites a rear-end collision."
+    },
+    "sign": null,
+    "source": "GOV.UK Highway Code / DVSA; exact rule not recorded",
+    "review_status": "seen_by_4_of_5",
+    "used_in": [
+      "theory-mock-2-v4 (produced, not published)"
+    ]
+  },
+  {
+    "id": "uk-theory-mock2-04",
+    "series": "uk-driving-theory",
+    "topic": "Vulnerable road users",
+    "question": "You are overtaking a cyclist at 30 mph or less. What is the minimum space the Highway Code says to leave?",
+    "options": [
+      "0.5 metres (1.5 feet)",
+      "1 metre (3 feet)",
+      "1.5 metres (5 feet)",
+      "2 metres (6.5 feet)"
+    ],
+    "answer_index": 2,
+    "explanation": "Highway Code: leave at least 1.5 metres when overtaking cyclists at up to 30 mph, and more at higher speeds.",
+    "wrong_reasons": {
+      "0": "Far too close: a small wobble or gust could put the cyclist under your car.",
+      "1": "Still less than the minimum the Highway Code gives for passing cyclists.",
+      "3": "This is the space to leave when passing horse riders, not the cyclist minimum."
+    },
+    "sign": null,
+    "source": "GOV.UK Highway Code / DVSA; exact rule not recorded",
+    "review_status": "seen_by_4_of_5",
+    "used_in": [
+      "theory-mock-2-v4 (produced, not published)"
+    ]
+  },
+  {
+    "id": "uk-theory-mock2-05",
+    "series": "uk-driving-theory",
+    "topic": "Incidents, accidents and emergencies",
+    "question": "You are giving CPR to an adult who is not breathing. How fast should the chest compressions be?",
+    "options": [
+      "100 to 120 per minute",
+      "40 to 60 per minute",
+      "70 to 90 per minute",
+      "130 to 150 per minute"
+    ],
+    "answer_index": 0,
+    "explanation": "Push firmly in the centre of the chest, about 5 to 6 cm deep, at 100 to 120 compressions per minute.",
+    "wrong_reasons": {
+      "1": "Far too slow to keep blood moving round the body.",
+      "2": "Still too slow to keep enough blood moving.",
+      "3": "Faster than recommended, and you will tire quickly and compress less effectively."
+    },
+    "sign": null,
+    "source": "GOV.UK / DVSA theory test topic update (CPR and AED)",
+    "review_status": "seen_by_4_of_5",
+    "used_in": [
+      "theory-mock-2-v4 (produced, not published)"
+    ]
+  },
+  {
+    "id": "uk-theory-mock2-06",
+    "series": "uk-driving-theory",
+    "topic": "Road and traffic signs",
+    "question": "What does this sign mean?",
+    "options": [
+      "Turn ahead",
+      "One-way street",
+      "Keep left",
+      "Ahead only"
+    ],
+    "answer_index": 3,
+    "explanation": "A blue circle with a straight upward arrow is a mandatory sign: you must go ahead only.",
+    "wrong_reasons": {
+      "0": "Turn-ahead signs show an arrow that bends to the left or right.",
+      "1": "One-way street signs are rectangular, not circular.",
+      "2": "Keep-left signs show an arrow pointing down and to the left."
+    },
+    "sign": "Blue circle with a white arrow pointing straight up",
+    "source": "GOV.UK Highway Code / DVSA; exact rule not recorded",
+    "review_status": "seen_by_4_of_5",
+    "used_in": [
+      "theory-mock-2-v4 (produced, not published)"
+    ]
+  },
+  {
+    "id": "uk-theory-mock2-07",
+    "series": "uk-driving-theory",
+    "topic": "Alertness",
+    "question": "Your mobile phone rings while you are driving. What should you do?",
+    "options": [
+      "Let it go to voicemail and call back once you have stopped safely",
+      "Answer it, holding the phone in your lap",
+      "Hold the phone at arm's length and answer",
+      "Answer it only when stopped at traffic lights"
+    ],
+    "answer_index": 0,
+    "explanation": "Concentrate on driving. Let voicemail take the call and return it when you have stopped in a safe place.",
+    "wrong_reasons": {
+      "1": "Holding or using a handheld phone while driving is against the law and takes your attention off the road.",
+      "2": "Holding it at all is still using a handheld phone, which is illegal and distracting.",
+      "3": "You are still in control of a vehicle at traffic lights, so handheld use is still illegal."
+    },
+    "sign": null,
+    "source": "GOV.UK Highway Code / DVSA; exact rule not recorded",
+    "review_status": "seen_by_4_of_5",
+    "used_in": [
+      "theory-mock-2-v4 (produced, not published)"
+    ]
+  },
+  {
+    "id": "uk-theory-mock2-08",
+    "series": "uk-driving-theory",
+    "topic": "Documents",
+    "question": "A new car must first have an MOT test when it is how old?",
+    "options": [
+      "1 year old",
+      "3 years old",
+      "2 years old",
+      "5 years old"
+    ],
+    "answer_index": 1,
+    "explanation": "A car needs its first MOT three years after the date it was first registered.",
+    "wrong_reasons": {
+      "0": "New cars do not need an MOT this early.",
+      "2": "Still too soon: a new car is not yet due an MOT.",
+      "3": "Far too late: the car would be on the road without a valid MOT for two years."
+    },
+    "sign": null,
+    "source": "GOV.UK Highway Code / DVSA; exact rule not recorded",
+    "review_status": "seen_by_4_of_5",
+    "used_in": [
+      "theory-mock-2-v4 (produced, not published)"
+    ]
+  },
+  {
+    "id": "uk-theory-mock2-09",
+    "series": "uk-driving-theory",
+    "topic": "Vehicle handling",
+    "question": "Your car starts to aquaplane on a wet road. What should you do?",
+    "options": [
+      "Brake hard to slow down",
+      "Steer sharply to one side",
+      "Ease off the accelerator and let the car slow down",
+      "Accelerate to regain grip"
+    ],
+    "answer_index": 2,
+    "explanation": "Take your foot off the accelerator, keep the wheel steady and wait for the tyres to grip the road again.",
+    "wrong_reasons": {
+      "0": "Braking hard when the tyres have lost contact can make the car harder to control.",
+      "1": "Sudden steering can throw the car into a skid.",
+      "3": "More speed makes the tyres ride higher on the water, not grip better."
+    },
+    "sign": null,
+    "source": "GOV.UK Highway Code / DVSA; exact rule not recorded",
+    "review_status": "seen_by_4_of_5",
+    "used_in": [
+      "theory-mock-2-v4 (produced, not published)"
+    ]
+  },
+  {
+    "id": "uk-theory-mock2-10",
+    "series": "uk-driving-theory",
+    "topic": "Road and traffic signs",
+    "question": "What does this sign mean?",
+    "options": [
+      "National speed limit applies",
+      "Minimum speed limit applies",
+      "No overtaking",
+      "End of parking restrictions"
+    ],
+    "answer_index": 0,
+    "explanation": "The white disc with a black diagonal bar means the national speed limit now applies for the type of road and vehicle.",
+    "wrong_reasons": {
+      "1": "A minimum speed sign is a blue circle with a number on it.",
+      "2": "A no-overtaking sign is a red ring with two cars side by side.",
+      "3": "Parking restrictions are shown by different signs and plates."
+    },
+    "sign": "White circle with a black diagonal bar from top right to bottom left",
+    "source": "GOV.UK Highway Code / DVSA; exact rule not recorded",
+    "review_status": "seen_by_4_of_5",
+    "used_in": [
+      "theory-mock-2-v4 (produced, not published)"
+    ]
+  },
+  {
+    "id": "uk-theory-mock2-11",
+    "series": "uk-driving-theory",
+    "topic": "Hazard awareness",
+    "question": "A pedestrian has stepped onto a zebra crossing ahead of you. What must you do?",
+    "options": [
+      "Sound your horn to warn them",
+      "Give way, stopping if necessary",
+      "Wave them across and carry on",
+      "Speed up and pass before they cross"
+    ],
+    "answer_index": 1,
+    "explanation": "You must give way to anyone who has moved onto a zebra crossing.",
+    "wrong_reasons": {
+      "0": "A warning horn does not give them priority or make crossing safe.",
+      "2": "You must not wave people across and carry on; you must give way.",
+      "3": "Passing quickly in front of someone already crossing is dangerous and against the Highway Code."
+    },
+    "sign": null,
+    "source": "GOV.UK Highway Code / DVSA; exact rule not recorded",
+    "review_status": "seen_by_4_of_5",
+    "used_in": [
+      "theory-mock-2-v4 (produced, not published)"
+    ]
+  },
+  {
+    "id": "uk-theory-mock2-12",
+    "series": "uk-driving-theory",
+    "topic": "Motorway rules",
+    "question": "On a motorway, a red cross is shown above your lane. What does it mean?",
+    "options": [
+      "The lane is closed and you must not use it",
+      "Slow down to the displayed speed",
+      "Move onto the hard shoulder",
+      "The lane is for buses only"
+    ],
+    "answer_index": 0,
+    "explanation": "A red cross means do not drive in that lane. Move to another lane in good time.",
+    "wrong_reasons": {
+      "1": "Speed limits on motorway signals are shown inside a red ring with a number.",
+      "2": "Do not use the hard shoulder to bypass a closed lane unless signs or an authorised person direct you to.",
+      "3": "Bus lanes are shown with road signs and markings, not overhead red crosses."
+    },
+    "sign": "Red cross shown on an overhead motorway signal above a lane",
+    "source": "GOV.UK Highway Code / DVSA; exact rule not recorded",
+    "review_status": "revised_seen_by_chatgpt_only",
+    "used_in": [
+      "theory-mock-2-v4 (produced, not published)"
+    ]
+  },
+  {
+    "id": "uk-theory-mock2-13",
+    "series": "uk-driving-theory",
+    "topic": "Other types of vehicle",
+    "question": "What is the maximum speed of a Class 3 mobility scooter on the road?",
+    "options": [
+      "4 mph",
+      "12 mph",
+      "15 mph",
+      "8 mph"
+    ],
+    "answer_index": 3,
+    "explanation": "Class 3 mobility scooters are limited to 8 mph on the road and 4 mph on the pavement.",
+    "wrong_reasons": {
+      "0": "This is the limit for these scooters on the pavement.",
+      "1": "That is faster than the legal limit for these scooters.",
+      "2": "That is faster than the legal limit for these scooters."
+    },
+    "sign": null,
+    "source": "GOV.UK Highway Code / DVSA; exact rule not recorded",
+    "review_status": "seen_by_4_of_5",
+    "used_in": [
+      "theory-mock-2-v4 (produced, not published)"
+    ]
+  },
+  {
+    "id": "uk-theory-mock2-14",
+    "series": "uk-driving-theory",
+    "topic": "Road and traffic signs",
+    "question": "What does this warning sign mean?",
+    "options": [
+      "Pedestrians in the road ahead",
+      "Children going to or from school or playground",
+      "Pedestrian crossing ahead",
+      "No pedestrians allowed"
+    ],
+    "answer_index": 1,
+    "explanation": "Watch for children who may step out or cross suddenly near schools or playgrounds.",
+    "wrong_reasons": {
+      "0": "That sign shows an adult with a small child in the road, not two children.",
+      "2": "A crossing sign shows a person on zebra stripes.",
+      "3": "A 'no pedestrians' sign is a red ring with a walking figure, not a warning triangle."
+    },
+    "sign": "Red triangle with two children walking, one bigger and one smaller",
+    "source": "GOV.UK traffic sign images; Know Your Traffic Signs",
+    "review_status": "not_seen_final_wording",
+    "used_in": [
+      "theory-mock-2-v4 (produced, not published)"
+    ]
+  },
+  {
+    "id": "uk-theory-mock2-15",
+    "series": "uk-driving-theory",
+    "topic": "Safety and your vehicle",
+    "question": "What is the legal minimum tyre tread depth for a car, across the central three-quarters of the tread?",
+    "options": [
+      "1.0 mm",
+      "2.0 mm",
+      "1.6 mm",
+      "3.0 mm"
+    ],
+    "answer_index": 2,
+    "explanation": "Car tyres must have at least 1.6 mm of tread across the central three-quarters of the tread, around the whole tyre.",
+    "wrong_reasons": {
+      "0": "Below the legal minimum, so the tyre would be illegal.",
+      "1": "Above the legal minimum, but it is not the figure the law sets.",
+      "3": "Above the legal minimum; a good replacement guide, but not the legal one."
+    },
+    "sign": null,
+    "source": "GOV.UK Highway Code / DVSA; exact rule not recorded",
+    "review_status": "revised_seen_by_chatgpt_only",
+    "used_in": [
+      "theory-mock-2-v4 (produced, not published)"
+    ]
+  },
+  {
+    "id": "uk-theory-mock2-16",
+    "series": "uk-driving-theory",
+    "topic": "Rules of the road",
+    "question": "You want to turn right at a yellow box junction. Oncoming traffic stops you from turning, but your exit road is clear. What should you do?",
+    "options": [
+      "Wait outside the box until all oncoming traffic has passed",
+      "Enter the box and wait for a gap in the oncoming traffic",
+      "Enter only if the traffic lights are red",
+      "Enter only if no pedestrians are crossing"
+    ],
+    "answer_index": 1,
+    "explanation": "You may wait in the box when turning right if you are stopped only by oncoming traffic or by other vehicles waiting to turn right.",
+    "wrong_reasons": {
+      "0": "You may enter the box and wait when turning right and held up only by oncoming traffic or by other right-turners.",
+      "2": "You must obey traffic lights, and a red light never lets you cross the stop line.",
+      "3": "Pedestrians are a separate issue and do not decide whether you may wait in the box."
+    },
+    "sign": "Yellow box junction markings",
+    "source": "GOV.UK Highway Code / DVSA; exact rule not recorded",
+    "review_status": "revised_seen_by_chatgpt_only",
+    "used_in": [
+      "theory-mock-2-v4 (produced, not published)"
+    ]
+  },
+  {
+    "id": "uk-theory-mock2-17",
+    "series": "uk-driving-theory",
+    "topic": "Safety margins",
+    "question": "On a wet road, how much should you increase your gap to the vehicle in front compared with the dry?",
+    "options": [
+      "Leave the same gap",
+      "Increase it by about 25%",
+      "Increase it to ten times as much",
+      "At least double it"
+    ],
+    "answer_index": 3,
+    "explanation": "Normally leave at least a two-second gap, and at least double it (four seconds) on wet roads.",
+    "wrong_reasons": {
+      "0": "The gap must increase because stopping distances are longer on wet roads.",
+      "1": "That is not enough because stopping distances roughly double.",
+      "2": "Ten times the dry gap is for icy conditions."
+    },
+    "sign": null,
+    "source": "GOV.UK Highway Code / DVSA; exact rule not recorded",
+    "review_status": "seen_by_4_of_5",
+    "used_in": [
+      "theory-mock-2-v4 (produced, not published)"
+    ]
+  },
+  {
+    "id": "uk-theory-mock2-18",
+    "series": "uk-driving-theory",
+    "topic": "Vulnerable road users",
+    "question": "You are turning left into a side road and a pedestrian is crossing it. Who has priority?",
+    "options": [
+      "You, because you are already turning",
+      "Whoever arrived at the junction first",
+      "The pedestrian, so you should give way",
+      "The pedestrian only if they are on a zebra crossing"
+    ],
+    "answer_index": 2,
+    "explanation": "Highway Code rule H2: give way to pedestrians crossing or waiting to cross a road you are turning into.",
+    "wrong_reasons": {
+      "0": "Turning does not give you priority over someone already crossing.",
+      "1": "Arrival time does not decide priority here.",
+      "3": "The rule applies at any junction, not only zebra crossings."
+    },
+    "sign": null,
+    "source": "The Highway Code (GOV.UK), Rule H2",
+    "review_status": "seen_by_4_of_5",
+    "used_in": [
+      "theory-mock-2-v4 (produced, not published)"
+    ]
+  },
+  {
+    "id": "uk-theory-mock2-19",
+    "series": "uk-driving-theory",
+    "topic": "Road and traffic signs",
+    "question": "What does this sign mean?",
+    "options": [
+      "No waiting",
+      "No stopping (clearway)",
+      "No parking in town",
+      "End of controlled parking"
+    ],
+    "answer_index": 1,
+    "explanation": "A red cross on a blue disc marks a clearway: you must not stop except in an emergency.",
+    "wrong_reasons": {
+      "0": "No waiting is shown by one red diagonal line on a blue disc, not a cross.",
+      "2": "There is no sign with that meaning; parking limits use other signs and plates.",
+      "3": "The end of a controlled zone is shown by a different sign."
+    },
+    "sign": "Blue circle with a red border and a red cross",
+    "source": "GOV.UK Highway Code / DVSA; exact rule not recorded",
+    "review_status": "revised_seen_by_chatgpt_only",
+    "used_in": [
+      "theory-mock-2-v4 (produced, not published)"
+    ]
+  },
+  {
+    "id": "uk-theory-mock2-20",
+    "series": "uk-driving-theory",
+    "topic": "Alertness",
+    "question": "You feel sleepy on a long motorway journey. What should you do?",
+    "options": [
+      "Open a window and turn the radio up",
+      "Drive faster to finish sooner",
+      "Stop in a safe place and rest",
+      "Switch lanes frequently to stay awake"
+    ],
+    "answer_index": 2,
+    "explanation": "Plan breaks, and if you feel drowsy stop at a safe place, such as a service area, and take a short rest.",
+    "wrong_reasons": {
+      "0": "The effect lasts only a few minutes and does not cure tiredness.",
+      "1": "Driving faster while tired makes any mistake more serious.",
+      "3": "Changing lanes needlessly adds risk and does not cure tiredness."
+    },
+    "sign": null,
+    "source": "GOV.UK Highway Code / DVSA; exact rule not recorded",
+    "review_status": "seen_by_4_of_5",
+    "used_in": [
+      "theory-mock-2-v4 (produced, not published)"
+    ]
+  },
+  {
+    "id": "uk-theory-mock2-21",
+    "series": "uk-driving-theory",
+    "topic": "Vehicle handling",
+    "question": "What is the best way to control your speed on a long, steep downhill road?",
+    "options": [
+      "Coast in neutral",
+      "Ride the brakes lightly all the way down",
+      "Switch the engine off",
+      "Select a lower gear in good time"
+    ],
+    "answer_index": 3,
+    "explanation": "Use a lower gear so engine braking helps keep speed under control, and use the brakes only as needed.",
+    "wrong_reasons": {
+      "0": "Coasting gives you less control, and engine braking is lost.",
+      "1": "Constant braking can overheat the brakes so they fade.",
+      "2": "Without the engine you can lose power steering and brake assistance."
+    },
+    "sign": null,
+    "source": "GOV.UK Highway Code / DVSA; exact rule not recorded",
+    "review_status": "seen_by_4_of_5",
+    "used_in": [
+      "theory-mock-2-v4 (produced, not published)"
+    ]
+  },
+  {
+    "id": "uk-theory-mock2-22",
+    "series": "uk-driving-theory",
+    "topic": "Other types of vehicle",
+    "question": "You are behind a long vehicle approaching a junction. It signals left but swings out to the right first. What should you do?",
+    "options": [
+      "Stay back and not try to pass it on its left",
+      "Overtake on its left side",
+      "Pass quickly on its right",
+      "Sound your horn and edge forward"
+    ],
+    "answer_index": 0,
+    "explanation": "Long vehicles need extra room to turn; stay back and give them space.",
+    "wrong_reasons": {
+      "1": "The vehicle may turn left across you while swinging out to the right.",
+      "2": "Passing on the right puts you in the vehicle's path as it swings out.",
+      "3": "Edging forward puts you in the swing path."
+    },
+    "sign": null,
+    "source": "GOV.UK Highway Code / DVSA; exact rule not recorded",
+    "review_status": "seen_by_4_of_5",
+    "used_in": [
+      "theory-mock-2-v4 (produced, not published)"
+    ]
+  },
+  {
+    "id": "uk-theory-mock2-23",
+    "series": "uk-driving-theory",
+    "topic": "Attitude",
+    "question": "Another driver is behaving aggressively towards you. What should you do?",
+    "options": [
+      "Retaliate to show you are assertive",
+      "Brake sharply in front of them",
+      "Stay calm, avoid eye contact and do not retaliate",
+      "Stop and confront them"
+    ],
+    "answer_index": 2,
+    "explanation": "Do not let someone else's behaviour distract you. Keep calm and keep driving safely.",
+    "wrong_reasons": {
+      "0": "Retaliating escalates the situation.",
+      "1": "Brake-testing is dangerous and may cause a collision.",
+      "3": "Confronting someone in this state puts you at risk."
+    },
+    "sign": null,
+    "source": "GOV.UK Highway Code / DVSA; exact rule not recorded",
+    "review_status": "seen_by_4_of_5",
+    "used_in": [
+      "theory-mock-2-v4 (produced, not published)"
+    ]
+  },
+  {
+    "id": "uk-theory-mock2-24",
+    "series": "uk-driving-theory",
+    "topic": "Motorway rules",
+    "question": "You are joining a motorway from a slip road. What should you do?",
+    "options": [
+      "Stop at the end of the slip road and wait for a gap",
+      "Match your speed to the traffic in the left-hand lane and give priority to vehicles already on the motorway",
+      "Force your way into the first gap",
+      "Use the hard shoulder to speed up"
+    ],
+    "answer_index": 1,
+    "explanation": "Use the slip road to match the speed of traffic, give priority, and merge smoothly.",
+    "wrong_reasons": {
+      "0": "Stopping on a slip road is usually unsafe and leaves you no speed to merge; slow or stop only if you cannot join safely.",
+      "2": "Vehicles on the motorway have priority, so forcing in is unsafe.",
+      "3": "Do not use the hard shoulder to speed up when joining a motorway."
+    },
+    "sign": null,
+    "source": "GOV.UK Highway Code / DVSA; exact rule not recorded",
+    "review_status": "revised_seen_by_chatgpt_only",
+    "used_in": [
+      "theory-mock-2-v4 (produced, not published)"
+    ]
+  },
+  {
+    "id": "uk-theory-mock2-25",
+    "series": "uk-driving-theory",
+    "topic": "Road and traffic signs",
+    "question": "What does this traffic light signal mean?",
+    "options": [
+      "Get ready and move off immediately",
+      "Proceed with caution",
+      "Stop and wait at the stop line",
+      "The lights are faulty"
+    ],
+    "answer_index": 2,
+    "explanation": "Red and amber together means stop. Do not move off until the green light shows.",
+    "wrong_reasons": {
+      "0": "Red and amber together does not allow you to move off yet.",
+      "1": "Red and amber together means stop; you must wait for the green light.",
+      "3": "This is a normal part of the sequence, not a fault."
+    },
+    "sign": "Traffic lights showing red and amber together",
+    "source": "GOV.UK Highway Code / DVSA; exact rule not recorded",
+    "review_status": "revised_seen_by_chatgpt_only",
+    "used_in": [
+      "theory-mock-2-v4 (produced, not published)"
+    ]
+  },
+  {
+    "id": "uk-theory-mock2-26",
+    "series": "uk-driving-theory",
+    "topic": "Vulnerable road users",
+    "question": "How should you pass horse riders on the road?",
+    "options": [
+      "Pass wide and slowly, at under 10 mph and leave at least 2 metres",
+      "Pass quickly to get past",
+      "Sound your horn to warn them",
+      "Pass close and rev your engine to warn them"
+    ],
+    "answer_index": 0,
+    "explanation": "Be patient, pass wide and slowly, and avoid sudden noises.",
+    "wrong_reasons": {
+      "1": "Speed and noise may spook the horse and its rider.",
+      "2": "A horn can frighten the horse.",
+      "3": "Revving and passing close can startle the horse."
+    },
+    "sign": null,
+    "source": "The Highway Code (GOV.UK), Rule 163",
+    "review_status": "revised_seen_by_chatgpt_only",
+    "used_in": [
+      "theory-mock-2-v4 (produced, not published)"
+    ]
+  },
+  {
+    "id": "uk-theory-mock2-27",
+    "series": "uk-driving-theory",
+    "topic": "Documents",
+    "question": "You develop a medical condition that may affect your driving. What must you do?",
+    "options": [
+      "Tell your insurer only",
+      "Carry on if you feel fine",
+      "Stop driving for a week, then carry on as before",
+      "Tell the DVLA"
+    ],
+    "answer_index": 3,
+    "explanation": "You must tell the DVLA about any condition that could affect safe driving.",
+    "wrong_reasons": {
+      "0": "Telling only your insurer does not meet the legal duty to tell the DVLA.",
+      "1": "Feeling fine does not remove the legal duty to report the condition.",
+      "2": "Time off does not replace informing the DVLA."
+    },
+    "sign": null,
+    "source": "DVLA guidance (GOV.UK)",
+    "review_status": "seen_by_4_of_5",
+    "used_in": [
+      "theory-mock-2-v4 (produced, not published)"
+    ]
+  },
+  {
+    "id": "uk-theory-mock2-28",
+    "series": "uk-driving-theory",
+    "topic": "Safety margins",
+    "question": "When should you use your front fog lights?",
+    "options": [
+      "Whenever it is dark",
+      "When visibility is seriously reduced, generally under about 100 metres",
+      "Whenever it is raining",
+      "Never in towns"
+    ],
+    "answer_index": 1,
+    "explanation": "Use fog lights only when visibility is seriously reduced, and switch them off when it improves.",
+    "wrong_reasons": {
+      "0": "Fog lights are not for general night driving and can dazzle others.",
+      "2": "Rain alone does not require fog lights.",
+      "3": "There is no blanket ban in towns; use depends on visibility."
+    },
+    "sign": null,
+    "source": "GOV.UK Highway Code / DVSA; exact rule not recorded",
+    "review_status": "seen_by_4_of_5",
+    "used_in": [
+      "theory-mock-2-v4 (produced, not published)"
+    ]
+  },
+  {
+    "id": "uk-theory-mock2-29",
+    "series": "uk-driving-theory",
+    "topic": "Incidents, accidents and emergencies",
+    "question": "Your car stalls on a level crossing. What should you do first?",
+    "options": [
+      "Get everyone out and clear of the crossing",
+      "Try to restart the engine",
+      "Wait inside with the doors closed",
+      "Push the car off the crossing with your passengers"
+    ],
+    "answer_index": 0,
+    "explanation": "Get everyone out and away, then use the railway telephone to tell the signal operator.",
+    "wrong_reasons": {
+      "1": "Do not delay; a train could be coming.",
+      "2": "Waiting inside puts everyone at serious risk.",
+      "3": "Pushing may not be possible in time."
+    },
+    "sign": null,
+    "source": "GOV.UK Highway Code / DVSA; exact rule not recorded",
+    "review_status": "seen_by_4_of_5",
+    "used_in": [
+      "theory-mock-2-v4 (produced, not published)"
+    ]
+  },
+  {
+    "id": "uk-theory-mock2-30",
+    "series": "uk-driving-theory",
+    "topic": "Road and traffic signs",
+    "question": "What does this sign mean?",
+    "options": [
+      "No cycling",
+      "Route for pedal cycles only",
+      "Cycle parking",
+      "Warning: cyclists ahead"
+    ],
+    "answer_index": 1,
+    "explanation": "Blue circular signs give orders. Here, only pedal cycles may use the route.",
+    "wrong_reasons": {
+      "0": "A 'no cycling' sign is a red ring around the bicycle.",
+      "2": "Cycle parking signs are not circular route signs.",
+      "3": "A warning sign is a red triangle, not a blue circle."
+    },
+    "sign": "Blue circle with a white bicycle",
+    "source": "GOV.UK Highway Code / DVSA; exact rule not recorded",
+    "review_status": "seen_by_4_of_5",
+    "used_in": [
+      "theory-mock-2-v4 (produced, not published)"
+    ]
+  },
+  {
+    "id": "uk-theory-mock2-31",
+    "series": "uk-driving-theory",
+    "topic": "Vehicle loading",
+    "question": "How does a heavy load on a roof box or roof rack affect your car?",
+    "options": [
+      "It makes the car more stable",
+      "It has no effect on handling",
+      "It improves braking",
+      "It makes the car less stable"
+    ],
+    "answer_index": 3,
+    "explanation": "Heavy roof loads raise the centre of gravity and reduce stability, especially in crosswinds and corners.",
+    "wrong_reasons": {
+      "0": "A high load raises the centre of gravity, which makes stability worse.",
+      "1": "A high, heavy load does affect cornering and stability.",
+      "2": "Extra weight lengthens braking distances."
+    },
+    "sign": null,
+    "source": "GOV.UK Highway Code / DVSA; exact rule not recorded",
+    "review_status": "seen_by_4_of_5",
+    "used_in": [
+      "theory-mock-2-v4 (produced, not published)"
+    ]
+  },
+  {
+    "id": "uk-theory-mock2-32",
+    "series": "uk-driving-theory",
+    "topic": "Hazard awareness",
+    "question": "You are dazzled by oncoming headlights at night. What should you do?",
+    "options": [
+      "Slow down and stop if you have to",
+      "Flash your headlights",
+      "Close your eyes for a moment",
+      "Look straight at the lights"
+    ],
+    "answer_index": 0,
+    "explanation": "Slow down, look to the nearside edge of the road and stop if you cannot see.",
+    "wrong_reasons": {
+      "1": "Flashing may dazzle them and does not help you see.",
+      "2": "Closing your eyes while moving is dangerous.",
+      "3": "Staring at the lights worsens the dazzle."
+    },
+    "sign": null,
+    "source": "GOV.UK Highway Code / DVSA; exact rule not recorded",
+    "review_status": "seen_by_4_of_5",
+    "used_in": [
+      "theory-mock-2-v4 (produced, not published)"
+    ]
+  },
+  {
+    "id": "uk-theory-mock2-33",
+    "series": "uk-driving-theory",
+    "topic": "Safety and your vehicle",
+    "question": "The ABS warning light stays on while you are driving. What does it mean?",
+    "options": [
+      "Your brakes have failed completely",
+      "A tyre is flat",
+      "There is a fault with the ABS, though normal braking should still work",
+      "The handbrake is on"
+    ],
+    "answer_index": 2,
+    "explanation": "Get the ABS checked soon. Allow extra distance as it may not prevent wheel lock.",
+    "wrong_reasons": {
+      "0": "The normal braking system should still work.",
+      "1": "The ABS warning light shows an anti-lock braking system fault, not a flat tyre.",
+      "3": "A handbrake has its own warning light."
+    },
+    "sign": null,
+    "source": "GOV.UK Highway Code / DVSA; exact rule not recorded",
+    "review_status": "revised_seen_by_chatgpt_only",
+    "used_in": [
+      "theory-mock-2-v4 (produced, not published)"
+    ]
+  },
+  {
+    "id": "uk-theory-mock2-34",
+    "series": "uk-driving-theory",
+    "topic": "Rules of the road",
+    "question": "While driving in a built-up area, when must you not sound your horn unless another road user poses a danger?",
+    "options": [
+      "Between 10.00 pm and 6.00 am",
+      "Between 9.00 pm and 5.00 am",
+      "At any time",
+      "Between 11.30 pm and 7.00 am"
+    ],
+    "answer_index": 3,
+    "explanation": "Never sound the horn aggressively, and not in built-up areas from 11.30 pm to 7.00 am except when another road user is a danger.",
+    "wrong_reasons": {
+      "0": "That is not the time period set out in the Highway Code.",
+      "1": "That is not the time period set out in the Highway Code.",
+      "2": "The night-time restriction applies only between 11.30 pm and 7.00 am, not at all times."
+    },
+    "sign": null,
+    "source": "The Highway Code (GOV.UK), Rule 112",
+    "review_status": "revised_seen_by_chatgpt_only",
+    "used_in": [
+      "theory-mock-2-v4 (produced, not published)"
+    ]
+  },
+  {
+    "id": "uk-theory-mock2-35",
+    "series": "uk-driving-theory",
+    "topic": "Vulnerable road users",
+    "question": "What is the recommended way to open your car door to reduce the risk to passing cyclists?",
+    "options": [
+      "Open it quickly, then check",
+      "Check only your mirror",
+      "Use the hand furthest from the door so you turn and look over your shoulder",
+      "Open it halfway and wait"
+    ],
+    "answer_index": 2,
+    "explanation": "Opening with the far hand makes you look behind you, so you spot cyclists and motorcyclists.",
+    "wrong_reasons": {
+      "0": "Opening first and checking later is the cause of 'dooring' collisions.",
+      "1": "A mirror does not show everyone approaching close to the car.",
+      "3": "Half-opening still puts the door in the cyclist's path."
+    },
+    "sign": null,
+    "source": "GOV.UK Highway Code / DVSA; exact rule not recorded",
+    "review_status": "seen_by_4_of_5",
+    "used_in": [
+      "theory-mock-2-v4 (produced, not published)"
+    ]
+  },
+  {
+    "id": "uk-theory-mock2-36",
+    "series": "uk-driving-theory",
+    "topic": "Road and traffic signs",
+    "question": "What does this sign warn of?",
+    "options": [
+      "Slippery road",
+      "Uneven road",
+      "Road works",
+      "Steep hill downwards"
+    ],
+    "answer_index": 0,
+    "explanation": "Slow down and avoid harsh braking or steering where the sign warns of a slippery road.",
+    "wrong_reasons": {
+      "1": "An uneven road sign shows bumps.",
+      "2": "Road works sign shows a person digging.",
+      "3": "A steep hill sign shows a gradient percentage."
+    },
+    "sign": "Red triangle with a car showing skid marks",
+    "source": "GOV.UK Highway Code / DVSA; exact rule not recorded",
+    "review_status": "seen_by_4_of_5",
+    "used_in": [
+      "theory-mock-2-v4 (produced, not published)"
+    ]
+  },
+  {
+    "id": "uk-theory-mock2-37",
+    "series": "uk-driving-theory",
+    "topic": "Safety margins",
+    "question": "Your speed doubles. What happens to your braking distance?",
+    "options": [
+      "It doubles",
+      "It stays the same",
+      "It becomes about four times longer",
+      "It increases by about half"
+    ],
+    "answer_index": 2,
+    "explanation": "Braking distance increases with the square of speed: 20 mph is 6 m, 40 mph is 24 m.",
+    "wrong_reasons": {
+      "0": "That would underestimate it.",
+      "1": "Speed has a big effect on braking distance.",
+      "3": "That would underestimate it."
+    },
+    "sign": null,
+    "source": "GOV.UK Highway Code / DVSA; exact rule not recorded",
+    "review_status": "seen_by_4_of_5",
+    "used_in": [
+      "theory-mock-2-v4 (produced, not published)"
+    ]
+  },
+  {
+    "id": "uk-theory-mock2-38",
+    "series": "uk-driving-theory",
+    "topic": "Hazard awareness",
+    "question": "You are approaching a junction where your view is blocked. What should you do?",
+    "options": [
+      "Rev the engine and go quickly",
+      "Approach slowly and stop, edging forward until you can see",
+      "Sound your horn and drive across",
+      "Rely on other drivers to give way"
+    ],
+    "answer_index": 1,
+    "explanation": "Approach slowly, be ready to stop and creep forward until you can see clearly.",
+    "wrong_reasons": {
+      "0": "Speed gives you less time to react.",
+      "2": "A horn does not tell you what is coming.",
+      "3": "You cannot assume others will give way."
+    },
+    "sign": null,
+    "source": "GOV.UK Highway Code / DVSA; exact rule not recorded",
+    "review_status": "seen_by_4_of_5",
+    "used_in": [
+      "theory-mock-2-v4 (produced, not published)"
+    ]
+  },
+  {
+    "id": "uk-theory-mock2-39",
+    "series": "uk-driving-theory",
+    "topic": "Incidents, accidents and emergencies",
+    "question": "A casualty is not breathing and a defibrillator (AED) arrives. What should you do?",
+    "options": [
+      "Switch it on and follow its spoken instructions",
+      "Wait for the ambulance before using it",
+      "Use it only if you are trained",
+      "Remove the pads after one shock"
+    ],
+    "answer_index": 0,
+    "explanation": "AEDs give clear spoken instructions. Early CPR and defibrillation save lives.",
+    "wrong_reasons": {
+      "1": "Delay reduces the casualty's chance of survival.",
+      "2": "AEDs are designed to be used by anyone.",
+      "3": "The pads stay on until help arrives."
+    },
+    "sign": null,
+    "source": "GOV.UK / DVSA theory test topic update (CPR and AED)",
+    "review_status": "seen_by_4_of_5",
+    "used_in": [
+      "theory-mock-2-v4 (produced, not published)"
+    ]
+  },
+  {
+    "id": "uk-theory-mock2-40",
+    "series": "uk-driving-theory",
+    "topic": "Road and traffic signs",
+    "question": "What do white diagonal stripes inside a solid white line mean?",
+    "options": [
+      "A parking bay",
+      "An overtaking lane",
+      "A bus stop",
+      "You must not enter the marked area except in an emergency"
+    ],
+    "answer_index": 3,
+    "explanation": "Where the stripes are enclosed by solid white lines you must not enter the area except in an emergency.",
+    "wrong_reasons": {
+      "0": "Parking bays are rectangular boxes with their own markings.",
+      "1": "The marking is for separating traffic, not overtaking.",
+      "2": "Bus stops use different markings and signs."
+    },
+    "sign": "White diagonal stripes bounded by a solid white line on the road",
+    "source": "The Highway Code (GOV.UK), Rule 130",
+    "review_status": "revised_seen_by_chatgpt_only",
+    "used_in": [
+      "theory-mock-2-v4 (produced, not published)"
+    ]
+  },
+  {
+    "id": "uk-theory-mock2-41",
+    "series": "uk-driving-theory",
+    "topic": "Other types of vehicle",
+    "question": "An ambulance with flashing blue lights and siren approaches from behind. What should you do?",
+    "options": [
+      "Pull in safely and let it pass without breaking the law",
+      "Brake sharply in the middle of the road",
+      "Speed up to stay ahead",
+      "Stay in your lane as normal"
+    ],
+    "answer_index": 0,
+    "explanation": "Do not break traffic laws, such as running a red light, to make way.",
+    "wrong_reasons": {
+      "1": "Sudden braking in the road is dangerous.",
+      "2": "Speeding up could cause a crash.",
+      "3": "You should help it pass if you can do so safely."
+    },
+    "sign": null,
+    "source": "GOV.UK Highway Code / DVSA; exact rule not recorded",
+    "review_status": "seen_by_4_of_5",
+    "used_in": [
+      "theory-mock-2-v4 (produced, not published)"
+    ]
+  },
+  {
+    "id": "uk-theory-mock2-42",
+    "series": "uk-driving-theory",
+    "topic": "Safety and your vehicle",
+    "question": "When should you check your tyre pressures?",
+    "options": [
+      "Straight after a long drive",
+      "Only at the MOT",
+      "Only after a puncture",
+      "When the tyres are cold"
+    ],
+    "answer_index": 3,
+    "explanation": "Check pressures regularly, including the spare, and when the tyres are cold.",
+    "wrong_reasons": {
+      "0": "Warm tyres give a higher reading.",
+      "1": "Pressures can drop between yearly tests.",
+      "2": "Checks should be regular, not just after a puncture."
+    },
+    "sign": null,
+    "source": "GOV.UK Highway Code / DVSA; exact rule not recorded",
+    "review_status": "seen_by_4_of_5",
+    "used_in": [
+      "theory-mock-2-v4 (produced, not published)"
+    ]
+  },
+  {
+    "id": "uk-theory-mock2-43",
+    "series": "uk-driving-theory",
+    "topic": "Vulnerable road users",
+    "question": "At a pelican crossing the amber light is flashing. What should you do?",
+    "options": [
+      "Stop and wait for green",
+      "Speed up to clear it",
+      "Give way to pedestrians on the crossing; go if it is clear",
+      "Sound your horn"
+    ],
+    "answer_index": 2,
+    "explanation": "A flashing amber means give way to anyone on the crossing, otherwise you may proceed.",
+    "wrong_reasons": {
+      "0": "Stopping is not required if the crossing is clear.",
+      "1": "Rushing through can hit pedestrians who are still crossing.",
+      "3": "A horn does not give you priority."
+    },
+    "sign": null,
+    "source": "GOV.UK Highway Code / DVSA; exact rule not recorded",
+    "review_status": "seen_by_4_of_5",
+    "used_in": [
+      "theory-mock-2-v4 (produced, not published)"
+    ]
+  },
+  {
+    "id": "uk-theory-mock2-44",
+    "series": "uk-driving-theory",
+    "topic": "Motorway rules",
+    "question": "Your car breaks down on a motorway and you can get out safely. Where should you wait?",
+    "options": [
+      "Behind the barrier, away from the traffic",
+      "Inside the car on the hard shoulder",
+      "Beside the car",
+      "Walking along the hard shoulder"
+    ],
+    "answer_index": 0,
+    "explanation": "Leave by the left-hand doors, get everyone behind the barrier and call for help.",
+    "wrong_reasons": {
+      "1": "A parked car on the hard shoulder can be hit.",
+      "2": "Standing beside the car keeps you close to moving traffic.",
+      "3": "Walking along it keeps you close to fast traffic."
+    },
+    "sign": null,
+    "source": "GOV.UK Highway Code / DVSA; exact rule not recorded",
+    "review_status": "revised_seen_by_chatgpt_only",
+    "used_in": [
+      "theory-mock-2-v4 (produced, not published)"
+    ]
+  },
+  {
+    "id": "uk-theory-mock2-45",
+    "series": "uk-driving-theory",
+    "topic": "Rules of the road",
+    "question": "Zigzag lines mark each side of a zebra crossing. What must you NOT do?",
+    "options": [
+      "Give way to pedestrians",
+      "Park on the zigzag lines",
+      "Slow down",
+      "Check your mirrors"
+    ],
+    "answer_index": 1,
+    "explanation": "Parking is not allowed on the zigzag lines, and you must not overtake the moving vehicle nearest the crossing.",
+    "wrong_reasons": {
+      "0": "Giving way is required.",
+      "2": "Slowing down is sensible.",
+      "3": "Checking mirrors is normal good practice."
+    },
+    "sign": "Zigzag lines either side of a zebra crossing",
+    "source": "The Highway Code (GOV.UK), Rule 191",
+    "review_status": "seen_by_4_of_5",
+    "used_in": [
+      "theory-mock-2-v4 (produced, not published)"
+    ]
+  },
+  {
+    "id": "uk-theory-mock2-46",
+    "series": "uk-driving-theory",
+    "topic": "Road and traffic signs",
+    "question": "What does this warning sign mean?",
+    "options": [
+      "Level crossing with a barrier",
+      "Tram crossing",
+      "Railway station ahead",
+      "Level crossing without a barrier or gate"
+    ],
+    "answer_index": 3,
+    "explanation": "Without a barrier, look and listen for trains and be ready to stop.",
+    "wrong_reasons": {
+      "0": "A barrier crossing sign shows a barrier or gate.",
+      "1": "Tram warning signs show a tram.",
+      "2": "A station is not warned of with this sign."
+    },
+    "sign": "Red triangle with a steam train symbol",
+    "source": "GOV.UK Highway Code / DVSA; exact rule not recorded",
+    "review_status": "seen_by_4_of_5",
+    "used_in": [
+      "theory-mock-2-v4 (produced, not published)"
+    ]
+  },
+  {
+    "id": "uk-theory-mock2-47",
+    "series": "uk-driving-theory",
+    "topic": "Vehicle handling",
+    "question": "You have to brake hard in an emergency in a car with ABS. What should you do?",
+    "options": [
+      "Pump the brake pedal",
+      "Press the brake pedal firmly and keep the pressure on",
+      "Brake lightly",
+      "Use the handbrake"
+    ],
+    "answer_index": 1,
+    "explanation": "ABS helps stop the wheels locking so you keep steering control; keep the pedal pressed until you have slowed enough.",
+    "wrong_reasons": {
+      "0": "Pumping defeats the ABS.",
+      "2": "Light braking will not stop you in time.",
+      "3": "The handbrake can lock the rear wheels."
+    },
+    "sign": null,
+    "source": "The Highway Code (GOV.UK), Rule 120",
+    "review_status": "revised_seen_by_chatgpt_only",
+    "used_in": [
+      "theory-mock-2-v4 (produced, not published)"
+    ]
+  },
+  {
+    "id": "uk-theory-mock2-48",
+    "series": "uk-driving-theory",
+    "topic": "Incidents, accidents and emergencies",
+    "question": "A motorcyclist is injured at a crash. What should you do about their helmet?",
+    "options": [
+      "Take it off straight away",
+      "Take it off to check the pulse",
+      "Leave it on unless it is essential to remove it and you are trained to do so",
+      "Loosen the straps and remove it"
+    ],
+    "answer_index": 2,
+    "explanation": "Only remove a helmet if it is essential and you are trained to do so, for example to keep the airway open.",
+    "wrong_reasons": {
+      "0": "Removing a helmet can worsen a neck injury.",
+      "1": "You can check without removing it.",
+      "3": "Do not move the head unnecessarily."
+    },
+    "sign": null,
+    "source": "The Highway Code (GOV.UK), Rule 283",
+    "review_status": "not_seen_final_wording",
+    "used_in": [
+      "theory-mock-2-v4 (produced, not published)"
+    ]
+  },
+  {
+    "id": "uk-theory-mock2-49",
+    "series": "uk-driving-theory",
+    "topic": "Road and traffic signs",
+    "question": "What do direction signs with a green background show?",
+    "options": [
+      "Motorway routes",
+      "Primary routes",
+      "Local routes",
+      "Tourist destinations"
+    ],
+    "answer_index": 1,
+    "explanation": "Green is primary routes, blue is motorways, white is local and brown is tourist.",
+    "wrong_reasons": {
+      "0": "Motorway signs have a blue background.",
+      "2": "Local signs use a white background.",
+      "3": "Tourist signs have a brown background."
+    },
+    "sign": "Direction sign with a green background and white lettering",
+    "source": "GOV.UK Highway Code / DVSA; exact rule not recorded",
+    "review_status": "seen_by_4_of_5",
+    "used_in": [
+      "theory-mock-2-v4 (produced, not published)"
+    ]
+  },
+  {
+    "id": "uk-theory-mock2-50",
+    "series": "uk-driving-theory",
+    "topic": "Rules of the road",
+    "question": "At a roundabout, which traffic should you give way to?",
+    "options": [
+      "Traffic from your left",
+      "Vehicles leaving the roundabout",
+      "Nobody if you are in the right lane",
+      "Traffic approaching from your right"
+    ],
+    "answer_index": 3,
+    "explanation": "Give priority to traffic approaching from your right, unless signs, markings or lights say otherwise.",
+    "wrong_reasons": {
+      "0": "Priority is for traffic on the roundabout, which comes from the right.",
+      "1": "You give way to traffic already on the roundabout.",
+      "2": "Lane position does not give you priority."
+    },
+    "sign": null,
+    "source": "The Highway Code (GOV.UK), Rule 185",
+    "review_status": "revised_seen_by_chatgpt_only",
+    "used_in": [
+      "theory-mock-2-v4 (produced, not published)"
+    ]
+  }
+]

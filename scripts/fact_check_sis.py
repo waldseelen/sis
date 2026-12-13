@@ -41,6 +41,16 @@ def load_questions(path: Path) -> list[dict]:
     questions, problems, seen = [], [], set()
     for i, q in enumerate(items, 1):
         qid = str(q.get("id") or f"Q{i}")
+        q = dict(q)
+        # channels/<kanal>/sorular/*.json stores the answer as a 0-based index.
+        index, raw_options = q.get("answer_index"), q.get("options") or []
+        if not q.get("answer") and isinstance(index, int) and 0 <= index < len(raw_options):
+            q["answer"] = raw_options[index]
+        # The spoken reasons for wrong options are reviewed together with the explanation.
+        reasons = q.get("wrong_reasons") or {}
+        if reasons and q.get("explanation"):
+            spoken = " ".join(f"[{'ABCDEF'[int(k)]}] {v}" for k, v in sorted(reasons.items()))
+            q["explanation"] = f"{q['explanation']} Why the others are wrong: {spoken}"
         q = {"id": qid, "prompt": str(q.get("prompt") or q.get("question") or "").strip(),
              "options": [str(o).strip() for o in q.get("options") or []],
              "answer": str(q.get("answer") or "").strip(),

@@ -1,0 +1,892 @@
+{
+ "_about": "PT_LONG_01 content: 30 US road-sign questions, one video. Source: pt_v12_segments.json (ASR text, fixed by hand) plus 5 replacements proposed by a web verification pass (2026-12-10). Sources: FHWA MUTCD 2009 Rev 1+2 pages (parts 2B, 2C, 8B), California Driver Handbook. Selected questions now include 2023 MUTCD references. Full content, explanation, and sign-art review is pending.",
+ "title": "Road Sign Test: 30 Questions, Hardest First",
+ "intro_hook": "Thirty road signs, hardest first. Can you get them all?",
+ "outro_title": "You finished 30 road signs",
+ "outro_subtitle": "Hardest first. Subscribe for the next road sign test.",
+ "cover_word": "HARDEST",
+ "watermark": "PASS TEST",
+ "questions": [
+  {
+   "id": "LP01",
+   "difficulty": 1,
+   "correct": "C",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Pass with care",
+     "sign": "pass_with_care"
+    },
+    {
+     "letter": "B",
+     "text": "Do not pass",
+     "sign": "do_not_pass"
+    },
+    {
+     "letter": "C",
+     "text": "No right turn",
+     "sign": "no_right_turn"
+    }
+   ],
+   "explainText": "Not A. That is the pass with care sign. Not B. That is the do not pass sign.",
+   "answerExplain": "The picture in the red circle shows what you cannot do.",
+   "source_seg": "Q1",
+   "basis": "2B: R3-1 No Right Turn; distractors R4-2, R4-1 verified by name.",
+   "sources": [
+    "https://mutcd.fhwa.dot.gov/htm/2009r1r2/part2/part2b.htm"
+   ]
+  },
+  {
+   "id": "LP04",
+   "difficulty": 2,
+   "correct": "B",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Left lane must turn left",
+     "sign": "lane_turn_left"
+    },
+    {
+     "letter": "B",
+     "text": "No pedestrian crossing",
+     "sign": "no_ped_crossing"
+    },
+    {
+     "letter": "C",
+     "text": "Trucks are not allowed",
+     "sign": "no_trucks"
+    }
+   ],
+   "explainText": "Not A. That is the left lane must turn left sign. Not C. That is the no truck sign.",
+   "answerExplain": "Pedestrians must not cross the road at this location.",
+   "source_seg": "Q4",
+   "basis": "2B: R9-3 No Pedestrian Crossing; R5-2 No Trucks; A is the left-turn variant of R3-7 (2023 MUTCD 2B.28).",
+   "sources": [
+    "https://mutcd.fhwa.dot.gov/pdfs/11th_Edition/Chapter2b.pdf#page=28",
+    "https://mutcd.fhwa.dot.gov/htm/2009r1r2/part2/part2b.htm"
+   ]
+  },
+  {
+   "id": "LP06",
+   "difficulty": 2,
+   "correct": "C",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Suggested safe speed 35 miles per hour",
+     "sign": "advisory_35"
+    },
+    {
+     "letter": "B",
+     "text": "Divided highway ahead",
+     "sign": "divided_highway"
+    },
+    {
+     "letter": "C",
+     "text": "T intersection ahead",
+     "sign": "t_intersection"
+    }
+   ],
+   "explainText": "Not A. That is the advisory speed plaque. Not B. That is the divided highway sign.",
+   "answerExplain": "The road ends at a T intersection, so you must turn left or right.",
+   "source_seg": "Q6",
+   "basis": "2C: W2-4 T Intersection verified; explanation corrected by the verifier.",
+   "sources": [
+    "https://mutcd.fhwa.dot.gov/htm/2009r1r2/part2/part2c.htm"
+   ]
+  },
+  {
+   "id": "LP07",
+   "difficulty": 2,
+   "correct": "C",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Deer may cross the road",
+     "sign": "deer"
+    },
+    {
+     "letter": "B",
+     "text": "Cross road ahead",
+     "sign": "cross_road"
+    },
+    {
+     "letter": "C",
+     "text": "Railroad crossing ahead",
+     "sign": "railroad"
+    }
+   ],
+   "explainText": "Not A. That is the deer crossing sign. Not B. That is the cross road sign.",
+   "answerExplain": "Look. Listen. Slow down and prepare to stop.",
+   "source_seg": "Q7",
+   "basis": "2C: W10-1 Highway-Rail Grade Crossing Advance Warning (P8 part 8B); W11-3 Large Animal; W2-1 Cross Road.",
+   "sources": [
+    "https://mutcd.fhwa.dot.gov/htm/2009r1r2/part2/part2c.htm",
+    "https://mutcd.fhwa.dot.gov/htm/2009r1r2/part8/part8b.htm"
+   ]
+  },
+  {
+   "id": "LP08",
+   "difficulty": 1,
+   "correct": "A",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Right turn ahead",
+     "sign": "right_turn_ahead"
+    },
+    {
+     "letter": "B",
+     "text": "Bump",
+     "sign": "bump"
+    },
+    {
+     "letter": "C",
+     "text": "Added lane",
+     "sign": "added_lane"
+    }
+   ],
+   "explainText": "Not B. That is the bump sign. Not C. That is the added lane sign.",
+   "answerExplain": "The road turns to the right. Slow down before the turn.",
+   "source_seg": "Q8",
+   "basis": "2C: W1-1R Turn (right); W8-1 Bump; W4-3 Added Lane.",
+   "sources": [
+    "https://mutcd.fhwa.dot.gov/htm/2009r1r2/part2/part2c.htm"
+   ]
+  },
+  {
+   "id": "LP09",
+   "difficulty": 1,
+   "correct": "C",
+   "options": [
+    {
+     "letter": "A",
+     "text": "No parking any time",
+     "sign": "no_parking"
+    },
+    {
+     "letter": "B",
+     "text": "No left turn",
+     "sign": "no_left_turn"
+    },
+    {
+     "letter": "C",
+     "text": "Wrong way",
+     "sign": "wrong_way"
+    }
+   ],
+   "explainText": "Not A. That is the no parking any time sign. Not B. That is the no left turn sign.",
+   "answerExplain": "When it is safe, back out or turn around.",
+   "source_seg": "Q9",
+   "basis": "2B: R5-1a Wrong Way; R7-1 No Parking Any Time; R3-2 No Left Turn. Wrong Way is the R5-1a legend (2023 MUTCD 2B.47).",
+   "sources": [
+    "https://mutcd.fhwa.dot.gov/pdfs/11th_Edition/Chapter2b.pdf#page=46",
+    "https://mutcd.fhwa.dot.gov/htm/2009r1r2/part2/part2b.htm",
+    "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/laws-and-rules-of-the-road/"
+   ]
+  },
+  {
+   "id": "LP10",
+   "difficulty": 1,
+   "correct": "C",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Divided highway ends",
+     "sign": "divided_highway_ends"
+    },
+    {
+     "letter": "B",
+     "text": "Railroad crossing ahead",
+     "sign": "railroad"
+    },
+    {
+     "letter": "C",
+     "text": "School zone",
+     "sign": "school_zone"
+    }
+   ],
+   "explainText": "Not A. That is the divided highway ends sign. Not B. That is the railroad crossing sign.",
+   "answerExplain": "You are near a school. Slow down and watch for children.",
+   "source_seg": "Q10",
+   "basis": "S1-1 School (five-sided, per the California handbook's school-sign description); W6-2 Divided Highway Ends.",
+   "sources": [
+    "https://mutcd.fhwa.dot.gov/htm/2009r1r2/part2/part2c.htm",
+    "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/laws-and-rules-of-the-road/"
+   ]
+  },
+  {
+   "id": "LP11",
+   "difficulty": 3,
+   "correct": "B",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Keep right of the obstruction",
+     "sign": "keep_right_obstruction"
+    },
+    {
+     "letter": "B",
+     "text": "No parking here",
+     "sign": "no_parking_here"
+    },
+    {
+     "letter": "C",
+     "text": "No pedestrian crossing",
+     "sign": "no_ped_crossing"
+    }
+   ],
+   "explainText": "Not A. That is the keep right sign. Not C. That is the no pedestrian crossing sign.",
+   "answerExplain": "A red circle with a red line through it shows what you cannot do.",
+   "source_seg": "Q11",
+   "basis": "2B: R8-3 No Parking (red circle with slash over P); R4-7 Keep Right; R9-3 No Pedestrian Crossing. Hardest: three prohibition signs look alike.",
+   "sources": [
+    "https://mutcd.fhwa.dot.gov/htm/2009r1r2/part2/part2b.htm"
+   ]
+  },
+  {
+   "id": "LP12",
+   "difficulty": 1,
+   "correct": "A",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Slow down and be ready to stop",
+     "sign": "yield"
+    },
+    {
+     "letter": "B",
+     "text": "Come to a full stop",
+     "sign": "stop"
+    },
+    {
+     "letter": "C",
+     "text": "Weight limit",
+     "sign": "weight_limit_10t"
+    }
+   ],
+   "explainText": "Not B. That is the stop sign. Not C. That is the weight limit sign.",
+   "answerExplain": "Let any vehicle, bicyclist or pedestrian pass before you go.",
+   "source_seg": "Q12",
+   "basis": "2B: R1-2 Yield, R1-1 Stop, R12-1 Weight Limit (2023 MUTCD 2B.64). Yield wording follows the California handbook phrasing.",
+   "sources": [
+    "https://mutcd.fhwa.dot.gov/pdfs/11th_Edition/Chapter2b.pdf#page=72",
+    "https://mutcd.fhwa.dot.gov/htm/2009r1r2/part2/part2b.htm",
+    "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/laws-and-rules-of-the-road/"
+   ]
+  },
+  {
+   "id": "LP13",
+   "difficulty": 2,
+   "correct": "B",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Railroad crossing",
+     "sign": "railroad"
+    },
+    {
+     "letter": "B",
+     "text": "One way traffic",
+     "sign": "one_way"
+    },
+    {
+     "letter": "C",
+     "text": "Slower traffic keep right",
+     "sign": "slower_keep_right"
+    }
+   ],
+   "explainText": "Not A. That is the railroad crossing sign. Not C. That is the slower traffic keep right sign.",
+   "answerExplain": "Traffic on this road moves only in the direction of the arrow.",
+   "source_seg": "Q13",
+   "basis": "2B: R6-1 One Way; R4-3 Slower Traffic Keep Right (ASR fixed: 'Slow or traffic keep right').",
+   "sources": [
+    "https://mutcd.fhwa.dot.gov/htm/2009r1r2/part2/part2b.htm"
+   ]
+  },
+  {
+   "id": "LP15",
+   "difficulty": 2,
+   "correct": "A",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Narrow bridge ahead",
+     "sign": "narrow_bridge"
+    },
+    {
+     "letter": "B",
+     "text": "Dead end",
+     "sign": "dead_end"
+    },
+    {
+     "letter": "C",
+     "text": "Deer may cross the road",
+     "sign": "deer"
+    }
+   ],
+   "explainText": "Not B. That is the dead end sign. Not C. That is the deer crossing sign.",
+   "answerExplain": "The bridge is narrow. Slow down.",
+   "source_seg": "Q15",
+   "basis": "2C: W5-2 Narrow Bridge; W14-1 Dead End (ASR fixed: 'Dead into head').",
+   "sources": [
+    "https://mutcd.fhwa.dot.gov/htm/2009r1r2/part2/part2c.htm"
+   ]
+  },
+  {
+   "id": "LP16",
+   "difficulty": 2,
+   "correct": "A",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Horses or riders may cross ahead",
+     "sign": "horses"
+    },
+    {
+     "letter": "B",
+     "text": "Pavement ends",
+     "sign": "pavement_ends"
+    },
+    {
+     "letter": "C",
+     "text": "Y intersection ahead",
+     "sign": "y_intersection"
+    }
+   ],
+   "explainText": "Not B. That is the pavement ends sign. Not C. That is the Y intersection sign.",
+   "answerExplain": "Slow down and give them space.",
+   "source_seg": "Q16",
+   "basis": "2C: W11-7 Equestrian; W8-3 Pavement Ends; W2-5 Y Intersection (ASR fixed: 'Why intersection').",
+   "sources": [
+    "https://mutcd.fhwa.dot.gov/htm/2009r1r2/part2/part2c.htm"
+   ]
+  },
+  {
+   "id": "LP17",
+   "difficulty": 2,
+   "correct": "C",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Do not enter",
+     "sign": "do_not_enter"
+    },
+    {
+     "letter": "B",
+     "text": "Weight limit",
+     "sign": "weight_limit_10t"
+    },
+    {
+     "letter": "C",
+     "text": "Trucks are not allowed",
+     "sign": "no_trucks"
+    }
+   ],
+   "explainText": "Not A. That is the do not enter sign. Not B. That is the weight limit sign.",
+   "answerExplain": "Trucks may not use this road.",
+   "source_seg": "Q17",
+   "basis": "2B: R5-2 No Trucks; R5-1 Do Not Enter; R12-1 Weight Limit (2023 MUTCD 2B.64).",
+   "sources": [
+    "https://mutcd.fhwa.dot.gov/pdfs/11th_Edition/Chapter2b.pdf#page=72",
+    "https://mutcd.fhwa.dot.gov/htm/2009r1r2/part2/part2b.htm"
+   ]
+  },
+  {
+   "id": "LP18",
+   "difficulty": 2,
+   "correct": "A",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Hill ahead",
+     "sign": "hill"
+    },
+    {
+     "letter": "B",
+     "text": "Slippery when wet",
+     "sign": "slippery"
+    },
+    {
+     "letter": "C",
+     "text": "Right turn ahead",
+     "sign": "right_turn_ahead"
+    }
+   ],
+   "explainText": "Not B. That is the slippery when wet sign. Not C. That is the right turn sign.",
+   "answerExplain": "Slow down on the hill.",
+   "source_seg": "Q18",
+   "basis": "2C: W7-1 Hill (2023 MUTCD 2C.14). W8-5 Slippery When Wet (ASR fixed: 'Slippery one what').",
+   "sources": [
+    "https://mutcd.fhwa.dot.gov/pdfs/11th_Edition/chapter2c.pdf#page=23",
+    "https://mutcd.fhwa.dot.gov/htm/2009r1r2/part2/part2c.htm"
+   ]
+  },
+  {
+   "id": "LP19",
+   "difficulty": 1,
+   "correct": "C",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Deer may cross the road",
+     "sign": "deer"
+    },
+    {
+     "letter": "B",
+     "text": "Divided highway ahead",
+     "sign": "divided_highway"
+    },
+    {
+     "letter": "C",
+     "text": "Lane ends",
+     "sign": "lane_ends_left"
+    }
+   ],
+   "explainText": "Not A. That is the deer crossing sign. Not B. That is the divided highway sign.",
+   "answerExplain": "The left lane ends. If you are in that lane, merge right when it is safe.",
+   "source_seg": "Q19",
+   "basis": "2C: W4-2 Lane Ends symbol, left lane ending (2023 MUTCD 2C.47). Distractor B is W6-1 Divided Highway (2C.20).",
+   "sources": [
+    "https://mutcd.fhwa.dot.gov/pdfs/11th_Edition/chapter2c.pdf#page=39",
+    "https://mutcd.fhwa.dot.gov/htm/2009r1r2/part2/part2c.htm"
+   ]
+  },
+  {
+   "id": "LP20",
+   "difficulty": 2,
+   "correct": "C",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Right turn ahead",
+     "sign": "right_turn_ahead"
+    },
+    {
+     "letter": "B",
+     "text": "Right lane ends",
+     "sign": "right_lane_ends"
+    },
+    {
+     "letter": "C",
+     "text": "Low shoulder ahead",
+     "sign": "low_shoulder"
+    }
+   ],
+   "explainText": "Not A. That is the right turn sign. Not B. That is the right lane ends sign.",
+   "answerExplain": "The road edge is lower than the pavement.",
+   "source_seg": "Q20",
+   "basis": "2C: W8-9 Low Shoulder; W1-1R Turn; W4-2 right-lane-ends symbol. W9-1 is the separate RIGHT LANE ENDS word sign.",
+   "sources": [
+    "https://mutcd.fhwa.dot.gov/htm/2009r1r2/part2/part2c.htm"
+   ]
+  },
+  {
+   "id": "LP21",
+   "difficulty": 2,
+   "correct": "A",
+   "options": [
+    {
+     "letter": "A",
+     "text": "One lane bridge ahead",
+     "sign": "one_lane_bridge"
+    },
+    {
+     "letter": "B",
+     "text": "Advisory exit speed 25 mph",
+     "sign": "exit_speed_25"
+    },
+    {
+     "letter": "C",
+     "text": "No outlet",
+     "sign": "no_outlet"
+    }
+   ],
+   "explainText": "Not B. That is the advisory exit speed sign. Not C. That is the no outlet sign.",
+   "answerExplain": "The bridge has only one lane. Watch for oncoming traffic.",
+   "source_seg": "Q21",
+   "basis": "2C: W5-3 One Lane Bridge; W13-2 Advisory Exit Speed (2023 MUTCD 2C.12, Figure 2C-3 shows EXIT 25 MPH); W14-2 No Outlet.",
+   "sources": [
+    "https://mutcd.fhwa.dot.gov/htm/2009r1r2/part2/part2c.htm"
+   ]
+  },
+  {
+   "id": "LP24",
+   "difficulty": 1,
+   "correct": "B",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Yield",
+     "sign": "yield"
+    },
+    {
+     "letter": "B",
+     "text": "No turns of any kind",
+     "sign": "no_turns"
+    },
+    {
+     "letter": "C",
+     "text": "One way traffic",
+     "sign": "one_way"
+    }
+   ],
+   "explainText": "Not A. That is the yield sign. Not C. That is the one way sign.",
+   "answerExplain": "Do not turn at this intersection.",
+   "source_seg": "Q24",
+   "basis": "2B: R3-3 No Turns; R1-2 Yield; R6-1 One Way.",
+   "sources": [
+    "https://mutcd.fhwa.dot.gov/htm/2009r1r2/part2/part2b.htm"
+   ]
+  },
+  {
+   "id": "LP27",
+   "difficulty": 2,
+   "correct": "A",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Y intersection ahead",
+     "sign": "y_intersection"
+    },
+    {
+     "letter": "B",
+     "text": "Traffic signal ahead",
+     "sign": "traffic_signal"
+    },
+    {
+     "letter": "C",
+     "text": "School zone",
+     "sign": "school_zone"
+    }
+   ],
+   "explainText": "Not B. That is the traffic signal ahead sign. Not C. That is the school zone sign.",
+   "answerExplain": "The road splits in two. Choose your lane early.",
+   "source_seg": "Q27",
+   "basis": "2C: W2-5 Y Intersection (ASR fixed: 'Why intersection'); W3-3 Signal Ahead; S1-1 School.",
+   "sources": [
+    "https://mutcd.fhwa.dot.gov/htm/2009r1r2/part2/part2c.htm"
+   ]
+  },
+  {
+   "id": "LP28",
+   "difficulty": 2,
+   "correct": "A",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Slower traffic keep right",
+     "sign": "slower_keep_right"
+    },
+    {
+     "letter": "B",
+     "text": "Pass with care",
+     "sign": "pass_with_care"
+    },
+    {
+     "letter": "C",
+     "text": "No turn on red",
+     "sign": "no_turn_on_red"
+    }
+   ],
+   "explainText": "Not B. That is the pass with care sign. Not C. That is the no turn on red sign.",
+   "answerExplain": "If you are traveling slower than other traffic, keep right.",
+   "source_seg": "Q28",
+   "basis": "2B: R4-3 Slower Traffic Keep Right; R4-2 Pass With Care; R10-11 No Turn on Red.",
+   "sources": [
+    "https://mutcd.fhwa.dot.gov/htm/2009r1r2/part2/part2b.htm"
+   ]
+  },
+  {
+   "id": "LP29",
+   "difficulty": 2,
+   "correct": "B",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Left lane must turn left",
+     "sign": "lane_turn_left"
+    },
+    {
+     "letter": "B",
+     "text": "Stop here on red",
+     "sign": "stop_here_on_red"
+    },
+    {
+     "letter": "C",
+     "text": "No turns of any kind",
+     "sign": "no_turns"
+    }
+   ],
+   "explainText": "Not A. That is the left lane must turn left sign. Not C. That is the no turns sign.",
+   "answerExplain": "When the signal is red, stop at the indicated line and wait there.",
+   "source_seg": "Q29",
+   "basis": "2B: R10-6 Stop Here on Red; R3-7 lane must turn (paraphrased); R3-3 No Turns.",
+   "sources": [
+    "https://mutcd.fhwa.dot.gov/htm/2009r1r2/part2/part2b.htm"
+   ]
+  },
+  {
+   "id": "LP30",
+   "difficulty": 2,
+   "correct": "A",
+   "options": [
+    {
+     "letter": "A",
+     "text": "No outlet",
+     "sign": "no_outlet"
+    },
+    {
+     "letter": "B",
+     "text": "Deer may cross the road",
+     "sign": "deer"
+    },
+    {
+     "letter": "C",
+     "text": "Detour",
+     "sign": "detour"
+    }
+   ],
+   "explainText": "Not B. That is the deer crossing sign. Not C. That is the detour plaque.",
+   "answerExplain": "This road or group of roads has no other exit.",
+   "source_seg": "Q30",
+   "basis": "2C: W14-2 No Outlet and W11-3 deer crossing. Part 6, page 48 of the PDF: M4-8P DETOUR plaque, orange rectangular artwork.",
+   "sources": [
+    "https://mutcd.fhwa.dot.gov/htm/2009r1r2/part2/part2c.htm"
+   ]
+  },
+  {
+   "id": "LP31",
+   "difficulty": 1,
+   "correct": "A",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Winding road ahead",
+     "sign": "winding_road"
+    },
+    {
+     "letter": "B",
+     "text": "Slippery when wet",
+     "sign": "slippery"
+    },
+    {
+     "letter": "C",
+     "text": "Bicycles may cross ahead",
+     "sign": "bicycle_crossing"
+    }
+   ],
+   "explainText": "Not B. That is the slippery when wet sign. Not C. That is the bicycle crossing sign.",
+   "answerExplain": "Several curves in a row. Reduce your speed.",
+   "source_seg": "Q31",
+   "basis": "2C: W1-5 Winding Road; W8-5 Slippery When Wet; W11-1 Bicycle Crossing.",
+   "sources": [
+    "https://mutcd.fhwa.dot.gov/htm/2009r1r2/part2/part2c.htm"
+   ]
+  },
+  {
+   "id": "LP32",
+   "difficulty": 1,
+   "correct": "B",
+   "options": [
+    {
+     "letter": "A",
+     "text": "T intersection ahead",
+     "sign": "t_intersection"
+    },
+    {
+     "letter": "B",
+     "text": "Divided highway ahead",
+     "sign": "divided_highway"
+    },
+    {
+     "letter": "C",
+     "text": "Bump",
+     "sign": "bump"
+    }
+   ],
+   "explainText": "Not A. That is the T intersection sign. Not C. That is the bump sign.",
+   "answerExplain": "A median will separate the two directions of traffic.",
+   "source_seg": "Q32",
+   "basis": "2C: W6-1 Divided Highway (2023 MUTCD 2C.20).",
+   "sources": [
+    "https://mutcd.fhwa.dot.gov/pdfs/11th_Edition/chapter2c.pdf#page=26",
+    "https://mutcd.fhwa.dot.gov/htm/2009r1r2/part2/part2c.htm"
+   ]
+  },
+  {
+   "id": "LP34",
+   "difficulty": 2,
+   "correct": "A",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Merging traffic",
+     "sign": "merge"
+    },
+    {
+     "letter": "B",
+     "text": "Pavement ends",
+     "sign": "pavement_ends"
+    },
+    {
+     "letter": "C",
+     "text": "Truck crossing",
+     "sign": "trucks_crossing"
+    }
+   ],
+   "explainText": "Not B. That is the pavement ends sign. Not C. That is the truck crossing sign.",
+   "answerExplain": "Another lane joins yours. Check for vehicles entering.",
+   "source_seg": "Q34",
+   "basis": "2C: W4-1 Merge; W8-3 Pavement Ends; W8-6 Truck Crossing.",
+   "sources": [
+    "https://mutcd.fhwa.dot.gov/htm/2009r1r2/part2/part2c.htm"
+   ]
+  },
+  {
+   "id": "RP1",
+   "difficulty": 2,
+   "correct": "B",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Dip",
+     "sign": "dip"
+    },
+    {
+     "letter": "B",
+     "text": "Pavement ends",
+     "sign": "pavement_ends"
+    },
+    {
+     "letter": "C",
+     "text": "Uneven lanes ahead",
+     "sign": "uneven_lanes"
+    }
+   ],
+   "explainText": "Not A. That is the dip sign. Not C. That is the uneven lanes sign.",
+   "answerExplain": "The paved road becomes gravel or dirt ahead. Slow down before the surface changes.",
+   "source_seg": "replacement",
+   "basis": "2C: W8-3 Pavement Ends; W8-2 Dip; W8-11 Uneven Lanes (from the verifier's list; W8-11 and W8-2 names not opened).",
+   "sources": [
+    "https://mutcd.fhwa.dot.gov/htm/2009r1r2/part2/part2c.htm"
+   ]
+  },
+  {
+   "id": "RP2",
+   "difficulty": 2,
+   "correct": "B",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Cross road ahead",
+     "sign": "cross_road"
+    },
+    {
+     "letter": "B",
+     "text": "Dead end",
+     "sign": "dead_end"
+    },
+    {
+     "letter": "C",
+     "text": "Bump",
+     "sign": "bump"
+    }
+   ],
+   "explainText": "Not A. That is the cross road sign. Not C. That is the bump sign.",
+   "answerExplain": "The road ends with no through route. Plan a turnaround.",
+   "source_seg": "replacement",
+   "basis": "2C: W14-1 Dead End; W2-1 Cross Road; W8-1 Bump.",
+   "sources": [
+    "https://mutcd.fhwa.dot.gov/htm/2009r1r2/part2/part2c.htm"
+   ]
+  },
+  {
+   "id": "RP3",
+   "difficulty": 2,
+   "correct": "C",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Stop ahead",
+     "sign": "stop_ahead"
+    },
+    {
+     "letter": "B",
+     "text": "Yield ahead",
+     "sign": "yield_ahead"
+    },
+    {
+     "letter": "C",
+     "text": "Traffic signal ahead",
+     "sign": "traffic_signal"
+    }
+   ],
+   "explainText": "Not A. That is the stop ahead sign. Not B. That is the yield ahead sign.",
+   "answerExplain": "A traffic signal is ahead. Be ready to stop.",
+   "source_seg": "replacement",
+   "basis": "2C: W3-3 Signal Ahead; W3-1 Stop Ahead; W3-2 Yield Ahead (from the verifier's list).",
+   "sources": [
+    "https://mutcd.fhwa.dot.gov/htm/2009r1r2/part2/part2c.htm"
+   ]
+  },
+  {
+   "id": "RP4",
+   "difficulty": 2,
+   "correct": "B",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Bicycles may cross ahead",
+     "sign": "bicycle_crossing"
+    },
+    {
+     "letter": "B",
+     "text": "Pedestrian crossing ahead",
+     "sign": "pedestrian_crossing"
+    },
+    {
+     "letter": "C",
+     "text": "Cross road ahead",
+     "sign": "cross_road"
+    }
+   ],
+   "explainText": "Not A. That is the bicycle crossing sign. Not C. That is the cross road sign.",
+   "answerExplain": "People on foot may cross here. Slow down and watch for them.",
+   "source_seg": "replacement",
+   "basis": "2C: W11-2 Pedestrian Crossing; W11-1 Bicycle Crossing; W2-1 Cross Road (from the verifier's list).",
+   "sources": [
+    "https://mutcd.fhwa.dot.gov/htm/2009r1r2/part2/part2c.htm"
+   ]
+  },
+  {
+   "id": "RP6",
+   "difficulty": 1,
+   "correct": "B",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Dip",
+     "sign": "dip"
+    },
+    {
+     "letter": "B",
+     "text": "Bump",
+     "sign": "bump"
+    },
+    {
+     "letter": "C",
+     "text": "Railroad crossing ahead",
+     "sign": "railroad"
+    }
+   ],
+   "explainText": "Not A. That is the dip sign. Not C. That is the railroad crossing sign.",
+   "answerExplain": "A raised bump is ahead. Slow down.",
+   "source_seg": "replacement",
+   "basis": "2C: W8-1 Bump; W8-2 Dip (from the verifier's list).",
+   "sources": [
+    "https://mutcd.fhwa.dot.gov/htm/2009r1r2/part2/part2c.htm"
+   ]
+  }
+ ]
+}

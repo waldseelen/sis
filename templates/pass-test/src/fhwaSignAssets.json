@@ -1,0 +1,280 @@
+{
+  "stop": {
+    "pdf": "Chapter2b",
+    "page": 10,
+    "mirrored": false
+  },
+  "yield": {
+    "pdf": "Chapter2b",
+    "page": 10,
+    "mirrored": false
+  },
+  "no_right_turn": {
+    "pdf": "Chapter2b",
+    "page": 26,
+    "mirrored": false
+  },
+  "no_left_turn": {
+    "pdf": "Chapter2b",
+    "page": 26,
+    "mirrored": false
+  },
+  "no_turns": {
+    "pdf": "Chapter2b",
+    "page": 26,
+    "mirrored": false
+  },
+  "lane_turn_left": {
+    "pdf": "Chapter2b",
+    "page": 26,
+    "mirrored": false
+  },
+  "do_not_pass": {
+    "pdf": "Chapter2b",
+    "page": 39,
+    "mirrored": false
+  },
+  "pass_with_care": {
+    "pdf": "Chapter2b",
+    "page": 39,
+    "mirrored": false
+  },
+  "slower_keep_right": {
+    "pdf": "Chapter2b",
+    "page": 39,
+    "mirrored": false
+  },
+  "keep_right_obstruction": {
+    "pdf": "Chapter2b",
+    "page": 39,
+    "mirrored": false
+  },
+  "no_trucks": {
+    "pdf": "Chapter2b",
+    "page": 43,
+    "mirrored": false
+  },
+  "no_ped_crossing": {
+    "pdf": "Chapter2b",
+    "page": 43,
+    "mirrored": false
+  },
+  "do_not_enter": {
+    "pdf": "Chapter2b",
+    "page": 45,
+    "mirrored": false
+  },
+  "wrong_way": {
+    "pdf": "Chapter2b",
+    "page": 45,
+    "mirrored": false
+  },
+  "no_parking": {
+    "pdf": "Chapter2b",
+    "page": 60,
+    "mirrored": false
+  },
+  "no_parking_here": {
+    "pdf": "Chapter2b",
+    "page": 60,
+    "mirrored": false
+  },
+  "stop_here_on_red": {
+    "pdf": "Chapter2b",
+    "page": 68,
+    "mirrored": false
+  },
+  "no_turn_on_red": {
+    "pdf": "Chapter2b",
+    "page": 68,
+    "mirrored": false
+  },
+  "weight_limit_10t": {
+    "pdf": "Chapter2b",
+    "page": 72,
+    "mirrored": false
+  },
+  "right_turn_ahead": {
+    "pdf": "Chapter2c",
+    "page": 9,
+    "mirrored": true
+  },
+  "winding_road": {
+    "pdf": "Chapter2c",
+    "page": 9,
+    "mirrored": false
+  },
+  "advisory_35": {
+    "pdf": "Chapter2c",
+    "page": 9,
+    "mirrored": false
+  },
+  "exit_speed_25": {
+    "pdf": "Chapter2c",
+    "page": 9,
+    "mirrored": false
+  },
+  "hill": {
+    "pdf": "Chapter2c",
+    "page": 23,
+    "mirrored": false
+  },
+  "narrow_bridge": {
+    "pdf": "Chapter2c",
+    "page": 25,
+    "mirrored": false
+  },
+  "one_lane_bridge": {
+    "pdf": "Chapter2c",
+    "page": 25,
+    "mirrored": false
+  },
+  "divided_highway": {
+    "pdf": "Chapter2c",
+    "page": 25,
+    "mirrored": false
+  },
+  "divided_highway_ends": {
+    "pdf": "Chapter2c",
+    "page": 25,
+    "mirrored": false
+  },
+  "dead_end": {
+    "pdf": "Chapter2c",
+    "page": 25,
+    "mirrored": false
+  },
+  "no_outlet": {
+    "pdf": "Chapter2c",
+    "page": 25,
+    "mirrored": false
+  },
+  "bump": {
+    "pdf": "Chapter2c",
+    "page": 30,
+    "mirrored": false
+  },
+  "dip": {
+    "pdf": "Chapter2c",
+    "page": 30,
+    "mirrored": false
+  },
+  "pavement_ends": {
+    "pdf": "Chapter2c",
+    "page": 30,
+    "mirrored": false
+  },
+  "slippery": {
+    "pdf": "Chapter2c",
+    "page": 30,
+    "mirrored": false
+  },
+  "low_shoulder": {
+    "pdf": "Chapter2c",
+    "page": 30,
+    "mirrored": false
+  },
+  "uneven_lanes": {
+    "pdf": "Chapter2c",
+    "page": 30,
+    "mirrored": false
+  },
+  "stop_ahead": {
+    "pdf": "Chapter2c",
+    "page": 33,
+    "mirrored": false
+  },
+  "yield_ahead": {
+    "pdf": "Chapter2c",
+    "page": 33,
+    "mirrored": false
+  },
+  "traffic_signal": {
+    "pdf": "Chapter2c",
+    "page": 33,
+    "mirrored": false
+  },
+  "cross_road": {
+    "pdf": "Chapter2c",
+    "page": 35,
+    "mirrored": false
+  },
+  "t_intersection": {
+    "pdf": "Chapter2c",
+    "page": 35,
+    "mirrored": false
+  },
+  "y_intersection": {
+    "pdf": "Chapter2c",
+    "page": 35,
+    "mirrored": false
+  },
+  "merge": {
+    "pdf": "Chapter2c",
+    "page": 38,
+    "mirrored": false
+  },
+  "lane_ends_left": {
+    "pdf": "Chapter2c",
+    "page": 38,
+    "mirrored": true
+  },
+  "right_lane_ends": {
+    "pdf": "Chapter2c",
+    "page": 38,
+    "mirrored": false
+  },
+  "added_lane": {
+    "pdf": "Chapter2c",
+    "page": 38,
+    "mirrored": false
+  },
+  "trucks_crossing": {
+    "pdf": "Chapter2c",
+    "page": 47,
+    "mirrored": false
+  },
+  "bicycle_crossing": {
+    "pdf": "Chapter2c",
+    "page": 47,
+    "mirrored": false
+  },
+  "pedestrian_crossing": {
+    "pdf": "Chapter2c",
+    "page": 49,
+    "mirrored": false
+  },
+  "deer": {
+    "pdf": "Chapter2c",
+    "page": 49,
+    "mirrored": false
+  },
+  "horses": {
+    "pdf": "Chapter2c",
+    "page": 49,
+    "mirrored": false
+  },
+  "school_zone": {
+    "pdf": "part7r1",
+    "page": 5,
+    "mirrored": false
+  },
+  "railroad": {
+    "pdf": "part8",
+    "page": 16,
+    "mirrored": false
+  },
+  "detour": {
+    "pdf": "part6",
+    "page": 48,
+    "mirrored": false
+  },
+  "one_way": {
+    "file": "one_way.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:MUTCD_R6-1R.svg",
+    "reference": "https://highways.dot.gov/media/112291#page=48",
+    "standard": "FHWA Standard Highway Signs, R6-1 right arrow",
+    "license": "Public domain (MUTCD traffic-control-device design)",
+    "mirrored": false
+  }
+}

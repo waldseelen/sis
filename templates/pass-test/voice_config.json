@@ -1,0 +1,17 @@
+{
+  "sample_voice": "en-US-AndrewNeural",
+  "sample_rate": "-8%",
+  "mean_wpm_min": 120,
+  "mean_wpm_max": 130,
+  "line_wpm_max": 140,
+  "approved": {
+    "model": "en-US-AndrewNeural",
+    "rate": "-8%",
+    "evidence": "Kanal sahibi ornek sesi dinleyip onayladi, 2026-12-11 (kayit depo disinda).",
+    "long_rates": {
+      "question": "-8%",
+      "intro": "-8%",
+      "explanation": "-8%"
+    }
+  }
+}

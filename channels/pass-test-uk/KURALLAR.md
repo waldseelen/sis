@@ -22,6 +22,8 @@ Birleşik Krallık ehliyet yazılı sınav soruları ve Life in the UK sınavı 
 - Referansta en çok izlenenden başlanır; yalnız mavi kapaklı videolar (diğerleri çok eski).
 - Soru ve doğru cevap aynı bilgiyi korur; kelimeler birebir kullanılmaz.
 
+- Kanca ve ara yakalama cümleleri (rehook) önemlidir; videoyu sonuna kadar izletecek her ayrıntıya bakılır, rakiplerde güzel olan ne varsa alınır (13.12.2026).
+
 ## Görsel ve kapak
 - ChatGPT'nin hazırladığı soru şablonu; tabela alanı ve şıklar büyük, açıklama tabelanın altında.
 - Beyaz tahta görünümü ve durağan resim yok.
@@ -60,3 +62,6 @@ Birleşik Krallık ehliyet yazılı sınav soruları ve Life in the UK sınavı 
 - **Şablon:** ABD neon/karanlık yol şablonu kopyalanmaz; kendi lacivert şablonu.
 - **Life in the UK:** sorular kendi cümlelerinle yazılır; resmî kitabın ve alıştırma sorularının metni kopyalanmaz.
 - **İrlanda:** UK'da 10 video yayınlandıktan sonra.
+
+## Göz yormayan ekran (13.12.2026)
+- Soru ekranı çok beyaz olmaz; gece yatakta izleyenin gözünü acıtmayan koyu zemin kullanılır.

@@ -20,29 +20,28 @@ Her kanal klasörü şu zorunlu alanları tanımlayan bir `CHANNEL.md` ve ham/ç
 
 Kanal kuralları: `channels/sleep/KURALLAR.md`
 
-### Sözsüz Meditasyon / Uyku (`silent-meditation-loop`, 1–8 saat)
-1. **Girdi:** 1 adet statik 16:9 görsel (1920x1080 veya 3840x2160) veya kısa dikişsiz video döngüsü + 1 adet 3–5 dakikalık telifsiz ambient/drone müzik stem'i.
-2. **Sözsüz Kural:** Konuşma, TTS, altyazı ve agresif görsel kesim **yoktur**.
-3. **Üretim (`scripts/meditation_loop.py`):**
-   - Ses dosyası `ffmpeg` `acrossfade` filtresiyle dikişsiz şekilde hedef süreye (örn. `3600`–`28800` saniye) uzatılır ve `-18 LUFS` / `-1.0 dBTP` seviyesine normalize edilir.
-   - Görsel/video düşük CPU maliyetli sabit FPS (`24` veya `1`–`2` fps statik görsel için) ve keyframe dostu ayarlarla sesle birleştirilir (`-shortest`).
-4. **Doğrulama:** `ffprobe` ile hedef süre (`±2 sn`) ve A/V akış bütünlüğü doğrulanır.
+### Sözsüz uyku videosu (`silent-meditation-loop`, 1–3 saatle başla)
+1. **Girdi:** en az 1 hareketli sahne dosyası ve **birden çok** farklı parça. Durağan görsel ve tek kısa parçanın saatlerce dönmesi kanal kuralına aykırıdır.
+2. **Sözsüz Kural:** konuşma, altyazı ve sert kesme yoktur.
+3. **Üretim (`scripts/meditation_loop.py`):** parçalar aynı ses seviyesine getirilir, yumuşak geçişle birleştirilir, gerekirse liste baştan döner; sonuç `-18 LUFS` / `-1.0 dBTP`.
+4. **Doğrulama:** `scripts/qc_sis.py`, hedef süre (`±2 sn`) ve bütün geçişlerin kulakla dinlenmesi.
 
 ---
 
 ## 3. `scripts/meditation_loop.py` CLI Sözleşmesi
 
 ```text
-python3 scripts/meditation_loop.py \
-  --audio <stem.wav|mp3> \
-  --image <bg.png> | --video <loop.mp4> \
-  --hours <1..8 | --seconds N> \
+python scripts/meditation_loop.py \
+  --audio <parca1.wav> [<parca2.wav> ...] \
+  --video <sahne.mp4> \
+  --hours <1..8> | --seconds N | --once \
   --output <out.mp4> \
-  [--crossfade 4.0] [--lufs -18] [--width 1920 --height 1080 --fps 24] \
-  [--dry-run]
+  [--crossfade 4.0] [--lufs -18] [--fps 30] [--width 1920 --height 1080] \
+  [--min-unique-share 0.25] [--dry-run]
 ```
-- `--dry-run`: FFmpeg çalıştırmadan hesaplanan tekrar sayısını, `filter_complex` grafiğini ve tam komutu doğrular.
-- Çıktı dosyasının üst klasörü yoksa oluşturur; mevcut kaynak dosyasının üzerine asla yazmaz.
+- `--once`: liste bir kez çalar, tekrar yok (After Dark için: `--once --crossfade 1.5 --lufs -14`).
+- Farklı müzik videonun `%25`'inden azsa iş reddedilir (`TOO_REPETITIVE`); durağan görsel de reddedilir (`STILL_IMAGE`). `--allow-repeat` ve `--allow-still` yalnız taslak içindir.
+- `--dry-run`: üretmeden süreyi, farklı müzik payını ve komutları gösterir. Kaynak dosyaların üzerine yazmaz.
 
 ---
 

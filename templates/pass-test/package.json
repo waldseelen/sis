@@ -1,0 +1,21 @@
+{
+  "name": "pass-test-template",
+  "version": "1.0.0",
+  "description": "Pass Test quiz videos: 16:9 long video and 9:16 Shorts (Remotion)",
+  "scripts": {
+    "start": "remotion studio src/index.ts",
+    "typecheck": "tsc --noEmit",
+    "check": "node --no-warnings checks/verify_template.mjs src/data/sample_long.json src/data/sample_short.json"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.549",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.549"
+  },
+  "devDependencies": {
+    "@types/react": "19.3.3",
+    "typescript": "7.0.2"
+  },
+  "private": true
+}

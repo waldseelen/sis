@@ -1,0 +1,2570 @@
+[
+  {
+    "id": "ca-t1-01",
+    "state": "CA",
+    "topic": "California written test",
+    "question": "You see a steady yellow arrow while turning. What does it mean?",
+    "options": [
+      "Your protected turning time is ending",
+      "You may turn, but only after a full stop",
+      "The arrow will stay on until traffic clears"
+    ],
+    "answer_index": 0,
+    "explanation": "A yellow arrow means the protected turn is ending and the signal will change soon.",
+    "wrong_reasons": {
+      "1": "A yellow arrow does not require a full stop before turning.",
+      "2": "The signal is about to change, not stay on."
+    },
+    "sign": null,
+    "option_signs": [],
+    "source": "California Driver Handbook (dmv.ca.gov, online edition read on 2026-12-01)",
+    "review_status": "seen_by_1_of_5",
+    "used_in": [
+      "California Written Test 36 soru (D3MdIaRjTGc, yayında)"
+    ]
+  },
+  {
+    "id": "ca-t1-02",
+    "state": "CA",
+    "topic": "California written test",
+    "question": "The light is green, but traffic ahead is backed up past the intersection. What should you do?",
+    "options": [
+      "Enter and wait in the middle",
+      "Stay back until you can cross completely",
+      "Enter slowly and sound your horn"
+    ],
+    "answer_index": 1,
+    "explanation": "Do not enter if you cannot get all the way across before the light turns red.",
+    "wrong_reasons": {
+      "0": "Blocking the middle of the intersection is against the law.",
+      "2": "Your horn does not give you the right to block the intersection."
+    },
+    "sign": null,
+    "option_signs": [],
+    "source": "California Driver Handbook (dmv.ca.gov, online edition read on 2026-12-01)",
+    "review_status": "seen_by_1_of_5",
+    "used_in": [
+      "California Written Test 36 soru (D3MdIaRjTGc, yayında)"
+    ]
+  },
+  {
+    "id": "ca-t1-03",
+    "state": "CA",
+    "topic": "California written test",
+    "question": "A pedestrian signal shows a flashing \"Don't Walk\" while someone is still crossing. What must you do?",
+    "options": [
+      "Go, because their time is up",
+      "Honk so they hurry",
+      "Yield to the pedestrian"
+    ],
+    "answer_index": 2,
+    "explanation": "Drivers must yield to pedestrians even when the Don't Walk light is flashing.",
+    "wrong_reasons": {
+      "0": "A flashing signal does not take away the pedestrian's right-of-way.",
+      "1": "Honking can frighten a pedestrian; it does not clear the way."
+    },
+    "sign": null,
+    "option_signs": [],
+    "source": "California Driver Handbook (dmv.ca.gov, online edition read on 2026-12-01)",
+    "review_status": "seen_by_1_of_5",
+    "used_in": [
+      "California Written Test 36 soru (D3MdIaRjTGc, yayında)"
+    ]
+  },
+  {
+    "id": "ca-t1-04",
+    "state": "CA",
+    "topic": "California written test",
+    "question": "A pedestrian at the curb makes eye contact with you. What does that usually mean?",
+    "options": [
+      "They are ready to cross, so yield",
+      "They are waving you through",
+      "They will wait until you pass"
+    ],
+    "answer_index": 0,
+    "explanation": "Eye contact means the pedestrian is ready to cross. Yield to them.",
+    "wrong_reasons": {
+      "1": "Eye contact is not a signal for you to go.",
+      "2": "You cannot assume they will wait."
+    },
+    "sign": null,
+    "option_signs": [],
+    "source": "California Driver Handbook (dmv.ca.gov, online edition read on 2026-12-01)",
+    "review_status": "seen_by_1_of_5",
+    "used_in": [
+      "California Written Test 36 soru (D3MdIaRjTGc, yayında)"
+    ]
+  },
+  {
+    "id": "ca-t1-05",
+    "state": "CA",
+    "topic": "California written test",
+    "question": "Driving at night, the road reflectors ahead shine red in your headlights. What does this tell you?",
+    "options": [
+      "You are near a railroad crossing",
+      "You are going the wrong way",
+      "A work zone is ahead"
+    ],
+    "answer_index": 1,
+    "explanation": "Red reflectors in your headlights mean you are driving against traffic.",
+    "wrong_reasons": {
+      "0": "Railroad crossings are marked by signs and signals, not red reflectors.",
+      "2": "Work zones are marked by cones, drums and signs."
+    },
+    "sign": null,
+    "option_signs": [],
+    "source": "California Driver Handbook (dmv.ca.gov, online edition read on 2026-12-01)",
+    "review_status": "seen_by_1_of_5",
+    "used_in": [
+      "California Written Test 36 soru (D3MdIaRjTGc, yayında)"
+    ]
+  },
+  {
+    "id": "ca-t1-06",
+    "state": "CA",
+    "topic": "California written test",
+    "question": "You are in a collision that causes more than $1,000 in property damage. Within how many days must you report it to DMV?",
+    "options": [
+      "60 days",
+      "30 days",
+      "10 days"
+    ],
+    "answer_index": 2,
+    "explanation": "Report it to DMV within 10 days. If you do not file, your driving privilege will be suspended.",
+    "wrong_reasons": {
+      "0": "That is far past the deadline.",
+      "1": "That is too late; the deadline is shorter."
+    },
+    "sign": null,
+    "option_signs": [],
+    "source": "California Driver Handbook (dmv.ca.gov, online edition read on 2026-12-01)",
+    "review_status": "seen_by_1_of_5",
+    "used_in": [
+      "California Written Test 36 soru (D3MdIaRjTGc, yayında)"
+    ]
+  },
+  {
+    "id": "ca-t1-07",
+    "state": "CA",
+    "topic": "California written test",
+    "question": "At 55 mph, a car can stop within about 300 feet. How far can a large truck need?",
+    "options": [
+      "Up to 400 feet",
+      "About the same distance",
+      "About 150 feet"
+    ],
+    "answer_index": 0,
+    "explanation": "A large vehicle at 55 mph can take up to 400 feet to stop.",
+    "wrong_reasons": {
+      "1": "Large trucks take longer to stop than cars.",
+      "2": "That is shorter than a car, and trucks need more room."
+    },
+    "sign": null,
+    "option_signs": [],
+    "source": "California Driver Handbook (dmv.ca.gov, online edition read on 2026-12-01)",
+    "review_status": "seen_by_1_of_5",
+    "used_in": [
+      "California Written Test 36 soru (D3MdIaRjTGc, yayında)"
+    ]
+  },
+  {
+    "id": "ca-t1-08",
+    "state": "CA",
+    "topic": "California written test",
+    "question": "You want to pass a large truck. Which side should you pass on?",
+    "options": [
+      "The right side",
+      "The left side",
+      "Either side"
+    ],
+    "answer_index": 1,
+    "explanation": "Always pass a large vehicle on the left, then move ahead of it.",
+    "wrong_reasons": {
+      "0": "Passing on the right keeps you in the truck's blind spot.",
+      "2": "The handbook gives one side to use."
+    },
+    "sign": null,
+    "option_signs": [],
+    "source": "California Driver Handbook (dmv.ca.gov, online edition read on 2026-12-01)",
+    "review_status": "seen_by_1_of_5",
+    "used_in": [
+      "California Written Test 36 soru (D3MdIaRjTGc, yayında)"
+    ]
+  },
+  {
+    "id": "ca-t1-09",
+    "state": "CA",
+    "topic": "California written test",
+    "question": "A bus is stopped at a safety zone. How fast may you pass it?",
+    "options": [
+      "No more than 25 mph",
+      "No more than 15 mph",
+      "No more than 10 mph"
+    ],
+    "answer_index": 2,
+    "explanation": "Passengers may be stepping off, so 10 mph is the top speed past a vehicle stopped at a safety zone.",
+    "wrong_reasons": {
+      "0": "That is much too fast near waiting passengers.",
+      "1": "That is faster than the limit for passing a stopped bus at a safety zone."
+    },
+    "sign": null,
+    "option_signs": [],
+    "source": "California Driver Handbook (dmv.ca.gov, online edition read on 2026-12-01)",
+    "review_status": "answer_seen_by_1_of_5_text_reworded",
+    "used_in": [
+      "California Written Test 36 soru (D3MdIaRjTGc, yayında)"
+    ]
+  },
+  {
+    "id": "ca-t1-10",
+    "state": "CA",
+    "topic": "California written test",
+    "question": "A light rail vehicle is approaching. Which action is never allowed?",
+    "options": [
+      "Turning in front of it",
+      "Waiting for it to pass",
+      "Keeping a safe distance"
+    ],
+    "answer_index": 0,
+    "explanation": "A light rail vehicle cannot stop quickly or steer around you, so let it go by before you turn.",
+    "wrong_reasons": {
+      "1": "Waiting is the safe choice.",
+      "2": "Keeping your distance is what you should do."
+    },
+    "sign": null,
+    "option_signs": [],
+    "source": "California Driver Handbook (dmv.ca.gov, online edition read on 2026-12-01)",
+    "review_status": "answer_seen_by_1_of_5_text_reworded",
+    "used_in": [
+      "California Written Test 36 soru (D3MdIaRjTGc, yayında)"
+    ]
+  },
+  {
+    "id": "ca-t1-11",
+    "state": "CA",
+    "topic": "California written test",
+    "question": "A tow truck is stopped on the shoulder with flashing amber lights. What must you do?",
+    "options": [
+      "Keep your speed and lane",
+      "Move over and slow down",
+      "Stop behind it"
+    ],
+    "answer_index": 1,
+    "explanation": "Drivers must move over and slow down for stopped tow trucks showing flashing amber lights.",
+    "wrong_reasons": {
+      "0": "The law requires drivers to react to these vehicles.",
+      "2": "You do not need to stop behind it."
+    },
+    "sign": null,
+    "option_signs": [],
+    "source": "California Driver Handbook (dmv.ca.gov, online edition read on 2026-12-01)",
+    "review_status": "seen_by_1_of_5",
+    "used_in": [
+      "California Written Test 36 soru (D3MdIaRjTGc, yayında)"
+    ]
+  },
+  {
+    "id": "ca-t1-12",
+    "state": "CA",
+    "topic": "California written test",
+    "question": "You are already in an intersection when an ambulance with a siren approaches. What should you do?",
+    "options": [
+      "Stop right where you are",
+      "Back up out of the intersection",
+      "Continue through, then pull to the right and stop"
+    ],
+    "answer_index": 2,
+    "explanation": "Clear the intersection first. Then move right and stop once it is safe.",
+    "wrong_reasons": {
+      "0": "Stopping inside the intersection can block the ambulance.",
+      "1": "Backing up in an intersection is dangerous."
+    },
+    "sign": null,
+    "option_signs": [],
+    "source": "California Driver Handbook (dmv.ca.gov, online edition read on 2026-12-01)",
+    "review_status": "answer_seen_by_1_of_5_text_reworded",
+    "used_in": [
+      "California Written Test 36 soru (D3MdIaRjTGc, yayında)"
+    ]
+  },
+  {
+    "id": "ca-t1-13",
+    "state": "CA",
+    "topic": "California written test",
+    "question": "A large truck ahead looks like it is turning, but it may swing wide. What should you check before you pass it?",
+    "options": [
+      "Its turn signals",
+      "Its brake lights only",
+      "Its license plate"
+    ],
+    "answer_index": 0,
+    "explanation": "Look at its turn signals before you pass. It may swing wide the other way to make its turn.",
+    "wrong_reasons": {
+      "1": "Brake lights do not show which way it will turn.",
+      "2": "The plate tells you nothing about its turn."
+    },
+    "sign": null,
+    "option_signs": [],
+    "source": "California Driver Handbook (dmv.ca.gov, online edition read on 2026-12-01)",
+    "review_status": "seen_by_1_of_5",
+    "used_in": [
+      "California Written Test 36 soru (D3MdIaRjTGc, yayında)"
+    ]
+  },
+  {
+    "id": "ca-t1-14",
+    "state": "CA",
+    "topic": "California written test",
+    "question": "A vehicle with an orange and red triangle on the back usually travels at what speed?",
+    "options": [
+      "35 mph or less",
+      "25 mph or less",
+      "45 mph or less"
+    ],
+    "answer_index": 1,
+    "explanation": "Slow-moving vehicles such as road maintenance vehicles usually travel at 25 mph or less.",
+    "wrong_reasons": {
+      "0": "That is faster than these slow-moving vehicles usually go.",
+      "2": "That is much faster than these vehicles usually go."
+    },
+    "sign": null,
+    "option_signs": [],
+    "source": "California Driver Handbook (dmv.ca.gov, online edition read on 2026-12-01)",
+    "review_status": "seen_by_1_of_5",
+    "used_in": [
+      "California Written Test 36 soru (D3MdIaRjTGc, yayında)"
+    ]
+  },
+  {
+    "id": "ca-t1-15",
+    "state": "CA",
+    "topic": "California written test",
+    "question": "You park next to traffic. Before you open your door, who should you check for?",
+    "options": [
+      "Pedestrians on the sidewalk only",
+      "Nobody, if your hazards are on",
+      "Motorcyclists"
+    ],
+    "answer_index": 2,
+    "explanation": "A rider passing close by could hit an opening door, so look back first.",
+    "wrong_reasons": {
+      "0": "The danger is from traffic beside your door, not only the sidewalk.",
+      "1": "Hazard lights do not protect someone riding into your door."
+    },
+    "sign": null,
+    "option_signs": [],
+    "source": "California Driver Handbook (dmv.ca.gov, online edition read on 2026-12-01)",
+    "review_status": "answer_seen_by_1_of_5_text_reworded",
+    "used_in": [
+      "California Written Test 36 soru (D3MdIaRjTGc, yayında)"
+    ]
+  },
+  {
+    "id": "ca-t1-16",
+    "state": "CA",
+    "topic": "California written test",
+    "question": "At an intersection with diagonal crosswalks, how may pedestrians cross?",
+    "options": [
+      "In any direction at the same time, when the walk signal allows",
+      "Only straight across, one street at a time",
+      "Only when no cars are waiting"
+    ],
+    "answer_index": 0,
+    "explanation": "Diagonal crosswalks let pedestrians cross in any direction at the same time, when the walk signal allows.",
+    "wrong_reasons": {
+      "1": "Diagonal crosswalks are made for more than straight crossings.",
+      "2": "Pedestrians follow the walk signal, not the number of cars."
+    },
+    "sign": null,
+    "option_signs": [],
+    "source": "California Driver Handbook (dmv.ca.gov, online edition read on 2026-12-01)",
+    "review_status": "seen_by_1_of_5",
+    "used_in": [
+      "California Written Test 36 soru (D3MdIaRjTGc, yayında)"
+    ]
+  },
+  {
+    "id": "ca-t1-17",
+    "state": "CA",
+    "topic": "California written test",
+    "question": "Which bicyclists must wear a helmet in California?",
+    "options": [
+      "Riders over 65",
+      "Riders under 18",
+      "Only riders on freeways"
+    ],
+    "answer_index": 1,
+    "explanation": "Bicyclists under 18 years old must wear a helmet.",
+    "wrong_reasons": {
+      "0": "The helmet rule in the handbook is tied to young riders, not seniors.",
+      "2": "The rule is not limited to freeways."
+    },
+    "sign": null,
+    "option_signs": [],
+    "source": "California Driver Handbook (dmv.ca.gov, online edition read on 2026-12-01)",
+    "review_status": "seen_by_1_of_5",
+    "used_in": [
+      "California Written Test 36 soru (D3MdIaRjTGc, yayında)"
+    ]
+  },
+  {
+    "id": "ca-t1-18",
+    "state": "CA",
+    "topic": "California written test",
+    "question": "A truck shows a diamond-shaped hazardous load sign. What must it do at railroad tracks?",
+    "options": [
+      "Cross only when the gates are up",
+      "Sound its horn and keep going",
+      "Stop before crossing"
+    ],
+    "answer_index": 2,
+    "explanation": "Vehicles with hazardous load signs must stop before crossing railroad tracks.",
+    "wrong_reasons": {
+      "0": "Gates being up is not the rule for these trucks.",
+      "1": "A horn does not replace the required stop."
+    },
+    "sign": null,
+    "option_signs": [],
+    "source": "California Driver Handbook (dmv.ca.gov, online edition read on 2026-12-01)",
+    "review_status": "seen_by_1_of_5",
+    "used_in": [
+      "California Written Test 36 soru (D3MdIaRjTGc, yayında)"
+    ]
+  },
+  {
+    "id": "ca-t1-19",
+    "state": "CA",
+    "topic": "California written test",
+    "question": "A school bus has red lights flashing on the other side of a divided highway. What must you do?",
+    "options": [
+      "You do not need to stop",
+      "Stop until the lights stop flashing",
+      "Stop, then go at 10 mph"
+    ],
+    "answer_index": 0,
+    "explanation": "The stop rule does not cover traffic across a divider or on a road with several lanes each way.",
+    "wrong_reasons": {
+      "1": "On a divided highway, drivers on the other side do not need to stop.",
+      "2": "That rule does not exist for school buses."
+    },
+    "sign": null,
+    "option_signs": [],
+    "source": "California Driver Handbook (dmv.ca.gov, online edition read on 2026-12-01)",
+    "review_status": "answer_seen_by_1_of_5_text_reworded",
+    "used_in": [
+      "California Written Test 36 soru (D3MdIaRjTGc, yayında)"
+    ]
+  },
+  {
+    "id": "ca-t1-20",
+    "state": "CA",
+    "topic": "California written test",
+    "question": "A school bus ahead starts flashing yellow lights. What does this warn you to do?",
+    "options": [
+      "Pass it quickly",
+      "Slow down and prepare to stop",
+      "Stop immediately"
+    ],
+    "answer_index": 1,
+    "explanation": "Yellow lights come before the red ones, so begin slowing now.",
+    "wrong_reasons": {
+      "0": "Passing a bus that is about to stop is dangerous.",
+      "2": "Yellow lights are a warning; red lights mean stop."
+    },
+    "sign": null,
+    "option_signs": [],
+    "source": "California Driver Handbook (dmv.ca.gov, online edition read on 2026-12-01)",
+    "review_status": "answer_seen_by_1_of_5_text_reworded",
+    "used_in": [
+      "California Written Test 36 soru (D3MdIaRjTGc, yayında)"
+    ]
+  },
+  {
+    "id": "ca-t1-21",
+    "state": "CA",
+    "topic": "California written test",
+    "question": "Crossing signals warn that a train is coming. At least how far from the nearest track must you stop?",
+    "options": [
+      "5 feet",
+      "50 feet",
+      "15 feet"
+    ],
+    "answer_index": 2,
+    "explanation": "Leave 15 feet or more between your car and the closest rail.",
+    "wrong_reasons": {
+      "0": "That is too close to the tracks.",
+      "1": "The handbook gives a shorter minimum distance."
+    },
+    "sign": null,
+    "option_signs": [],
+    "source": "California Driver Handbook (dmv.ca.gov, online edition read on 2026-12-01)",
+    "review_status": "answer_seen_by_1_of_5_text_reworded",
+    "used_in": [
+      "California Written Test 36 soru (D3MdIaRjTGc, yayında)"
+    ]
+  },
+  {
+    "id": "ca-t1-22",
+    "state": "CA",
+    "topic": "California written test",
+    "question": "At a railroad crossing, the gate rises but the red lights are still flashing. What should you do?",
+    "options": [
+      "Wait until the red lights stop flashing",
+      "Go, because the gate is up",
+      "Go slowly with your hazards on"
+    ],
+    "answer_index": 0,
+    "explanation": "The lights decide, not the gate. A second train could be coming.",
+    "wrong_reasons": {
+      "1": "A raised gate is not enough while the lights flash.",
+      "2": "Hazard lights do not make it safe to cross."
+    },
+    "sign": null,
+    "option_signs": [],
+    "source": "California Driver Handbook (dmv.ca.gov, online edition read on 2026-12-01)",
+    "review_status": "answer_seen_by_1_of_5_text_reworded",
+    "used_in": [
+      "California Written Test 36 soru (D3MdIaRjTGc, yayında)"
+    ]
+  },
+  {
+    "id": "ca-t1-23",
+    "state": "CA",
+    "topic": "California written test",
+    "question": "You are in a collision that the other driver caused. Do you still have to file an SR 1 report with DMV?",
+    "options": [
+      "No, only the driver at fault files",
+      "Yes, each driver must file",
+      "Only if the police ask you"
+    ],
+    "answer_index": 1,
+    "explanation": "Each driver must file an SR 1, whether or not they caused the collision.",
+    "wrong_reasons": {
+      "0": "The handbook does not limit the report to the driver at fault.",
+      "2": "Law enforcement will not file it for you."
+    },
+    "sign": null,
+    "option_signs": [],
+    "source": "California Driver Handbook (dmv.ca.gov, online edition read on 2026-12-01)",
+    "review_status": "seen_by_1_of_5",
+    "used_in": [
+      "California Written Test 36 soru (D3MdIaRjTGc, yayında)"
+    ]
+  },
+  {
+    "id": "ca-t1-24",
+    "state": "CA",
+    "topic": "California written test",
+    "question": "As an adult, your license may be suspended for how many points in 12 months?",
+    "options": [
+      "2 points",
+      "8 points",
+      "4 points"
+    ],
+    "answer_index": 2,
+    "explanation": "4 points in 12 months, 6 in 24 months or 8 in 36 months can lead to suspension.",
+    "wrong_reasons": {
+      "0": "That is fewer points than the handbook lists for 12 months.",
+      "1": "8 points is the total for 36 months."
+    },
+    "sign": null,
+    "option_signs": [],
+    "source": "California Driver Handbook (dmv.ca.gov, online edition read on 2026-12-01)",
+    "review_status": "seen_by_1_of_5",
+    "used_in": [
+      "California Written Test 36 soru (D3MdIaRjTGc, yayında)"
+    ]
+  },
+  {
+    "id": "ca-t1-25",
+    "state": "CA",
+    "topic": "California written test",
+    "question": "You are worried that a family member no longer drives safely. What can you send to DMV?",
+    "options": [
+      "A Request for Driver Reexamination (DS 699)",
+      "A Report of Vision Examination (DL 62)",
+      "Nothing; only the police can report"
+    ],
+    "answer_index": 0,
+    "explanation": "Submit a Request for Driver Reexamination (DS 699) so DMV can review their driving.",
+    "wrong_reasons": {
+      "1": "That form is completed by an eye doctor after a failed vision test.",
+      "2": "Anyone who knows an unsafe driver can ask DMV for a review."
+    },
+    "sign": null,
+    "option_signs": [],
+    "source": "California Driver Handbook (dmv.ca.gov, online edition read on 2026-12-01)",
+    "review_status": "seen_by_1_of_5",
+    "used_in": [
+      "California Written Test 36 soru (D3MdIaRjTGc, yayında)"
+    ]
+  },
+  {
+    "id": "ca-t1-26",
+    "state": "CA",
+    "topic": "California written test",
+    "question": "For parallel parking, how long should the space be?",
+    "options": [
+      "Exactly your vehicle's length",
+      "At least three feet longer than your vehicle",
+      "At least ten feet longer than your vehicle"
+    ],
+    "answer_index": 1,
+    "explanation": "You need about three extra feet of length to steer into the space.",
+    "wrong_reasons": {
+      "0": "A space your exact length leaves no room to maneuver.",
+      "2": "That is more than the handbook says you need."
+    },
+    "sign": null,
+    "option_signs": [],
+    "source": "California Driver Handbook (dmv.ca.gov, online edition read on 2026-12-01)",
+    "review_status": "answer_seen_by_1_of_5_text_reworded",
+    "used_in": [
+      "California Written Test 36 soru (D3MdIaRjTGc, yayında)"
+    ]
+  },
+  {
+    "id": "ca-t1-27",
+    "state": "CA",
+    "topic": "California written test",
+    "question": "What is a yellow painted curb for?",
+    "options": [
+      "Parking for a limited time",
+      "Disabled parking only",
+      "Loading and unloading passengers and freight"
+    ],
+    "answer_index": 2,
+    "explanation": "Yellow curbs are for loading and unloading; do not stop longer than the time posted.",
+    "wrong_reasons": {
+      "0": "Limited-time parking is a different curb color.",
+      "1": "Disabled parking is marked with a different curb color."
+    },
+    "sign": null,
+    "option_signs": [],
+    "source": "California Driver Handbook (dmv.ca.gov, online edition read on 2026-12-01)",
+    "review_status": "seen_by_1_of_5",
+    "used_in": [
+      "California Written Test 36 soru (D3MdIaRjTGc, yayında)"
+    ]
+  },
+  {
+    "id": "ca-t1-28",
+    "state": "CA",
+    "topic": "California written test",
+    "question": "How close to a sidewalk ramp for disabled persons may you park?",
+    "options": [
+      "No closer than three feet",
+      "You may park right next to it",
+      "No closer than one foot"
+    ],
+    "answer_index": 0,
+    "explanation": "Keep three feet clear so a wheelchair user can reach the ramp.",
+    "wrong_reasons": {
+      "1": "Parking right next to it can block wheelchair access.",
+      "2": "One foot is too close."
+    },
+    "sign": null,
+    "option_signs": [],
+    "source": "California Driver Handbook (dmv.ca.gov, online edition read on 2026-12-01)",
+    "review_status": "answer_seen_by_1_of_5_text_reworded",
+    "used_in": [
+      "California Written Test 36 soru (D3MdIaRjTGc, yayında)"
+    ]
+  },
+  {
+    "id": "ca-t1-30",
+    "state": "CA",
+    "topic": "California written test",
+    "question": "May you park in the diagonal-striped area next to a disabled parking space?",
+    "options": [
+      "Yes, for a few minutes",
+      "Yes, if you have a placard",
+      "No"
+    ],
+    "answer_index": 2,
+    "explanation": "Never park in the crosshatched area next to a disabled parking space.",
+    "wrong_reasons": {
+      "0": "There is no time allowance for this area.",
+      "1": "A placard is for the space itself, not the striped area."
+    },
+    "sign": null,
+    "option_signs": [],
+    "source": "California Driver Handbook (dmv.ca.gov, online edition read on 2026-12-01)",
+    "review_status": "seen_by_1_of_5",
+    "used_in": [
+      "California Written Test 36 soru (D3MdIaRjTGc, yayında)"
+    ]
+  },
+  {
+    "id": "ca-t1-31",
+    "state": "CA",
+    "topic": "California written test",
+    "question": "In a multi-lane roundabout, you want to go straight. Which lane do you use?",
+    "options": [
+      "Either lane, and exit in the lane you entered",
+      "Only the left lane",
+      "Only the right lane"
+    ],
+    "answer_index": 0,
+    "explanation": "To go straight, choose either lane and exit in the same lane you entered.",
+    "wrong_reasons": {
+      "1": "The left lane is not the only choice for going straight.",
+      "2": "The right lane is not the only choice for going straight."
+    },
+    "sign": null,
+    "option_signs": [],
+    "source": "California Driver Handbook (dmv.ca.gov, online edition read on 2026-12-01)",
+    "review_status": "seen_by_1_of_5",
+    "used_in": [
+      "California Written Test 36 soru (D3MdIaRjTGc, yayında)"
+    ]
+  },
+  {
+    "id": "ca-t1-32",
+    "state": "CA",
+    "topic": "California written test",
+    "question": "You miss your exit in a roundabout. What should you do?",
+    "options": [
+      "Stop and back up",
+      "Continue around until you return to your exit",
+      "Exit anywhere and make a U-turn"
+    ],
+    "answer_index": 1,
+    "explanation": "Keep going around until you come back to your exit.",
+    "wrong_reasons": {
+      "0": "Never stop or back up in a roundabout.",
+      "2": "A U-turn is not what the handbook tells you to do."
+    },
+    "sign": null,
+    "option_signs": [],
+    "source": "California Driver Handbook (dmv.ca.gov, online edition read on 2026-12-01)",
+    "review_status": "seen_by_1_of_5",
+    "used_in": [
+      "California Written Test 36 soru (D3MdIaRjTGc, yayında)"
+    ]
+  },
+  {
+    "id": "ca-t1-33",
+    "state": "CA",
+    "topic": "California written test",
+    "question": "A person riding a skateboard on the road is considered a:",
+    "options": [
+      "Vehicle driver",
+      "Bicyclist",
+      "Pedestrian"
+    ],
+    "answer_index": 2,
+    "explanation": "People on skateboards or roller skates count as pedestrians.",
+    "wrong_reasons": {
+      "0": "A skateboard is not a vehicle.",
+      "1": "A skateboard is not a bicycle."
+    },
+    "sign": null,
+    "option_signs": [],
+    "source": "California Driver Handbook (dmv.ca.gov, online edition read on 2026-12-01)",
+    "review_status": "seen_by_1_of_5",
+    "used_in": [
+      "California Written Test 36 soru (D3MdIaRjTGc, yayında)"
+    ]
+  },
+  {
+    "id": "ca-t1-34",
+    "state": "CA",
+    "topic": "California written test",
+    "question": "Why must you take extra care around blind pedestrians in a hybrid or electric car?",
+    "options": [
+      "Blind pedestrians rely on sound, and these cars are quiet",
+      "These cars are harder to steer",
+      "These cars brake more slowly"
+    ],
+    "answer_index": 0,
+    "explanation": "Blind pedestrians rely on sound to know a vehicle is near.",
+    "wrong_reasons": {
+      "1": "Steering is not the reason given.",
+      "2": "Braking is not the reason given."
+    },
+    "sign": null,
+    "option_signs": [],
+    "source": "California Driver Handbook (dmv.ca.gov, online edition read on 2026-12-01)",
+    "review_status": "seen_by_1_of_5",
+    "used_in": [
+      "California Written Test 36 soru (D3MdIaRjTGc, yayında)"
+    ]
+  },
+  {
+    "id": "ca-t1-35",
+    "state": "CA",
+    "topic": "California written test",
+    "question": "A motorcycle is ahead of you in your lane. May you pass it in the same lane?",
+    "options": [
+      "Yes, if it is going slowly",
+      "No, never",
+      "Yes, if you signal first"
+    ],
+    "answer_index": 1,
+    "explanation": "A motorcycle has the right to the whole lane. Change lanes to pass it.",
+    "wrong_reasons": {
+      "0": "Its speed does not make passing in its lane safe.",
+      "2": "Signaling does not make passing in its lane legal."
+    },
+    "sign": null,
+    "option_signs": [],
+    "source": "California Driver Handbook (dmv.ca.gov, online edition read on 2026-12-01)",
+    "review_status": "answer_seen_by_1_of_5_text_reworded",
+    "used_in": [
+      "California Written Test 36 soru (D3MdIaRjTGc, yayında)"
+    ]
+  },
+  {
+    "id": "ca-t1-36",
+    "state": "CA",
+    "topic": "California written test",
+    "question": "When may a person ride in the back of a pickup truck?",
+    "options": [
+      "Only on short trips",
+      "Only on roads under 35 mph",
+      "Only if the truck has secure seats and seat belts"
+    ],
+    "answer_index": 2,
+    "explanation": "Nobody may ride in the back of a pickup unless it has secure seats and seat belts.",
+    "wrong_reasons": {
+      "0": "Trip length does not make it allowed.",
+      "1": "Road speed does not make it allowed."
+    },
+    "sign": null,
+    "option_signs": [],
+    "source": "California Driver Handbook (dmv.ca.gov, online edition read on 2026-12-01)",
+    "review_status": "seen_by_1_of_5",
+    "used_in": [
+      "California Written Test 36 soru (D3MdIaRjTGc, yayında)"
+    ]
+  },
+  {
+    "id": "ca-t2-01",
+    "state": "CA",
+    "topic": "California written test",
+    "question": "There is one lane in your direction and a solid yellow line on your side of the road. May you pass the car ahead?",
+    "options": [
+      "Yes, if the road looks clear",
+      "No",
+      "Yes, if you honk first"
+    ],
+    "answer_index": 1,
+    "explanation": "Do not pass when there is only one lane your way and a solid yellow line on your side.",
+    "wrong_reasons": {
+      "0": "A clear-looking road does not make this pass legal.",
+      "2": "Honking does not make passing legal."
+    },
+    "sign": null,
+    "option_signs": [],
+    "source": "California Driver Handbook (dmv.ca.gov, online edition read on 2026-12-01)",
+    "review_status": "seen_by_1_of_5",
+    "used_in": [
+      "California Permit Test 36 soru (MmgiVOvInh0, yayında)"
+    ]
+  },
+  {
+    "id": "ca-t2-02",
+    "state": "CA",
+    "topic": "California written test",
+    "question": "Two sets of double yellow lines are two or more feet apart. What are they?",
+    "options": [
+      "A barrier you must not drive over or turn across",
+      "A lane for passing",
+      "A place to make a U-turn"
+    ],
+    "answer_index": 0,
+    "explanation": "Two sets of double yellow lines two or more feet apart are a barrier. Cross only at designated openings.",
+    "wrong_reasons": {
+      "1": "It is not a lane at all.",
+      "2": "U-turns across it are only allowed at marked openings."
+    },
+    "sign": null,
+    "option_signs": [],
+    "source": "California Driver Handbook (dmv.ca.gov, online edition read on 2026-12-01)",
+    "review_status": "seen_by_1_of_5",
+    "used_in": [
+      "California Permit Test 36 soru (MmgiVOvInh0, yayında)"
+    ]
+  },
+  {
+    "id": "ca-t2-03",
+    "state": "CA",
+    "topic": "California written test",
+    "question": "You see double solid white lines next to your lane. What should you do?",
+    "options": [
+      "Cross them carefully",
+      "Cross only at night",
+      "Never change lanes over them"
+    ],
+    "answer_index": 2,
+    "explanation": "Never change lanes over double solid white lines. Wait for a single broken white line.",
+    "wrong_reasons": {
+      "0": "These lines are not meant to be crossed.",
+      "1": "The time of day does not matter."
+    },
+    "sign": null,
+    "option_signs": [],
+    "source": "California Driver Handbook (dmv.ca.gov, online edition read on 2026-12-01)",
+    "review_status": "seen_by_1_of_5",
+    "used_in": [
+      "California Permit Test 36 soru (MmgiVOvInh0, yayında)"
+    ]
+  },
+  {
+    "id": "ca-t2-04",
+    "state": "CA",
+    "topic": "California written test",
+    "question": "Your freeway lane is marked with large broken lines. What do they usually mean?",
+    "options": [
+      "Your lane may end or exit soon",
+      "You are in a carpool lane",
+      "You may drive faster"
+    ],
+    "answer_index": 0,
+    "explanation": "Be prepared to exit or for your lane to end. Look for a sign telling you to exit or merge.",
+    "wrong_reasons": {
+      "1": "Carpool lanes have a diamond symbol, not these lines.",
+      "2": "These lines do not change the speed limit."
+    },
+    "sign": null,
+    "option_signs": [],
+    "source": "California Driver Handbook (dmv.ca.gov, online edition read on 2026-12-01)",
+    "review_status": "seen_by_1_of_5",
+    "used_in": [
+      "California Permit Test 36 soru (MmgiVOvInh0, yayında)"
+    ]
+  },
+  {
+    "id": "ca-t2-05",
+    "state": "CA",
+    "topic": "California written test",
+    "question": "A row of solid white triangles is painted across your lane. What does it show?",
+    "options": [
+      "Where a bike lane starts",
+      "Where to yield or stop",
+      "A speed bump ahead"
+    ],
+    "answer_index": 1,
+    "explanation": "A yield line shows approaching vehicles where to yield or stop. The triangles point toward you.",
+    "wrong_reasons": {
+      "0": "Bike lanes are marked with a white line and signs.",
+      "2": "These markings do not warn about speed bumps."
+    },
+    "sign": null,
+    "option_signs": [],
+    "source": "California Driver Handbook (dmv.ca.gov, online edition read on 2026-12-01)",
+    "review_status": "seen_by_1_of_5",
+    "used_in": [
+      "California Permit Test 36 soru (MmgiVOvInh0, yayında)"
+    ]
+  },
+  {
+    "id": "ca-t2-06",
+    "state": "CA",
+    "topic": "California written test",
+    "question": "On a multi-lane road, which lane is called the Number 1 Lane?",
+    "options": [
+      "The far right lane",
+      "The middle lane",
+      "The far left lane"
+    ],
+    "answer_index": 2,
+    "explanation": "The left (fast) lane is the Number 1 Lane. Numbers go up toward the right.",
+    "wrong_reasons": {
+      "0": "The right lane has the highest number.",
+      "1": "The middle lane is not Number 1."
+    },
+    "sign": null,
+    "option_signs": [],
+    "source": "California Driver Handbook (dmv.ca.gov, online edition read on 2026-12-01)",
+    "review_status": "seen_by_1_of_5",
+    "used_in": [
+      "California Permit Test 36 soru (MmgiVOvInh0, yayında)"
+    ]
+  },
+  {
+    "id": "ca-t2-07",
+    "state": "CA",
+    "topic": "California written test",
+    "question": "How is a carpool (HOV) lane marked on the road?",
+    "options": [
+      "With a diamond symbol and the words Carpool Lane",
+      "With a green painted surface",
+      "With a yellow broken line"
+    ],
+    "answer_index": 0,
+    "explanation": "Look for the painted diamond. The words Carpool Lane may appear with it.",
+    "wrong_reasons": {
+      "1": "Green paint is used for some bike lanes.",
+      "2": "That is not how carpool lanes are marked."
+    },
+    "sign": null,
+    "option_signs": [],
+    "source": "California Driver Handbook (dmv.ca.gov, online edition read on 2026-12-01)",
+    "review_status": "answer_seen_by_1_of_5_text_reworded",
+    "used_in": [
+      "California Permit Test 36 soru (MmgiVOvInh0, yayında)"
+    ]
+  },
+  {
+    "id": "ca-t2-08",
+    "state": "CA",
+    "topic": "California written test",
+    "question": "You drive slowly on a two-lane road where passing is unsafe. When must you use a turnout to let others pass?",
+    "options": [
+      "When two vehicles are behind you",
+      "When five or more vehicles are behind you",
+      "Only if a police car is behind you"
+    ],
+    "answer_index": 1,
+    "explanation": "Use a turnout when five or more vehicles are following you.",
+    "wrong_reasons": {
+      "0": "The handbook sets a higher number.",
+      "2": "The rule applies to any line of vehicles."
+    },
+    "sign": null,
+    "option_signs": [],
+    "source": "California Driver Handbook (dmv.ca.gov, online edition read on 2026-12-01)",
+    "review_status": "seen_by_1_of_5",
+    "used_in": [
+      "California Permit Test 36 soru (MmgiVOvInh0, yayında)"
+    ]
+  },
+  {
+    "id": "ca-t2-09",
+    "state": "CA",
+    "topic": "California written test",
+    "question": "May you cross a bus-only lane to make a right turn?",
+    "options": [
+      "No, never",
+      "Only if no bus is in sight",
+      "Yes, you may cross it to turn right"
+    ],
+    "answer_index": 2,
+    "explanation": "You may not drive or park in a bus lane, but you may cross it to make a right turn.",
+    "wrong_reasons": {
+      "0": "The handbook allows crossing for a right turn.",
+      "1": "Crossing for a right turn is allowed even if a bus is nearby, when safe."
+    },
+    "sign": null,
+    "option_signs": [],
+    "source": "California Driver Handbook (dmv.ca.gov, online edition read on 2026-12-01)",
+    "review_status": "seen_by_1_of_5",
+    "used_in": [
+      "California Permit Test 36 soru (MmgiVOvInh0, yayında)"
+    ]
+  },
+  {
+    "id": "ca-t2-10",
+    "state": "CA",
+    "topic": "California written test",
+    "question": "You are in a dedicated right turn lane that does not merge. The light is red for traffic going straight. May you turn?",
+    "options": [
+      "Yes, unless a light or sign on that lane's right curb says otherwise",
+      "No, wait for green",
+      "Only after honking"
+    ],
+    "answer_index": 0,
+    "explanation": "You may turn, but obey any light or sign on the right curb of that lane, and yield to pedestrians.",
+    "wrong_reasons": {
+      "1": "A dedicated lane lets you turn without stopping, unless its own light or sign says no.",
+      "2": "Honking has nothing to do with this rule."
+    },
+    "sign": null,
+    "option_signs": [],
+    "source": "California Driver Handbook (dmv.ca.gov, online edition read on 2026-12-01)",
+    "review_status": "seen_by_1_of_5",
+    "used_in": [
+      "California Permit Test 36 soru (MmgiVOvInh0, yayında)"
+    ]
+  },
+  {
+    "id": "ca-t2-11",
+    "state": "CA",
+    "topic": "California written test",
+    "question": "Your right wheels drift off the pavement. What should you do?",
+    "options": [
+      "Grip the wheel firmly, ease off the gas, brake gently and steer back carefully",
+      "Turn the wheel hard right away",
+      "Brake as hard as you can"
+    ],
+    "answer_index": 0,
+    "explanation": "Grip the wheel, take your foot off the accelerator, brake gently, check traffic and steer back carefully.",
+    "wrong_reasons": {
+      "1": "Pulling the wheel with too much force can send you into oncoming traffic.",
+      "2": "Hard braking can make you lose control."
+    },
+    "sign": null,
+    "option_signs": [],
+    "source": "California Driver Handbook (dmv.ca.gov, online edition read on 2026-12-01)",
+    "review_status": "seen_by_1_of_5",
+    "used_in": [
+      "California Permit Test 36 soru (MmgiVOvInh0, yayında)"
+    ]
+  },
+  {
+    "id": "ca-t2-12",
+    "state": "CA",
+    "topic": "California written test",
+    "question": "Your car stalls on railroad tracks, a train is coming and the lights are flashing. What should you do?",
+    "options": [
+      "Stay inside and keep trying to start it",
+      "Get out and run diagonally toward the direction the train is coming from",
+      "Get out and run straight along the tracks"
+    ],
+    "answer_index": 1,
+    "explanation": "Get out at once, run away from the tracks diagonally toward the direction the train is coming from, then call 911.",
+    "wrong_reasons": {
+      "0": "Staying in the car puts your life at risk.",
+      "2": "Running along the tracks keeps you in danger."
+    },
+    "sign": null,
+    "option_signs": [],
+    "source": "California Driver Handbook (dmv.ca.gov, online edition read on 2026-12-01)",
+    "review_status": "seen_by_1_of_5",
+    "used_in": [
+      "California Permit Test 36 soru (MmgiVOvInh0, yayında)"
+    ]
+  },
+  {
+    "id": "ca-t2-13",
+    "state": "CA",
+    "topic": "California written test",
+    "question": "You want to turn left. An oncoming car has its right turn signal on. What should you do?",
+    "options": [
+      "Turn now, because it is turning",
+      "Flash your lights and go",
+      "Wait until it actually starts its turn"
+    ],
+    "answer_index": 2,
+    "explanation": "Do not trust the signal alone. Wait for the vehicle to start its turn.",
+    "wrong_reasons": {
+      "0": "The driver may have the signal on by mistake.",
+      "1": "Flashing your lights does not make it safe."
+    },
+    "sign": null,
+    "option_signs": [],
+    "source": "California Driver Handbook (dmv.ca.gov, online edition read on 2026-12-01)",
+    "review_status": "seen_by_1_of_5",
+    "used_in": [
+      "California Permit Test 36 soru (MmgiVOvInh0, yayında)"
+    ]
+  },
+  {
+    "id": "ca-t2-14",
+    "state": "CA",
+    "topic": "California written test",
+    "question": "To pass safely before a hill or curve, how far ahead should it be?",
+    "options": [
+      "At least 100 feet",
+      "At least one-third of a mile",
+      "At least 50 feet"
+    ],
+    "answer_index": 1,
+    "explanation": "With a hill or curve closer than one-third of a mile, you cannot see far enough to pass.",
+    "wrong_reasons": {
+      "0": "That is far too close.",
+      "2": "That is far too close."
+    },
+    "sign": null,
+    "option_signs": [],
+    "source": "California Driver Handbook (dmv.ca.gov, online edition read on 2026-12-01)",
+    "review_status": "answer_seen_by_1_of_5_text_reworded",
+    "used_in": [
+      "California Permit Test 36 soru (MmgiVOvInh0, yayında)"
+    ]
+  },
+  {
+    "id": "ca-t2-15",
+    "state": "CA",
+    "topic": "California written test",
+    "question": "Do not pass within how many feet of an intersection, bridge, tunnel or railroad crossing?",
+    "options": [
+      "100 feet",
+      "25 feet",
+      "10 feet"
+    ],
+    "answer_index": 0,
+    "explanation": "Cars can appear suddenly in these places, so finish any pass more than 100 feet before them.",
+    "wrong_reasons": {
+      "1": "That is too close.",
+      "2": "That is far too close."
+    },
+    "sign": null,
+    "option_signs": [],
+    "source": "California Driver Handbook (dmv.ca.gov, online edition read on 2026-12-01)",
+    "review_status": "answer_seen_by_1_of_5_text_reworded",
+    "used_in": [
+      "California Permit Test 36 soru (MmgiVOvInh0, yayında)"
+    ]
+  },
+  {
+    "id": "ca-t2-16",
+    "state": "CA",
+    "topic": "California written test",
+    "question": "When may you pass on the right on a two-lane road?",
+    "options": [
+      "Whenever the shoulder is wide",
+      "When the driver ahead is turning left and you can pass safely",
+      "Never"
+    ],
+    "answer_index": 1,
+    "explanation": "You may pass on the right when the driver ahead is turning left and it is safe.",
+    "wrong_reasons": {
+      "0": "Never drive off the main road to pass.",
+      "2": "The handbook lists times when it is allowed."
+    },
+    "sign": null,
+    "option_signs": [],
+    "source": "California Driver Handbook (dmv.ca.gov, online edition read on 2026-12-01)",
+    "review_status": "seen_by_1_of_5",
+    "used_in": [
+      "California Permit Test 36 soru (MmgiVOvInh0, yayında)"
+    ]
+  },
+  {
+    "id": "ca-t2-17",
+    "state": "CA",
+    "topic": "California written test",
+    "question": "Another vehicle is passing you. What should you do?",
+    "options": [
+      "Speed up",
+      "Move into the next lane",
+      "Keep your lane position and speed"
+    ],
+    "answer_index": 2,
+    "explanation": "Allow the vehicle to pass. Keep your lane position and your speed.",
+    "wrong_reasons": {
+      "0": "Speeding up makes the pass dangerous.",
+      "1": "Changing lanes can cause a crash."
+    },
+    "sign": null,
+    "option_signs": [],
+    "source": "California Driver Handbook (dmv.ca.gov, online edition read on 2026-12-01)",
+    "review_status": "seen_by_1_of_5",
+    "used_in": [
+      "California Permit Test 36 soru (MmgiVOvInh0, yayında)"
+    ]
+  },
+  {
+    "id": "ca-t2-18",
+    "state": "CA",
+    "topic": "California written test",
+    "question": "An oncoming car is on your left and a bicyclist is ahead on your right. What is the safest plan?",
+    "options": [
+      "Drive between them",
+      "Speed up to pass the bicyclist first",
+      "Slow down, let the car pass, then pass the bicyclist"
+    ],
+    "answer_index": 2,
+    "explanation": "Take one danger at a time: let the oncoming car pass, then give the bicyclist plenty of space.",
+    "wrong_reasons": {
+      "0": "Squeezing between two dangers leaves no room for error.",
+      "1": "Speeding up makes it more dangerous."
+    },
+    "sign": null,
+    "option_signs": [],
+    "source": "California Driver Handbook (dmv.ca.gov, online edition read on 2026-12-01)",
+    "review_status": "seen_by_1_of_5",
+    "used_in": [
+      "California Permit Test 36 soru (MmgiVOvInh0, yayında)"
+    ]
+  },
+  {
+    "id": "ca-t2-19",
+    "state": "CA",
+    "topic": "California written test",
+    "question": "A car merges too closely in front of you. What should you do first?",
+    "options": [
+      "Honk and flash your lights",
+      "Take your foot off the accelerator",
+      "Brake hard"
+    ],
+    "answer_index": 1,
+    "explanation": "Take your foot off the accelerator to create space.",
+    "wrong_reasons": {
+      "0": "That does not create space.",
+      "2": "Hard braking can cause a rear-end crash."
+    },
+    "sign": null,
+    "option_signs": [],
+    "source": "California Driver Handbook (dmv.ca.gov, online edition read on 2026-12-01)",
+    "review_status": "seen_by_1_of_5",
+    "used_in": [
+      "California Permit Test 36 soru (MmgiVOvInh0, yayında)"
+    ]
+  },
+  {
+    "id": "ca-t2-20",
+    "state": "CA",
+    "topic": "California written test",
+    "question": "When should you leave extra space behind a motorcycle?",
+    "options": [
+      "On a dry, smooth road",
+      "In a parking lot",
+      "On metal surfaces such as bridge gratings, railroad tracks or gravel"
+    ],
+    "answer_index": 2,
+    "explanation": "Give more space when following motorcycles on metal surfaces and gravel.",
+    "wrong_reasons": {
+      "0": "That is not where the handbook asks for extra space.",
+      "1": "That is not the situation the handbook names."
+    },
+    "sign": null,
+    "option_signs": [],
+    "source": "California Driver Handbook (dmv.ca.gov, online edition read on 2026-12-01)",
+    "review_status": "seen_by_1_of_5",
+    "used_in": [
+      "California Permit Test 36 soru (MmgiVOvInh0, yayında)"
+    ]
+  },
+  {
+    "id": "ca-t2-21",
+    "state": "CA",
+    "topic": "California written test",
+    "question": "An oncoming car's headlights are too bright. Where should you look?",
+    "options": [
+      "Toward the right edge of your lane",
+      "Straight into the lights",
+      "At your speedometer"
+    ],
+    "answer_index": 0,
+    "explanation": "Look toward the right edge of your lane and watch the other car from the corner of your eye.",
+    "wrong_reasons": {
+      "1": "Looking into the lights blinds you.",
+      "2": "Taking your eyes off the road is dangerous."
+    },
+    "sign": null,
+    "option_signs": [],
+    "source": "California Driver Handbook (dmv.ca.gov, online edition read on 2026-12-01)",
+    "review_status": "seen_by_1_of_5",
+    "used_in": [
+      "California Permit Test 36 soru (MmgiVOvInh0, yayında)"
+    ]
+  },
+  {
+    "id": "ca-t2-22",
+    "state": "CA",
+    "topic": "California written test",
+    "question": "You leave a brightly lit place and drive into the dark. What should you do?",
+    "options": [
+      "Turn on your high beams at once",
+      "Drive slowly until your eyes adjust",
+      "Drive faster to get home"
+    ],
+    "answer_index": 1,
+    "explanation": "Your eyes need time to adapt to the dark, so keep your speed low at first.",
+    "wrong_reasons": {
+      "0": "High beams are not the rule here.",
+      "2": "Speeding up is the wrong reaction."
+    },
+    "sign": null,
+    "option_signs": [],
+    "source": "California Driver Handbook (dmv.ca.gov, online edition read on 2026-12-01)",
+    "review_status": "answer_seen_by_1_of_5_text_reworded",
+    "used_in": [
+      "California Permit Test 36 soru (MmgiVOvInh0, yayında)"
+    ]
+  },
+  {
+    "id": "ca-t2-23",
+    "state": "CA",
+    "topic": "California written test",
+    "question": "At night, a vehicle with only one light comes toward you. What should you do?",
+    "options": [
+      "Flash your high beams",
+      "Stop in your lane",
+      "Drive as far to the right as possible"
+    ],
+    "answer_index": 2,
+    "explanation": "Move as far right as possible. It could be a bicyclist, motorcyclist, or car with a missing headlight.",
+    "wrong_reasons": {
+      "0": "That can blind the other driver.",
+      "1": "Stopping in the lane is not the advice."
+    },
+    "sign": null,
+    "option_signs": [],
+    "source": "California Driver Handbook (dmv.ca.gov, online edition read on 2026-12-01)",
+    "review_status": "seen_by_1_of_5",
+    "used_in": [
+      "California Permit Test 36 soru (MmgiVOvInh0, yayında)"
+    ]
+  },
+  {
+    "id": "ca-t2-24",
+    "state": "CA",
+    "topic": "California written test",
+    "question": "Which of these helps you manage sun glare?",
+    "options": [
+      "Polarized sunglasses",
+      "A tinted windshield sticker",
+      "Driving with high beams on"
+    ],
+    "answer_index": 0,
+    "explanation": "Wear polarized sunglasses and keep your windshield clean.",
+    "wrong_reasons": {
+      "1": "Objects on the windshield can block your view.",
+      "2": "Headlights do not reduce glare."
+    },
+    "sign": null,
+    "option_signs": [],
+    "source": "California Driver Handbook (dmv.ca.gov, online edition read on 2026-12-01)",
+    "review_status": "seen_by_1_of_5",
+    "used_in": [
+      "California Permit Test 36 soru (MmgiVOvInh0, yayında)"
+    ]
+  },
+  {
+    "id": "ca-t2-25",
+    "state": "CA",
+    "topic": "California written test",
+    "question": "On a wet road, how much should you reduce your speed?",
+    "options": [
+      "Not at all",
+      "By 5 to 10 mph",
+      "By half"
+    ],
+    "answer_index": 1,
+    "explanation": "Wet pavement gives less grip. Take 5 to 10 mph off your speed.",
+    "wrong_reasons": {
+      "0": "Wet roads require slowing down.",
+      "2": "Half is the advice for packed snow."
+    },
+    "sign": null,
+    "option_signs": [],
+    "source": "California Driver Handbook (dmv.ca.gov, online edition read on 2026-12-01)",
+    "review_status": "answer_seen_by_1_of_5_text_reworded",
+    "used_in": [
+      "California Permit Test 36 soru (MmgiVOvInh0, yayında)"
+    ]
+  },
+  {
+    "id": "ca-t2-26",
+    "state": "CA",
+    "topic": "California written test",
+    "question": "On packed snow, how much should you reduce your speed?",
+    "options": [
+      "By 5 mph",
+      "By 10 mph",
+      "By half"
+    ],
+    "answer_index": 2,
+    "explanation": "On packed snow, reduce your speed by half.",
+    "wrong_reasons": {
+      "0": "That is the advice for wet roads, not snow.",
+      "1": "That is not enough for packed snow."
+    },
+    "sign": null,
+    "option_signs": [],
+    "source": "California Driver Handbook (dmv.ca.gov, online edition read on 2026-12-01)",
+    "review_status": "seen_by_1_of_5",
+    "used_in": [
+      "California Permit Test 36 soru (MmgiVOvInh0, yayında)"
+    ]
+  },
+  {
+    "id": "ca-t2-27",
+    "state": "CA",
+    "topic": "California written test",
+    "question": "On a cold, wet day, which spots can hide ice?",
+    "options": [
+      "Areas shaded by trees or buildings",
+      "Sunny straight roads",
+      "Freshly paved roads only"
+    ],
+    "answer_index": 0,
+    "explanation": "Shaded pavement gets less sun, so ice forms there early and stays longer.",
+    "wrong_reasons": {
+      "1": "Sun helps melt ice, so these spots are less likely to hide it.",
+      "2": "Ice is not limited to new pavement."
+    },
+    "sign": null,
+    "option_signs": [],
+    "source": "California Driver Handbook (dmv.ca.gov, online edition read on 2026-12-01)",
+    "review_status": "answer_seen_by_1_of_5_text_reworded",
+    "used_in": [
+      "California Permit Test 36 soru (MmgiVOvInh0, yayında)"
+    ]
+  },
+  {
+    "id": "ca-t2-28",
+    "state": "CA",
+    "topic": "California written test",
+    "question": "You press the brake pedal and it sinks to the floor. What should you do first?",
+    "options": [
+      "Turn off the engine",
+      "Quickly pump the brake pedal",
+      "Steer onto the shoulder at full speed"
+    ],
+    "answer_index": 1,
+    "explanation": "Quickly pump the brakes. Then shift to a lower gear and try the emergency brake.",
+    "wrong_reasons": {
+      "0": "Turning off the engine can make steering harder.",
+      "2": "Leaving the road at speed is dangerous."
+    },
+    "sign": null,
+    "option_signs": [],
+    "source": "California Driver Handbook (dmv.ca.gov, online edition read on 2026-12-01)",
+    "review_status": "seen_by_1_of_5",
+    "used_in": [
+      "California Permit Test 36 soru (MmgiVOvInh0, yayında)"
+    ]
+  },
+  {
+    "id": "ca-t2-29",
+    "state": "CA",
+    "topic": "California written test",
+    "question": "Your car has no ABS and begins to skid. What should you do?",
+    "options": [
+      "Hold the brake down hard",
+      "Turn off the engine",
+      "Quickly pump your brakes"
+    ],
+    "answer_index": 2,
+    "explanation": "Pumping lets the wheels turn again so you can steer. Continue until you reach a safe speed.",
+    "wrong_reasons": {
+      "0": "Holding hard can keep the wheels locked.",
+      "1": "Turning off the engine can make steering harder."
+    },
+    "sign": null,
+    "option_signs": [],
+    "source": "California Driver Handbook (dmv.ca.gov, online edition read on 2026-12-01)",
+    "review_status": "answer_seen_by_1_of_5_text_reworded",
+    "used_in": [
+      "California Permit Test 36 soru (MmgiVOvInh0, yayında)"
+    ]
+  },
+  {
+    "id": "ca-t2-30",
+    "state": "CA",
+    "topic": "California written test",
+    "question": "You had to drive through a flooded road. What should you do right after?",
+    "options": [
+      "Test your brakes",
+      "Speed up to dry the car",
+      "Turn on your high beams"
+    ],
+    "answer_index": 0,
+    "explanation": "Wet brakes can be weak, so try them gently once you are out of the water.",
+    "wrong_reasons": {
+      "1": "Speeding up before checking your brakes is risky.",
+      "2": "Headlights do not check your car."
+    },
+    "sign": null,
+    "option_signs": [],
+    "source": "California Driver Handbook (dmv.ca.gov, online edition read on 2026-12-01)",
+    "review_status": "answer_seen_by_1_of_5_text_reworded",
+    "used_in": [
+      "California Permit Test 36 soru (MmgiVOvInh0, yayında)"
+    ]
+  },
+  {
+    "id": "ca-t2-31",
+    "state": "CA",
+    "topic": "California written test",
+    "question": "Driving in strong winds, what should you NOT use?",
+    "options": [
+      "Your seat belt",
+      "Cruise control",
+      "Both hands on the wheel"
+    ],
+    "answer_index": 1,
+    "explanation": "Do not use cruise control, so you keep full control of the accelerator.",
+    "wrong_reasons": {
+      "0": "Always wear your seat belt.",
+      "2": "A firm grip is exactly what you need."
+    },
+    "sign": null,
+    "option_signs": [],
+    "source": "California Driver Handbook (dmv.ca.gov, online edition read on 2026-12-01)",
+    "review_status": "seen_by_1_of_5",
+    "used_in": [
+      "California Permit Test 36 soru (MmgiVOvInh0, yayında)"
+    ]
+  },
+  {
+    "id": "ca-t2-32",
+    "state": "CA",
+    "topic": "California written test",
+    "question": "In heavy fog, what should you do besides driving slowly?",
+    "options": [
+      "Listen for traffic you cannot see",
+      "Use your high beams",
+      "Pass slower cars quickly"
+    ],
+    "answer_index": 0,
+    "explanation": "Increase your following distance, use low beams, and listen for traffic you cannot see.",
+    "wrong_reasons": {
+      "1": "High beams reflect back and cause glare.",
+      "2": "Avoid passing in fog unless absolutely necessary."
+    },
+    "sign": null,
+    "option_signs": [],
+    "source": "California Driver Handbook (dmv.ca.gov, online edition read on 2026-12-01)",
+    "review_status": "seen_by_1_of_5",
+    "used_in": [
+      "California Permit Test 36 soru (MmgiVOvInh0, yayında)"
+    ]
+  },
+  {
+    "id": "ca-t2-33",
+    "state": "CA",
+    "topic": "California written test",
+    "question": "The fog becomes too thick to drive safely. What should you do?",
+    "options": [
+      "Pull off the road, turn on your emergency flashers and wait",
+      "Drive on with high beams",
+      "Stop in your lane"
+    ],
+    "answer_index": 0,
+    "explanation": "Pull off the road, turn on your emergency flashers and wait for it to clear.",
+    "wrong_reasons": {
+      "1": "High beams reflect back and cause glare.",
+      "2": "Stopping in the lane can cause a crash."
+    },
+    "sign": null,
+    "option_signs": [],
+    "source": "California Driver Handbook (dmv.ca.gov, online edition read on 2026-12-01)",
+    "review_status": "seen_by_1_of_5",
+    "used_in": [
+      "California Permit Test 36 soru (MmgiVOvInh0, yayında)"
+    ]
+  },
+  {
+    "id": "ca-t2-34",
+    "state": "CA",
+    "topic": "California written test",
+    "question": "An officer's car slowly weaves across lanes with lights on (a traffic break). What should you do?",
+    "options": [
+      "Pass the patrol car carefully",
+      "Slow to the officer's speed and do not pass",
+      "Stop right away"
+    ],
+    "answer_index": 1,
+    "explanation": "Turn on your flashers, slow to the officer's speed, keep a safe distance and do not pass.",
+    "wrong_reasons": {
+      "0": "You must not drive past the patrol car.",
+      "2": "Sudden stops can cause a crash."
+    },
+    "sign": null,
+    "option_signs": [],
+    "source": "California Driver Handbook (dmv.ca.gov, online edition read on 2026-12-01)",
+    "review_status": "seen_by_1_of_5",
+    "used_in": [
+      "California Permit Test 36 soru (MmgiVOvInh0, yayında)"
+    ]
+  },
+  {
+    "id": "ca-t2-35",
+    "state": "CA",
+    "topic": "California written test",
+    "question": "Can cough syrup count as alcohol for DUI purposes?",
+    "options": [
+      "No, medicine never counts",
+      "Only if a doctor prescribed it",
+      "Yes, if you have taken too much"
+    ],
+    "answer_index": 2,
+    "explanation": "It is illegal to drive after drinking excessive amounts of alcohol in any form, including cough syrup.",
+    "wrong_reasons": {
+      "0": "The handbook says medicine can count.",
+      "1": "The law does not see a difference between prescribed and other drugs."
+    },
+    "sign": null,
+    "option_signs": [],
+    "source": "California Driver Handbook (dmv.ca.gov, online edition read on 2026-12-01)",
+    "review_status": "seen_by_1_of_5",
+    "used_in": [
+      "California Permit Test 36 soru (MmgiVOvInh0, yayında)"
+    ]
+  },
+  {
+    "id": "ca-t2-36",
+    "state": "CA",
+    "topic": "California written test",
+    "question": "What happens to your tolerance to alcohol as you get older?",
+    "options": [
+      "It decreases",
+      "It increases",
+      "It stays the same"
+    ],
+    "answer_index": 0,
+    "explanation": "The same drink can affect an older driver more, which makes driving riskier.",
+    "wrong_reasons": {
+      "1": "The handbook says the opposite.",
+      "2": "The handbook says it changes."
+    },
+    "sign": null,
+    "option_signs": [],
+    "source": "California Driver Handbook (dmv.ca.gov, online edition read on 2026-12-01)",
+    "review_status": "answer_seen_by_1_of_5_text_reworded",
+    "used_in": [
+      "California Permit Test 36 soru (MmgiVOvInh0, yayında)"
+    ]
+  },
+  {
+    "id": "ca-t3-01",
+    "state": "CA",
+    "topic": "California written test",
+    "question": "Your 14-year-old passenger is not wearing a seat belt. Who can get a ticket?",
+    "options": [
+      "Only the passenger",
+      "You, the driver",
+      "Nobody, if it is a short trip"
+    ],
+    "answer_index": 1,
+    "explanation": "If your passenger is under 16, you can get a ticket if they are not buckled up.",
+    "wrong_reasons": {
+      "0": "The driver is responsible for passengers under 16.",
+      "2": "Trip length does not matter."
+    },
+    "sign": null,
+    "option_signs": [],
+    "source": "California Driver Handbook (dmv.ca.gov, online edition read on 2026-12-01)",
+    "review_status": "seen_by_1_of_5",
+    "used_in": [
+      "California Senior Renewal 25 soru (y8EydXLSBeo, yayında; bu 36 sorudan 25'i kullanıldı, hangileri kayıtlı değil)"
+    ]
+  },
+  {
+    "id": "ca-t3-02",
+    "state": "CA",
+    "topic": "California written test",
+    "question": "How should you wear the shoulder belt?",
+    "options": [
+      "Under your arm",
+      "Behind your back",
+      "Across your shoulder and chest, with little slack"
+    ],
+    "answer_index": 2,
+    "explanation": "The belt should cross your shoulder and chest and stay close to your body.",
+    "wrong_reasons": {
+      "0": "Wearing it under your arm is unsafe.",
+      "1": "Wearing it behind your back is unsafe."
+    },
+    "sign": null,
+    "option_signs": [],
+    "source": "California Driver Handbook (dmv.ca.gov, online edition read on 2026-12-01)",
+    "review_status": "answer_seen_by_1_of_5_text_reworded",
+    "used_in": [
+      "California Senior Renewal 25 soru (y8EydXLSBeo, yayında; bu 36 sorudan 25'i kullanıldı, hangileri kayıtlı değil)"
+    ]
+  },
+  {
+    "id": "ca-t3-03",
+    "state": "CA",
+    "topic": "California written test",
+    "question": "Where should the lap belt sit?",
+    "options": [
+      "Snug and low across your hips",
+      "High across your stomach",
+      "Loose so you can move"
+    ],
+    "answer_index": 0,
+    "explanation": "The belt belongs on your hip bones, pulled snug.",
+    "wrong_reasons": {
+      "1": "Too high and you might slide out in a crash.",
+      "2": "Loose belts do not protect you."
+    },
+    "sign": null,
+    "option_signs": [],
+    "source": "California Driver Handbook (dmv.ca.gov, online edition read on 2026-12-01)",
+    "review_status": "answer_seen_by_1_of_5_text_reworded",
+    "used_in": [
+      "California Senior Renewal 25 soru (y8EydXLSBeo, yayında; bu 36 sorudan 25'i kullanıldı, hangileri kayıtlı değil)"
+    ]
+  },
+  {
+    "id": "ca-t3-04",
+    "state": "CA",
+    "topic": "California written test",
+    "question": "Can a child under 8 ever ride in the front seat?",
+    "options": [
+      "Never, under any condition",
+      "Yes, in some cases, in an approved child restraint",
+      "Yes, with only an adult seat belt"
+    ],
+    "answer_index": 1,
+    "explanation": "In some cases, children under 8 may ride in front in a federally-approved child restraint.",
+    "wrong_reasons": {
+      "0": "The handbook allows it in some cases.",
+      "2": "The child still needs an approved child restraint."
+    },
+    "sign": null,
+    "option_signs": [],
+    "source": "California Driver Handbook (dmv.ca.gov, online edition read on 2026-12-01)",
+    "review_status": "seen_by_1_of_5",
+    "used_in": [
+      "California Senior Renewal 25 soru (y8EydXLSBeo, yayında; bu 36 sorudan 25'i kullanıldı, hangileri kayıtlı değil)"
+    ]
+  },
+  {
+    "id": "ca-t3-05",
+    "state": "CA",
+    "topic": "California written test",
+    "question": "May a rear-facing child seat go in the front seat of a car with a passenger airbag?",
+    "options": [
+      "Yes, if the child is asleep",
+      "Yes, on short trips",
+      "No"
+    ],
+    "answer_index": 2,
+    "explanation": "A passenger airbag can strike the back of a rear-facing seat, so that seat goes in the back.",
+    "wrong_reasons": {
+      "0": "Sleep does not change the danger.",
+      "1": "Trip length does not change the danger."
+    },
+    "sign": null,
+    "option_signs": [],
+    "source": "California Driver Handbook (dmv.ca.gov, online edition read on 2026-12-01)",
+    "review_status": "answer_seen_by_1_of_5_text_reworded",
+    "used_in": [
+      "California Senior Renewal 25 soru (y8EydXLSBeo, yayında; bu 36 sorudan 25'i kullanıldı, hangileri kayıtlı değil)"
+    ]
+  },
+  {
+    "id": "ca-t3-06",
+    "state": "CA",
+    "topic": "California written test",
+    "question": "How far should you sit from the steering wheel airbag?",
+    "options": [
+      "At least 10 inches",
+      "At least 2 inches",
+      "As close as possible"
+    ],
+    "answer_index": 0,
+    "explanation": "Measure from the center of the wheel to your breastbone and keep 10 inches or more.",
+    "wrong_reasons": {
+      "1": "That is far too close.",
+      "2": "Sitting close increases injury risk."
+    },
+    "sign": null,
+    "option_signs": [],
+    "source": "California Driver Handbook (dmv.ca.gov, online edition read on 2026-12-01)",
+    "review_status": "answer_seen_by_1_of_5_text_reworded",
+    "used_in": [
+      "California Senior Renewal 25 soru (y8EydXLSBeo, yayında; bu 36 sorudan 25'i kullanıldı, hangileri kayıtlı değil)"
+    ]
+  },
+  {
+    "id": "ca-t3-07",
+    "state": "CA",
+    "topic": "California written test",
+    "question": "May you leave a 5-year-old alone in the car while you run into a shop?",
+    "options": [
+      "Yes, for a few minutes",
+      "No, a child six or younger needs supervision",
+      "Yes, if the window is open"
+    ],
+    "answer_index": 1,
+    "explanation": "It is illegal to leave a child six or younger unattended. Someone at least 12 must supervise.",
+    "wrong_reasons": {
+      "0": "Even a few minutes is not allowed.",
+      "2": "An open window does not make it legal or safe."
+    },
+    "sign": null,
+    "option_signs": [],
+    "source": "California Driver Handbook (dmv.ca.gov, online edition read on 2026-12-01)",
+    "review_status": "seen_by_1_of_5",
+    "used_in": [
+      "California Senior Renewal 25 soru (y8EydXLSBeo, yayında; bu 36 sorudan 25'i kullanıldı, hangileri kayıtlı değil)"
+    ]
+  },
+  {
+    "id": "ca-t3-08",
+    "state": "CA",
+    "topic": "California written test",
+    "question": "Is it safe to leave a pet in a parked car in the sun if a window is slightly open?",
+    "options": [
+      "Yes",
+      "Only in winter",
+      "No, the inside can heat up quickly"
+    ],
+    "answer_index": 2,
+    "explanation": "It is dangerous and illegal. The inside can heat up rapidly even with a window slightly open.",
+    "wrong_reasons": {
+      "0": "The temperature can still rise quickly.",
+      "1": "Sun can heat a car even in cooler weather."
+    },
+    "sign": null,
+    "option_signs": [],
+    "source": "California Driver Handbook (dmv.ca.gov, online edition read on 2026-12-01)",
+    "review_status": "seen_by_1_of_5",
+    "used_in": [
+      "California Senior Renewal 25 soru (y8EydXLSBeo, yayında; bu 36 sorudan 25'i kullanıldı, hangileri kayıtlı değil)"
+    ]
+  },
+  {
+    "id": "ca-t3-09",
+    "state": "CA",
+    "topic": "California written test",
+    "question": "What does California's Basic Speed Law say?",
+    "options": [
+      "Never drive faster than is safe for current conditions",
+      "Always drive at the posted limit",
+      "Drive 10 mph under the limit"
+    ],
+    "answer_index": 0,
+    "explanation": "Conditions set the safe speed. The posted limit can still be too fast in rain or fog.",
+    "wrong_reasons": {
+      "1": "The posted limit is not always safe.",
+      "2": "The law does not set a fixed amount under the limit."
+    },
+    "sign": null,
+    "option_signs": [],
+    "source": "California Driver Handbook (dmv.ca.gov, online edition read on 2026-12-01)",
+    "review_status": "answer_seen_by_1_of_5_text_reworded",
+    "used_in": [
+      "California Senior Renewal 25 soru (y8EydXLSBeo, yayında; bu 36 sorudan 25'i kullanıldı, hangileri kayıtlı değil)"
+    ]
+  },
+  {
+    "id": "ca-t3-10",
+    "state": "CA",
+    "topic": "California written test",
+    "question": "In extreme heat, what can you do to help keep your engine from overheating?",
+    "options": [
+      "Drive at high speed",
+      "Turn on the heater full blast",
+      "Turn off the air conditioner"
+    ],
+    "answer_index": 2,
+    "explanation": "Watch the temperature gauge, avoid long high-speed driving and turn off the air conditioner.",
+    "wrong_reasons": {
+      "0": "Long high-speed driving adds heat.",
+      "1": "The handbook does not give this advice."
+    },
+    "sign": null,
+    "option_signs": [],
+    "source": "California Driver Handbook (dmv.ca.gov, online edition read on 2026-12-01)",
+    "review_status": "seen_by_1_of_5",
+    "used_in": [
+      "California Senior Renewal 25 soru (y8EydXLSBeo, yayında; bu 36 sorudan 25'i kullanıldı, hangileri kayıtlı değil)"
+    ]
+  },
+  {
+    "id": "ca-t3-11",
+    "state": "CA",
+    "topic": "California written test",
+    "question": "Your windows fog up in extreme cold. What should you do?",
+    "options": [
+      "Use the defroster or open the windows slightly",
+      "Wipe them while driving fast",
+      "Turn off the engine"
+    ],
+    "answer_index": 0,
+    "explanation": "Dry, moving air clears the glass. The defroster or a slightly open window does that.",
+    "wrong_reasons": {
+      "1": "Wiping while driving is distracting.",
+      "2": "That will not clear the windows and may leave you stranded."
+    },
+    "sign": null,
+    "option_signs": [],
+    "source": "California Driver Handbook (dmv.ca.gov, online edition read on 2026-12-01)",
+    "review_status": "answer_seen_by_1_of_5_text_reworded",
+    "used_in": [
+      "California Senior Renewal 25 soru (y8EydXLSBeo, yayında; bu 36 sorudan 25'i kullanıldı, hangileri kayıtlı değil)"
+    ]
+  },
+  {
+    "id": "ca-t3-12",
+    "state": "CA",
+    "topic": "California written test",
+    "question": "Your car runs out of gas on the freeway during commute hours. What can the CHP Freeway Service Patrol give you for free?",
+    "options": [
+      "A full tank",
+      "A gallon of gas",
+      "A rental car"
+    ],
+    "answer_index": 1,
+    "explanation": "The Freeway Service Patrol provides a gallon of gas if you run out.",
+    "wrong_reasons": {
+      "0": "They give a small amount, not a full tank.",
+      "2": "They do not provide rental cars."
+    },
+    "sign": null,
+    "option_signs": [],
+    "source": "California Driver Handbook (dmv.ca.gov, online edition read on 2026-12-01)",
+    "review_status": "seen_by_1_of_5",
+    "used_in": [
+      "California Senior Renewal 25 soru (y8EydXLSBeo, yayında; bu 36 sorudan 25'i kullanıldı, hangileri kayıtlı değil)"
+    ]
+  },
+  {
+    "id": "ca-t3-13",
+    "state": "CA",
+    "topic": "California written test",
+    "question": "Will the Freeway Service Patrol tow your car to your home or your own mechanic?",
+    "options": [
+      "Yes, anywhere you choose",
+      "Yes, within 10 miles",
+      "No"
+    ],
+    "answer_index": 2,
+    "explanation": "They will not tow to a private repair shop or a home. They tow free to a CHP-approved location.",
+    "wrong_reasons": {
+      "0": "They only tow to a CHP-approved location.",
+      "1": "Distance is not the rule."
+    },
+    "sign": null,
+    "option_signs": [],
+    "source": "California Driver Handbook (dmv.ca.gov, online edition read on 2026-12-01)",
+    "review_status": "seen_by_1_of_5",
+    "used_in": [
+      "California Senior Renewal 25 soru (y8EydXLSBeo, yayında; bu 36 sorudan 25'i kullanıldı, hangileri kayıtlı değil)"
+    ]
+  },
+  {
+    "id": "ca-t3-14",
+    "state": "CA",
+    "topic": "California written test",
+    "question": "Where may you mount your cell phone?",
+    "options": [
+      "On the windshield, dashboard or center console, without blocking your view",
+      "On your lap",
+      "Hanging from the mirror"
+    ],
+    "answer_index": 0,
+    "explanation": "Mount it on the windshield, dashboard or center console where it does not block your view.",
+    "wrong_reasons": {
+      "1": "Holding it on your lap is distracting and unsafe.",
+      "2": "Objects on the mirror can block your view."
+    },
+    "sign": null,
+    "option_signs": [],
+    "source": "California Driver Handbook (dmv.ca.gov, online edition read on 2026-12-01)",
+    "review_status": "seen_by_1_of_5",
+    "used_in": [
+      "California Senior Renewal 25 soru (y8EydXLSBeo, yayında; bu 36 sorudan 25'i kullanıldı, hangileri kayıtlı değil)"
+    ]
+  },
+  {
+    "id": "ca-t3-15",
+    "state": "CA",
+    "topic": "California written test",
+    "question": "A driver under 18 may use a cell phone while driving only to:",
+    "options": [
+      "Send a short text",
+      "Call for emergency help",
+      "Answer a call from a parent"
+    ],
+    "answer_index": 1,
+    "explanation": "Minors may use a cell phone only to call for emergency assistance.",
+    "wrong_reasons": {
+      "0": "Minors may not text while driving.",
+      "2": "Minors may not answer calls while driving."
+    },
+    "sign": null,
+    "option_signs": [],
+    "source": "California Driver Handbook (dmv.ca.gov, online edition read on 2026-12-01)",
+    "review_status": "seen_by_1_of_5",
+    "used_in": [
+      "California Senior Renewal 25 soru (y8EydXLSBeo, yayında; bu 36 sorudan 25'i kullanıldı, hangileri kayıtlı değil)"
+    ]
+  },
+  {
+    "id": "ca-t3-16",
+    "state": "CA",
+    "topic": "California written test",
+    "question": "Why should you never start your car inside a garage with the door closed?",
+    "options": [
+      "It wears out the battery",
+      "It can damage the garage door",
+      "It can fill the garage with deadly carbon monoxide"
+    ],
+    "answer_index": 2,
+    "explanation": "Carbon monoxide is a deadly odorless gas from the exhaust.",
+    "wrong_reasons": {
+      "0": "The danger is to people, not the battery.",
+      "1": "The danger is to people, not the door."
+    },
+    "sign": null,
+    "option_signs": [],
+    "source": "California Driver Handbook (dmv.ca.gov, online edition read on 2026-12-01)",
+    "review_status": "seen_by_1_of_5",
+    "used_in": [
+      "California Senior Renewal 25 soru (y8EydXLSBeo, yayında; bu 36 sorudan 25'i kullanıldı, hangileri kayıtlı değil)"
+    ]
+  },
+  {
+    "id": "ca-t3-17",
+    "state": "CA",
+    "topic": "California written test",
+    "question": "While driving you feel tired, dizzy and have a headache and ringing ears. What should you have checked?",
+    "options": [
+      "Your tires",
+      "Your exhaust system",
+      "Your radio"
+    ],
+    "answer_index": 1,
+    "explanation": "These can be signs of carbon monoxide poisoning. Have your exhaust system checked.",
+    "wrong_reasons": {
+      "0": "Tires do not cause these symptoms.",
+      "2": "The radio does not cause these symptoms."
+    },
+    "sign": null,
+    "option_signs": [],
+    "source": "California Driver Handbook (dmv.ca.gov, online edition read on 2026-12-01)",
+    "review_status": "seen_by_1_of_5",
+    "used_in": [
+      "California Senior Renewal 25 soru (y8EydXLSBeo, yayında; bu 36 sorudan 25'i kullanıldı, hangileri kayıtlı değil)"
+    ]
+  },
+  {
+    "id": "ca-t3-18",
+    "state": "CA",
+    "topic": "California written test",
+    "question": "What can be a reason for DMV to reexamine a driver?",
+    "options": [
+      "Reaching age 70",
+      "Owning an older car",
+      "A physical or mental condition, or a poor driving record"
+    ],
+    "answer_index": 2,
+    "explanation": "A physical or mental condition or a poor driving record can lead to reexamination, not age.",
+    "wrong_reasons": {
+      "0": "Age alone is not a reason.",
+      "1": "The car's age is not a reason."
+    },
+    "sign": null,
+    "option_signs": [],
+    "source": "California Driver Handbook (dmv.ca.gov, online edition read on 2026-12-01)",
+    "review_status": "seen_by_1_of_5",
+    "used_in": [
+      "California Senior Renewal 25 soru (y8EydXLSBeo, yayında; bu 36 sorudan 25'i kullanıldı, hangileri kayıtlı değil)"
+    ]
+  },
+  {
+    "id": "ca-t3-19",
+    "state": "CA",
+    "topic": "California written test",
+    "question": "Police give you a Notice of Priority Reexamination. How long do you have to contact DMV?",
+    "options": [
+      "Five working days",
+      "30 days",
+      "Six months"
+    ],
+    "answer_index": 0,
+    "explanation": "Contact DMV within five working days or your driving privilege will be automatically suspended.",
+    "wrong_reasons": {
+      "1": "That is too late; your privilege could be suspended.",
+      "2": "That is far too late."
+    },
+    "sign": null,
+    "option_signs": [],
+    "source": "California Driver Handbook (dmv.ca.gov, online edition read on 2026-12-01)",
+    "review_status": "seen_by_1_of_5",
+    "used_in": [
+      "California Senior Renewal 25 soru (y8EydXLSBeo, yayında; bu 36 sorudan 25'i kullanıldı, hangileri kayıtlı değil)"
+    ]
+  },
+  {
+    "id": "ca-t3-20",
+    "state": "CA",
+    "topic": "California written test",
+    "question": "Does California have special license restrictions just because a driver is a senior?",
+    "options": [
+      "Yes, all drivers over 70 get them",
+      "No, restrictions are based on conditions, not age",
+      "Yes, seniors cannot drive at night"
+    ],
+    "answer_index": 1,
+    "explanation": "There are no specific restrictions for seniors. Restrictions are based on conditions, not age.",
+    "wrong_reasons": {
+      "0": "Age alone does not bring restrictions.",
+      "2": "There is no automatic night ban for seniors."
+    },
+    "sign": null,
+    "option_signs": [],
+    "source": "California Driver Handbook (dmv.ca.gov, online edition read on 2026-12-01)",
+    "review_status": "seen_by_1_of_5",
+    "used_in": [
+      "California Senior Renewal 25 soru (y8EydXLSBeo, yayında; bu 36 sorudan 25'i kullanıldı, hangileri kayıtlı değil)"
+    ]
+  },
+  {
+    "id": "ca-t3-21",
+    "state": "CA",
+    "topic": "California written test",
+    "question": "Which is an example of a license restriction DMV may set?",
+    "options": [
+      "No night or freeway driving",
+      "No driving on weekends",
+      "No driving with passengers over 60"
+    ],
+    "answer_index": 0,
+    "explanation": "Restrictions can limit when and where you drive, such as no night or freeway driving.",
+    "wrong_reasons": {
+      "1": "That is not an example the handbook gives.",
+      "2": "That is not an example the handbook gives."
+    },
+    "sign": null,
+    "option_signs": [],
+    "source": "California Driver Handbook (dmv.ca.gov, online edition read on 2026-12-01)",
+    "review_status": "seen_by_1_of_5",
+    "used_in": [
+      "California Senior Renewal 25 soru (y8EydXLSBeo, yayında; bu 36 sorudan 25'i kullanıldı, hangileri kayıtlı değil)"
+    ]
+  },
+  {
+    "id": "ca-t3-22",
+    "state": "CA",
+    "topic": "California written test",
+    "question": "Which is a warning sign of an unsafe driver?",
+    "options": [
+      "Using a GPS",
+      "Getting lost in familiar places",
+      "Driving below the speed limit in rain"
+    ],
+    "answer_index": 1,
+    "explanation": "Getting lost in familiar places, new dents and scrapes, and frequent close calls are warning signs.",
+    "wrong_reasons": {
+      "0": "Using a GPS is normal.",
+      "2": "Slowing in rain is safe driving."
+    },
+    "sign": null,
+    "option_signs": [],
+    "source": "California Driver Handbook (dmv.ca.gov, online edition read on 2026-12-01)",
+    "review_status": "seen_by_1_of_5",
+    "used_in": [
+      "California Senior Renewal 25 soru (y8EydXLSBeo, yayında; bu 36 sorudan 25'i kullanıldı, hangileri kayıtlı değil)"
+    ]
+  },
+  {
+    "id": "ca-t3-23",
+    "state": "CA",
+    "topic": "California written test",
+    "question": "What does the handbook suggest seniors may consider adding to their car?",
+    "options": [
+      "A louder horn",
+      "Tinted windows",
+      "An additional right-side mirror"
+    ],
+    "answer_index": 2,
+    "explanation": "Seniors may consider installing an additional right-side mirror.",
+    "wrong_reasons": {
+      "0": "The handbook does not list this.",
+      "1": "Tinted windows can make it harder to see."
+    },
+    "sign": null,
+    "option_signs": [],
+    "source": "California Driver Handbook (dmv.ca.gov, online edition read on 2026-12-01)",
+    "review_status": "seen_by_1_of_5",
+    "used_in": [
+      "California Senior Renewal 25 soru (y8EydXLSBeo, yayında; bu 36 sorudan 25'i kullanıldı, hangileri kayıtlı değil)"
+    ]
+  },
+  {
+    "id": "ca-t3-24",
+    "state": "CA",
+    "topic": "California written test",
+    "question": "The Mature Driver Improvement Program is for drivers of what age?",
+    "options": [
+      "55 and older",
+      "70 and older",
+      "80 and older"
+    ],
+    "answer_index": 0,
+    "explanation": "It is an eight-hour course for drivers 55 and older. Your insurer may offer a discount.",
+    "wrong_reasons": {
+      "1": "The program starts at a younger age.",
+      "2": "The program starts at a younger age."
+    },
+    "sign": null,
+    "option_signs": [],
+    "source": "California Driver Handbook (dmv.ca.gov, online edition read on 2026-12-01)",
+    "review_status": "seen_by_1_of_5",
+    "used_in": [
+      "California Senior Renewal 25 soru (y8EydXLSBeo, yayında; bu 36 sorudan 25'i kullanıldı, hangileri kayıtlı değil)"
+    ]
+  },
+  {
+    "id": "ca-t3-25",
+    "state": "CA",
+    "topic": "California written test",
+    "question": "How long is a Mature Driver Program certificate valid?",
+    "options": [
+      "One year",
+      "Three years",
+      "For life"
+    ],
+    "answer_index": 1,
+    "explanation": "The certificate is valid for three years. Renew it with a four-hour course.",
+    "wrong_reasons": {
+      "0": "It lasts longer than that.",
+      "2": "It must be renewed."
+    },
+    "sign": null,
+    "option_signs": [],
+    "source": "California Driver Handbook (dmv.ca.gov, online edition read on 2026-12-01)",
+    "review_status": "seen_by_1_of_5",
+    "used_in": [
+      "California Senior Renewal 25 soru (y8EydXLSBeo, yayında; bu 36 sorudan 25'i kullanıldı, hangileri kayıtlı değil)"
+    ]
+  },
+  {
+    "id": "ca-t3-26",
+    "state": "CA",
+    "topic": "California written test",
+    "question": "At what age can you get a no-fee Senior ID card in California?",
+    "options": [
+      "55",
+      "70",
+      "62"
+    ],
+    "answer_index": 2,
+    "explanation": "California offers the free senior card from age 62.",
+    "wrong_reasons": {
+      "0": "That is not the age in the handbook.",
+      "1": "You can get it earlier."
+    },
+    "sign": null,
+    "option_signs": [],
+    "source": "California Driver Handbook (dmv.ca.gov, online edition read on 2026-12-01)",
+    "review_status": "answer_seen_by_1_of_5_text_reworded",
+    "used_in": [
+      "California Senior Renewal 25 soru (y8EydXLSBeo, yayında; bu 36 sorudan 25'i kullanıldı, hangileri kayıtlı değil)"
+    ]
+  },
+  {
+    "id": "ca-t3-27",
+    "state": "CA",
+    "topic": "California written test",
+    "question": "A driver can no longer drive safely due to a medical condition. What may they exchange their license for?",
+    "options": [
+      "A no-fee ID card",
+      "A learner's permit",
+      "Nothing; they must keep it"
+    ],
+    "answer_index": 0,
+    "explanation": "They may be eligible to exchange their driver's license for a no-fee ID card.",
+    "wrong_reasons": {
+      "1": "A permit is for learning to drive.",
+      "2": "The handbook offers an exchange."
+    },
+    "sign": null,
+    "option_signs": [],
+    "source": "California Driver Handbook (dmv.ca.gov, online edition read on 2026-12-01)",
+    "review_status": "seen_by_1_of_5",
+    "used_in": [
+      "California Senior Renewal 25 soru (y8EydXLSBeo, yayında; bu 36 sorudan 25'i kullanıldı, hangileri kayıtlı değil)"
+    ]
+  },
+  {
+    "id": "ca-t3-28",
+    "state": "CA",
+    "topic": "California written test",
+    "question": "You are worried about your own driving. What does the handbook suggest first?",
+    "options": [
+      "Stop driving forever",
+      "Ask a trusted licensed driver to ride with you and watch",
+      "Drive only at night"
+    ],
+    "answer_index": 1,
+    "explanation": "Ask a trusted driver with a valid license to sit in the passenger seat, observe and give suggestions.",
+    "wrong_reasons": {
+      "0": "That is not the first step suggested.",
+      "2": "Night driving is harder, not easier."
+    },
+    "sign": null,
+    "option_signs": [],
+    "source": "California Driver Handbook (dmv.ca.gov, online edition read on 2026-12-01)",
+    "review_status": "seen_by_1_of_5",
+    "used_in": [
+      "California Senior Renewal 25 soru (y8EydXLSBeo, yayında; bu 36 sorudan 25'i kullanıldı, hangileri kayıtlı değil)"
+    ]
+  },
+  {
+    "id": "ca-t3-29",
+    "state": "CA",
+    "topic": "California written test",
+    "question": "You are arrested for DUI. The officer may give you a temporary license for how long?",
+    "options": [
+      "7 days",
+      "30 days",
+      "90 days"
+    ],
+    "answer_index": 1,
+    "explanation": "The officer may take your license and give you a temporary license for 30 days.",
+    "wrong_reasons": {
+      "0": "That is shorter than the handbook says.",
+      "2": "That is longer than the handbook says."
+    },
+    "sign": null,
+    "option_signs": [],
+    "source": "California Driver Handbook (dmv.ca.gov, online edition read on 2026-12-01)",
+    "review_status": "seen_by_1_of_5",
+    "used_in": [
+      "California Senior Renewal 25 soru (y8EydXLSBeo, yayında; bu 36 sorudan 25'i kullanıldı, hangileri kayıtlı değil)"
+    ]
+  },
+  {
+    "id": "ca-t3-30",
+    "state": "CA",
+    "topic": "California written test",
+    "question": "After a DUI arrest, within how many days may you request a DMV administrative hearing?",
+    "options": [
+      "10 days",
+      "30 days",
+      "60 days"
+    ],
+    "answer_index": 0,
+    "explanation": "The time limit to ask for a hearing is 10 days, counted from the arrest date.",
+    "wrong_reasons": {
+      "1": "That is too late.",
+      "2": "That is far too late."
+    },
+    "sign": null,
+    "option_signs": [],
+    "source": "California Driver Handbook (dmv.ca.gov, online edition read on 2026-12-01)",
+    "review_status": "answer_seen_by_1_of_5_text_reworded",
+    "used_in": [
+      "California Senior Renewal 25 soru (y8EydXLSBeo, yayında; bu 36 sorudan 25'i kullanıldı, hangileri kayıtlı değil)"
+    ]
+  },
+  {
+    "id": "ca-t3-31",
+    "state": "CA",
+    "topic": "California written test",
+    "question": "How long do DUI convictions stay on your driving record?",
+    "options": [
+      "3 years",
+      "5 years",
+      "10 years"
+    ],
+    "answer_index": 2,
+    "explanation": "All DUI convictions remain on your record for 10 years.",
+    "wrong_reasons": {
+      "0": "They stay longer.",
+      "1": "They stay longer."
+    },
+    "sign": null,
+    "option_signs": [],
+    "source": "California Driver Handbook (dmv.ca.gov, online edition read on 2026-12-01)",
+    "review_status": "seen_by_1_of_5",
+    "used_in": [
+      "California Senior Renewal 25 soru (y8EydXLSBeo, yayında; bu 36 sorudan 25'i kullanıldı, hangileri kayıtlı değil)"
+    ]
+  },
+  {
+    "id": "ca-t3-32",
+    "state": "CA",
+    "topic": "California written test",
+    "question": "What is the BAC limit when you drive passengers for hire?",
+    "options": [
+      "0.08%",
+      "0.04%",
+      "0.10%"
+    ],
+    "answer_index": 1,
+    "explanation": "It is illegal to drive a passenger for hire with a BAC of 0.04% or higher.",
+    "wrong_reasons": {
+      "0": "That is the general limit for drivers 21 and over.",
+      "2": "That is higher than any limit in the handbook."
+    },
+    "sign": null,
+    "option_signs": [],
+    "source": "California Driver Handbook (dmv.ca.gov, online edition read on 2026-12-01)",
+    "review_status": "seen_by_1_of_5",
+    "used_in": [
+      "California Senior Renewal 25 soru (y8EydXLSBeo, yayında; bu 36 sorudan 25'i kullanıldı, hangileri kayıtlı değil)"
+    ]
+  },
+  {
+    "id": "ca-t3-33",
+    "state": "CA",
+    "topic": "California written test",
+    "question": "What is the BAC limit for a driver under 21?",
+    "options": [
+      "0.01%",
+      "0.05%",
+      "0.08%"
+    ],
+    "answer_index": 0,
+    "explanation": "It is illegal for drivers under 21 to drive with a BAC of 0.01% or higher.",
+    "wrong_reasons": {
+      "1": "That is not the limit for under 21.",
+      "2": "That is the limit for drivers 21 and over."
+    },
+    "sign": null,
+    "option_signs": [],
+    "source": "California Driver Handbook (dmv.ca.gov, online edition read on 2026-12-01)",
+    "review_status": "seen_by_1_of_5",
+    "used_in": [
+      "California Senior Renewal 25 soru (y8EydXLSBeo, yayında; bu 36 sorudan 25'i kullanıldı, hangileri kayıtlı değil)"
+    ]
+  },
+  {
+    "id": "ca-t3-34",
+    "state": "CA",
+    "topic": "California written test",
+    "question": "A car is entering the freeway next to you, and you have the right-of-way. What should you do?",
+    "options": [
+      "Speed up so it cannot merge",
+      "Make space for it",
+      "Honk to warn it"
+    ],
+    "answer_index": 1,
+    "explanation": "Letting the other car merge prevents a crash, even when you could legally go first.",
+    "wrong_reasons": {
+      "0": "Blocking a merging car is dangerous.",
+      "2": "Honking does not make space."
+    },
+    "sign": null,
+    "option_signs": [],
+    "source": "California Driver Handbook (dmv.ca.gov, online edition read on 2026-12-01)",
+    "review_status": "answer_seen_by_1_of_5_text_reworded",
+    "used_in": [
+      "California Senior Renewal 25 soru (y8EydXLSBeo, yayında; bu 36 sorudan 25'i kullanıldı, hangileri kayıtlı değil)"
+    ]
+  },
+  {
+    "id": "ca-t3-35",
+    "state": "CA",
+    "topic": "California written test",
+    "question": "You are stuck in snow or mud. What should you do?",
+    "options": [
+      "Spin the wheels fast",
+      "Use low gear, press the gas gently and rock forward and back",
+      "Push the gas to the floor in reverse"
+    ],
+    "answer_index": 1,
+    "explanation": "Shift into low gear, keep the front wheels straight, press the gas gently and rock forward and back.",
+    "wrong_reasons": {
+      "0": "Spinning the wheels digs you in deeper.",
+      "2": "Hard acceleration spins the wheels."
+    },
+    "sign": null,
+    "option_signs": [],
+    "source": "California Driver Handbook (dmv.ca.gov, online edition read on 2026-12-01)",
+    "review_status": "seen_by_1_of_5",
+    "used_in": [
+      "California Senior Renewal 25 soru (y8EydXLSBeo, yayında; bu 36 sorudan 25'i kullanıldı, hangileri kayıtlı değil)"
+    ]
+  },
+  {
+    "id": "ca-t3-36",
+    "state": "CA",
+    "topic": "California written test",
+    "question": "Your car is stuck on railroad tracks, but no train is coming and no lights are flashing. What should you do?",
+    "options": [
+      "Wait in the car for help",
+      "Get out and call the number on the crossing post, then call 911",
+      "Leave the car and go home"
+    ],
+    "answer_index": 1,
+    "explanation": "Get out, call the number on the crossing post or control box, give the crossing number, then call 911.",
+    "wrong_reasons": {
+      "0": "Staying on the tracks is dangerous.",
+      "2": "You must report it so trains can be warned."
+    },
+    "sign": null,
+    "option_signs": [],
+    "source": "California Driver Handbook (dmv.ca.gov, online edition read on 2026-12-01)",
+    "review_status": "seen_by_1_of_5",
+    "used_in": [
+      "California Senior Renewal 25 soru (y8EydXLSBeo, yayında; bu 36 sorudan 25'i kullanıldı, hangileri kayıtlı değil)"
+    ]
+  }
+]

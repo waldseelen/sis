@@ -6,6 +6,8 @@
 | Yaşanan | Kural |
 | :--- | :--- |
 | Bilgi doğrulaması en sona kaldı, hazır video çöpe gitti | Doğrulama her zaman ilk adım; bitmeden ses ve görüntü üretilmez |
+| Doğru şık çoğu soruda en uzun şıktı, cevap belli oluyordu | Şıklar benzer uzunlukta yazılır |
+| Yanlış şık açıklamaları uzadı, tempo düştü | Yanlış şık en çok 10, doğru cevap en çok 18 kelime |
 | İçerik değişti, eski onay geçerli sayıldı | Değişen her madde yeniden doğrulanır |
 | Kontrol yalnız teknik ölçüme baktı, sahibinin görsel kuralları atlandı | "Geçti" demeden önce kanalın `KURALLAR.md` dosyası madde madde videoyla karşılaştırılır |
 
@@ -15,7 +17,7 @@
 | Ses hızlı ve kelime yutuyordu (dakikada 150-170 kelime) | Hedef dakikada 120-130 kelime, bir satırda en çok 140; tek sabit hız |
 | Kelime zamanları tahminle yazıldı, yazı sesten kaydı | Zaman kaynağı sesin kendisidir; yazı sese göre hizalanır |
 | Ücretsiz çevrimiçi ses uzun videonun ortasında bağlantıyı kesti | Uzun video için resmî Azure ücretsiz katmanı; diğeri yalnız kısa taslak |
-| Bitmiş videonun sesi çok kısık çıktı (-21,6) | Yüklemeden önce ses seviyesi ölçülür; kısıksa görüntü yeniden yapılmadan yalnız ses yükseltilir |
+| Bitmiş videonun sesi çok kısık çıktı (-21,6) | Yüklemeden önce ses seviyesi ölçülür; kısıksa görüntü yeniden yapılmadan yalnız ses yükseltilir. Tepe payı yetmiyorsa düz yükseltme sesi patlatır: tepe sınırlayıcı kullanılır ve yeniden ölçülür |
 
 ## Görüntü
 | Yaşanan | Kural |

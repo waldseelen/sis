@@ -1,0 +1,434 @@
+[
+  {
+    "id": "ca-night01",
+    "state": "CA",
+    "topic": "Skids",
+    "question": "Your car starts to skid on a slippery road. What is the first thing you should do?",
+    "options": [
+      "Brake hard",
+      "Slowly take your foot off the accelerator",
+      "Speed up to pull out of it"
+    ],
+    "answer_index": 1,
+    "explanation": "Easing off the gas lets the tires grip again. Braking can make the slide worse.",
+    "wrong_reasons": {
+      "0": "Do not use the brakes in a slippery-surface skid.",
+      "2": "More speed means even less grip."
+    },
+    "sign": null,
+    "option_signs": [],
+    "source": "California Driver Handbook, Section 8 Skids",
+    "review_status": "answer_seen_by_2_of_5_text_reworded",
+    "used_in": [
+      "Night, Weather & Emergency testi (üretildi, yayın kaydı yok)"
+    ]
+  },
+  {
+    "id": "ca-night02",
+    "state": "CA",
+    "topic": "Skids",
+    "question": "You are skidding on ice. Which way should you turn the steering wheel?",
+    "options": [
+      "Away from the skid",
+      "Hold it locked straight",
+      "In the direction of the skid"
+    ],
+    "answer_index": 2,
+    "explanation": "Steer the same way the car is sliding. Aim to get one wheel onto dry road.",
+    "wrong_reasons": {
+      "0": "That makes the car spin farther.",
+      "1": "A locked wheel gives you no control of the slide."
+    },
+    "sign": null,
+    "option_signs": [],
+    "source": "California Driver Handbook, Section 8 Skids",
+    "review_status": "answer_seen_by_2_of_5_text_reworded",
+    "used_in": [
+      "Night, Weather & Emergency testi (üretildi, yayın kaydı yok)"
+    ]
+  },
+  {
+    "id": "ca-night03",
+    "state": "CA",
+    "topic": "Skids",
+    "question": "Your wheels lock in a skid, and your car has four-wheel antilock brakes (ABS). What should you do?",
+    "options": [
+      "Apply firm pressure on the brake pedal",
+      "Pump the brakes quickly",
+      "Take your foot off the brake"
+    ],
+    "answer_index": 0,
+    "explanation": "ABS on all four wheels pumps the brakes for you, so keep steady, firm pressure.",
+    "wrong_reasons": {
+      "1": "Pumping is for cars without ABS.",
+      "2": "That is the front-wheel ABS method."
+    },
+    "sign": null,
+    "option_signs": [],
+    "source": "California Driver Handbook, Section 8 Locked Wheel Skids",
+    "review_status": "answer_seen_by_2_of_5_text_reworded",
+    "used_in": [
+      "Night, Weather & Emergency testi (üretildi, yayın kaydı yok)"
+    ]
+  },
+  {
+    "id": "ca-night05",
+    "state": "CA",
+    "topic": "Skids",
+    "question": "Your brakes get wet. How can you dry them?",
+    "options": [
+      "Lightly press the accelerator and brake pedals at the same time",
+      "Brake hard several times",
+      "Stop and wait for an hour"
+    ],
+    "answer_index": 0,
+    "explanation": "Light pressure on both pedals creates heat that dries the brakes. Stop once they work again.",
+    "wrong_reasons": {
+      "1": "The handbook does not say to brake hard.",
+      "2": "The handbook gives a way to dry them while driving."
+    },
+    "sign": null,
+    "option_signs": [],
+    "source": "California Driver Handbook, Section 8 Locked Wheel Skids",
+    "review_status": "answer_seen_by_2_of_5_text_reworded",
+    "used_in": [
+      "Night, Weather & Emergency testi (üretildi, yayın kaydı yok)"
+    ]
+  },
+  {
+    "id": "ca-night07",
+    "state": "CA",
+    "topic": "Slippery roads",
+    "question": "When is the road most slippery just after it starts to rain?",
+    "options": [
+      "After it has been dry and hot for a while",
+      "After a week of steady rain",
+      "In the middle of a heavy storm"
+    ],
+    "answer_index": 0,
+    "explanation": "The first rain mixes with oil and dust on the road. Slow down as soon as it starts.",
+    "wrong_reasons": {
+      "1": "Oil and dust have already washed away by then.",
+      "2": "The first rain after dry weather is the danger."
+    },
+    "sign": null,
+    "option_signs": [],
+    "source": "California Driver Handbook, Section 8 Slippery Roads",
+    "review_status": "answer_seen_by_2_of_5_text_reworded",
+    "used_in": [
+      "Night, Weather & Emergency testi (üretildi, yayın kaydı yok)"
+    ]
+  },
+  {
+    "id": "ca-night09",
+    "state": "CA",
+    "topic": "Slippery roads",
+    "question": "You are stuck in deep mud and want to put boards under the tires. When is it safe to do that?",
+    "options": [
+      "While rocking the car forward",
+      "While reversing slowly",
+      "Only when the vehicle is stopped"
+    ],
+    "answer_index": 2,
+    "explanation": "Boards or branches give the tires grip. Place them with the car standing still.",
+    "wrong_reasons": {
+      "0": "The car could roll over your hands.",
+      "1": "Moving wheels could catch you."
+    },
+    "sign": null,
+    "option_signs": [],
+    "source": "California Driver Handbook, Section 8 Stuck in Snow or Mud",
+    "review_status": "answer_seen_by_2_of_5_text_reworded",
+    "used_in": [
+      "Night, Weather & Emergency testi (üretildi, yayın kaydı yok)"
+    ]
+  },
+  {
+    "id": "ca-night10",
+    "state": "CA",
+    "topic": "Floods",
+    "question": "A road ahead is flooded and the water looks deep. What is the best choice?",
+    "options": [
+      "Drive through quickly",
+      "Follow the car ahead of you",
+      "Find another route"
+    ],
+    "answer_index": 2,
+    "explanation": "Water hides its depth. If it might be deep, turn around and take another road.",
+    "wrong_reasons": {
+      "0": "The road may be too dangerous to cross.",
+      "1": "You cannot judge depth by looking."
+    },
+    "sign": null,
+    "option_signs": [],
+    "source": "California Driver Handbook, Section 8 Flooded Roads",
+    "review_status": "answer_seen_by_2_of_5_text_reworded",
+    "used_in": [
+      "Night, Weather & Emergency testi (üretildi, yayın kaydı yok)"
+    ]
+  },
+  {
+    "id": "ca-night12",
+    "state": "CA",
+    "topic": "Emergencies",
+    "question": "A front tire blows out while you are driving. What should you do?",
+    "options": [
+      "Brake hard right away",
+      "Hold the wheel with both hands and gradually release the accelerator",
+      "Take your foot off the accelerator all at once"
+    ],
+    "answer_index": 1,
+    "explanation": "Stay calm, keep the car straight with both hands, let the speed drop slowly, then leave the road safely.",
+    "wrong_reasons": {
+      "0": "Sudden braking can cause a loss of control.",
+      "2": "Abruptly lifting off can cause loss of control too."
+    },
+    "sign": null,
+    "option_signs": [],
+    "source": "California Driver Handbook, Section 8 Tire Blowouts",
+    "review_status": "answer_seen_by_2_of_5_text_reworded",
+    "used_in": [
+      "Night, Weather & Emergency testi (üretildi, yayın kaydı yok)"
+    ]
+  },
+  {
+    "id": "ca-night15",
+    "state": "CA",
+    "topic": "Emergencies",
+    "question": "Your car stops working on the freeway. Where should you pull over?",
+    "options": [
+      "To the left shoulder",
+      "Stop in the lane and wait",
+      "To the right shoulder"
+    ],
+    "answer_index": 2,
+    "explanation": "The right shoulder keeps you farther from fast traffic. If you must get out, use the side away from the lanes.",
+    "wrong_reasons": {
+      "0": "That side is next to the fastest lane.",
+      "1": "Safely pull over first."
+    },
+    "sign": null,
+    "option_signs": [],
+    "source": "California Driver Handbook, Section 8 Disabled Vehicles on the Freeway",
+    "review_status": "answer_seen_by_2_of_5_text_reworded",
+    "used_in": [
+      "Night, Weather & Emergency testi (üretildi, yayın kaydı yok)"
+    ]
+  },
+  {
+    "id": "ca-night16",
+    "state": "CA",
+    "topic": "Emergencies",
+    "question": "Your car is disabled on the freeway and you are safe on the shoulder. What should you do while waiting?",
+    "options": [
+      "Stay inside with your seat belt on until help arrives",
+      "Stand in the lane to wave for help",
+      "Walk along the freeway to find a phone"
+    ],
+    "answer_index": 0,
+    "explanation": "The belted seat is the safest place to wait. Call 511 or use a roadside call box.",
+    "wrong_reasons": {
+      "1": "Stay away from traffic lanes.",
+      "2": "The handbook says to dial 511 or use a call box."
+    },
+    "sign": null,
+    "option_signs": [],
+    "source": "California Driver Handbook, Section 8 Disabled Vehicles on the Freeway",
+    "review_status": "answer_seen_by_2_of_5_text_reworded",
+    "used_in": [
+      "Night, Weather & Emergency testi (üretildi, yayın kaydı yok)"
+    ]
+  },
+  {
+    "id": "ca-night17",
+    "state": "CA",
+    "topic": "Emergencies",
+    "question": "When is it safer to get out of a disabled vehicle and stay away from it?",
+    "options": [
+      "When it is raining",
+      "When it is dark",
+      "When there is not enough space on the shoulder, or there is a guardrail"
+    ],
+    "answer_index": 2,
+    "explanation": "With too little shoulder, or with a guardrail to stand behind, being away from the car is safer.",
+    "wrong_reasons": {
+      "0": "Rain is not one of the listed situations.",
+      "1": "Darkness is not one of the listed situations."
+    },
+    "sign": null,
+    "option_signs": [],
+    "source": "California Driver Handbook, Section 8 Disabled Vehicles on the Freeway",
+    "review_status": "answer_seen_by_2_of_5_text_reworded",
+    "used_in": [
+      "Night, Weather & Emergency testi (üretildi, yayın kaydı yok)"
+    ]
+  },
+  {
+    "id": "ca-night20",
+    "state": "CA",
+    "topic": "Headlights",
+    "question": "When must you dim your high beams to low beams for a vehicle coming toward you?",
+    "options": [
+      "Within 100 feet",
+      "Within 500 feet",
+      "Only when they flash you"
+    ],
+    "answer_index": 1,
+    "explanation": "Low beams by 500 feet for oncoming traffic, and by 300 feet when you are behind someone.",
+    "wrong_reasons": {
+      "0": "That is far too late; you have already blinded the other driver.",
+      "2": "The law gives a distance."
+    },
+    "sign": null,
+    "option_signs": [],
+    "source": "California Driver Handbook, Section 5 Using Your Headlights",
+    "review_status": "answer_seen_by_2_of_5_text_reworded",
+    "used_in": [
+      "Night, Weather & Emergency testi (üretildi, yayın kaydı yok)"
+    ]
+  },
+  {
+    "id": "ca-night21",
+    "state": "CA",
+    "topic": "Headlights",
+    "question": "According to the California handbook, when must you turn on your headlights after sunset?",
+    "options": [
+      "Beginning 30 minutes after sunset",
+      "At exactly sunset",
+      "Only when streetlights are off"
+    ],
+    "answer_index": 0,
+    "explanation": "The headlight period starts half an hour after sunset and ends half an hour before sunrise.",
+    "wrong_reasons": {
+      "1": "The rule does not start at that exact moment.",
+      "2": "The rule is based on time of day."
+    },
+    "sign": null,
+    "option_signs": [],
+    "source": "California Driver Handbook, Section 5 Using Your Headlights",
+    "review_status": "answer_seen_by_2_of_5_text_reworded",
+    "used_in": [
+      "Night, Weather & Emergency testi (üretildi, yayın kaydı yok)"
+    ]
+  },
+  {
+    "id": "ca-night22",
+    "state": "CA",
+    "topic": "Headlights",
+    "question": "You use your windshield wipers because of rain, fog, or snow. What must you also do?",
+    "options": [
+      "Turn on your low-beam headlights",
+      "Use only your parking lights",
+      "Use high beams"
+    ],
+    "answer_index": 0,
+    "explanation": "Wipers on because of weather means low beams on too.",
+    "wrong_reasons": {
+      "1": "It is illegal to drive using only parking lights.",
+      "2": "High beams reflect back in fog."
+    },
+    "sign": null,
+    "option_signs": [],
+    "source": "California Driver Handbook, Section 5 Using Your Headlights",
+    "review_status": "answer_seen_by_2_of_5_text_reworded",
+    "used_in": [
+      "Night, Weather & Emergency testi (üretildi, yayın kaydı yok)"
+    ]
+  },
+  {
+    "id": "ca-night23",
+    "state": "CA",
+    "topic": "Headlights",
+    "question": "Do you need headlights on a sunny day in a tunnel or on a mountain road?",
+    "options": [
+      "No, only at night",
+      "Yes, on mountain roads and in tunnels, even on sunny days",
+      "Only in a tunnel longer than a mile"
+    ],
+    "answer_index": 1,
+    "explanation": "Light changes fast on mountain roads and in tunnels, so headlights help others see you by day.",
+    "wrong_reasons": {
+      "0": "Darkness is not the only reason to use them.",
+      "2": "The handbook gives no length."
+    },
+    "sign": null,
+    "option_signs": [],
+    "source": "California Driver Handbook, Section 5 Using Your Headlights",
+    "review_status": "answer_seen_by_2_of_5_text_reworded",
+    "used_in": [
+      "Night, Weather & Emergency testi (üretildi, yayın kaydı yok)"
+    ]
+  },
+  {
+    "id": "ca-night26",
+    "state": "CA",
+    "topic": "Emergencies",
+    "question": "You see a collision ahead. How can you warn drivers behind you?",
+    "options": [
+      "Turn on your flashers and lightly tap your brake pedal three or four times",
+      "Stop suddenly in your lane",
+      "Flash your high beams only"
+    ],
+    "answer_index": 0,
+    "explanation": "Flashers, a few light brake taps, or a hand signal give drivers behind you time to slow.",
+    "wrong_reasons": {
+      "1": "A sudden stop can cause another crash behind you.",
+      "2": "That signals the traffic ahead of you, not behind."
+    },
+    "sign": null,
+    "option_signs": [],
+    "source": "California Driver Handbook, Section 5 Using Your Emergency Flashers",
+    "review_status": "answer_seen_by_2_of_5_text_reworded",
+    "used_in": [
+      "Night, Weather & Emergency testi (üretildi, yayın kaydı yok)"
+    ]
+  },
+  {
+    "id": "ca-night27",
+    "state": "CA",
+    "topic": "Emergencies",
+    "question": "Your vehicle has trouble and you need to stop. Where should you not stop?",
+    "options": [
+      "In a spot visible from behind",
+      "Off the road away from traffic",
+      "Just over a hill or just around a curve"
+    ],
+    "answer_index": 2,
+    "explanation": "Drivers coming over a hill or around a curve would see your car too late.",
+    "wrong_reasons": {
+      "0": "Stopping where people can see you from behind is the advice.",
+      "1": "The handbook says to pull off the road if possible."
+    },
+    "sign": null,
+    "option_signs": [],
+    "source": "California Driver Handbook, Section 5 Using Your Emergency Flashers",
+    "review_status": "answer_seen_by_2_of_5_text_reworded",
+    "used_in": [
+      "Night, Weather & Emergency testi (üretildi, yayın kaydı yok)"
+    ]
+  },
+  {
+    "id": "ca-night28",
+    "state": "CA",
+    "topic": "Fog",
+    "question": "Which headlights should you use when driving in heavy fog?",
+    "options": [
+      "Low-beam headlights",
+      "Parking or fog lights alone",
+      "High-beam headlights"
+    ],
+    "answer_index": 0,
+    "explanation": "Fog throws high beams back at you. Parking lights or fog lights on their own are too weak.",
+    "wrong_reasons": {
+      "1": "Never drive using only your parking or fog lights.",
+      "2": "High beams reflect back and cause glare."
+    },
+    "sign": null,
+    "option_signs": [],
+    "source": "California Driver Handbook, Section 8 Fog or Heavy Smoke",
+    "review_status": "answer_seen_by_2_of_5_text_reworded",
+    "used_in": [
+      "Night, Weather & Emergency testi (üretildi, yayın kaydı yok)"
+    ]
+  }
+]

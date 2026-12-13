@@ -1,0 +1,168 @@
+{
+ "_about": "Bitmis alti Short icin soru verisi. build_long.py bu sorularin uzun videoda tekrarlanmadigini da buradan denetler. basis alani kaynak notudur; UNCERTAIN yazan madde yayindan once denetlenir.",
+ "total": 34,
+ "questions": [
+  {
+   "id": "S_Q02",
+   "number": 2,
+   "hook": "Road closed or wrong way? Look closely.",
+   "difficulty": 1,
+   "options": [
+    {
+     "letter": "A",
+     "text": "Wrong way",
+     "sign": "wrong_way"
+    },
+    {
+     "letter": "B",
+     "text": "Weight limit 10 tons",
+     "sign": "weight_limit_10t"
+    },
+    {
+     "letter": "C",
+     "text": "Road closed",
+     "sign": "road_closed"
+    }
+   ],
+   "correct": "C",
+   "explainText": "Not A. That is the wrong way sign. Not B. That is the weight limit sign.",
+   "answerExplain": "Do not drive past this sign. Take another route.",
+   "basis": "R11-2 Road Closed verified (name in 11th table)."
+  },
+  {
+   "id": "S_Q03",
+   "number": 3,
+   "hook": "Check the sign, then check your lane.",
+   "difficulty": 1,
+   "options": [
+    {
+     "letter": "A",
+     "text": "Narrow bridge ahead",
+     "sign": "narrow_bridge"
+    },
+    {
+     "letter": "B",
+     "text": "Slippery when wet",
+     "sign": "slippery"
+    },
+    {
+     "letter": "C",
+     "text": "Y intersection ahead",
+     "sign": "y_intersection"
+    }
+   ],
+   "correct": "B",
+   "explainText": "Not A. That is the narrow bridge sign. Not C. That is the Y intersection sign.",
+   "answerExplain": "Slow down. Wet pavement can make you skid.",
+   "basis": ""
+  },
+  {
+   "id": "S_Q05",
+   "number": 5,
+   "hook": "Look at the shape before you answer. Here it is.",
+   "difficulty": 1,
+   "options": [
+    {
+     "letter": "A",
+     "text": "Bump ahead",
+     "sign": "bump"
+    },
+    {
+     "letter": "B",
+     "text": "Trucks crossing ahead",
+     "sign": "trucks_crossing"
+    },
+    {
+     "letter": "C",
+     "text": "Deer may cross the road",
+     "sign": "deer"
+    }
+   ],
+   "correct": "C",
+   "explainText": "Not A. That is the bump sign. Not B. That is the truck crossing sign.",
+   "answerExplain": "Slow down and watch the sides of the road, especially at night.",
+   "basis": ""
+  },
+  {
+   "id": "S_Q14",
+   "number": 14,
+   "hook": "Every driver must know this one. Can you name it?",
+   "difficulty": 1,
+   "options": [
+    {
+     "letter": "A",
+     "text": "Do not pass",
+     "sign": "do_not_pass"
+    },
+    {
+     "letter": "B",
+     "text": "Road closed",
+     "sign": "road_closed"
+    },
+    {
+     "letter": "C",
+     "text": "Come to a full stop",
+     "sign": "stop"
+    }
+   ],
+   "correct": "C",
+   "explainText": "Not A. That is the do not pass sign. Not B. That is the road closed sign.",
+   "answerExplain": "Stop at the limit line before the crosswalk or the intersection.",
+   "basis": "R1-1 Stop verified. R4-1 Do Not Pass verified in the 11th table."
+  },
+  {
+   "id": "S_Q23",
+   "number": 23,
+   "hook": "Big trucks ahead. Are you watching the road?",
+   "difficulty": 1,
+   "options": [
+    {
+     "letter": "A",
+     "text": "Trucks crossing ahead",
+     "sign": "trucks_crossing"
+    },
+    {
+     "letter": "B",
+     "text": "Emergency vehicle ahead",
+     "sign": "emergency_vehicle"
+    },
+    {
+     "letter": "C",
+     "text": "Bump ahead",
+     "sign": "bump"
+    }
+   ],
+   "correct": "A",
+   "explainText": "Not B. That is the emergency vehicle sign. Not C. That is the bump sign.",
+   "answerExplain": "Watch for trucks entering or crossing the road.",
+   "basis": "W8-6 verified (11th name Truck Crossing). Source option B was 'Emergency vehicles may enter the road'; sign name used."
+  },
+  {
+   "id": "S_Q33",
+   "number": 33,
+   "hook": "A new lane, or something else? Take a look.",
+   "difficulty": 2,
+   "options": [
+    {
+     "letter": "A",
+     "text": "Railroad crossing ahead",
+     "sign": "railroad"
+    },
+    {
+     "letter": "B",
+     "text": "Added lane",
+     "sign": "added_lane"
+    },
+    {
+     "letter": "C",
+     "text": "Hill ahead",
+     "sign": "hill"
+    }
+   ],
+   "correct": "B",
+   "explainText": "Not A. That is the railroad crossing sign. Not C. That is the hill sign.",
+   "answerExplain": "A new lane begins ahead on the right.",
+   "basis": "W4-3 verified. W7-1 is named Hill in the 11th table (not Steep hill). Railroad distractor name is a paraphrase of W10-1."
+  }
+ ]
+}

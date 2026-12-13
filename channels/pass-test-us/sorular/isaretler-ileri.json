@@ -1,0 +1,1241 @@
+[
+  {
+    "id": "us-adv01",
+    "state": "US",
+    "topic": "Warning sign",
+    "question": "What does this sign mean?",
+    "options": [
+      "Railroad tracks end at this crossroad ahead",
+      "There is a train station on the side road",
+      "Short space between the crossroad and the tracks"
+    ],
+    "answer_index": 2,
+    "explanation": "",
+    "wrong_reasons": {},
+    "sign": "W10-11",
+    "option_signs": [],
+    "source": "FHWA MUTCD 11th Edition, W10-11",
+    "review_status": "incomplete_seen_by_1_of_5",
+    "used_in": [
+      "60 işaret testi #3 (taslak, yayın kaydı yok)"
+    ]
+  },
+  {
+    "id": "us-adv02",
+    "state": "US",
+    "topic": "Regulatory sign",
+    "question": "What does this sign mean?",
+    "options": [
+      "Driver training area",
+      "Buckle up: wear your seat belt",
+      "Child car seat shop ahead"
+    ],
+    "answer_index": 1,
+    "explanation": "",
+    "wrong_reasons": {},
+    "sign": "R16-1",
+    "option_signs": [],
+    "source": "FHWA MUTCD 11th Edition, R16-1",
+    "review_status": "incomplete_seen_by_1_of_5",
+    "used_in": [
+      "60 işaret testi #3 (taslak, yayın kaydı yok)"
+    ]
+  },
+  {
+    "id": "us-adv03",
+    "state": "US",
+    "topic": "Warning sign",
+    "question": "What does this sign mean?",
+    "options": [
+      "Flood gauge: shows how deep the water is",
+      "Snow depth limit for vehicles without chains",
+      "Maximum vehicle height allowed, in feet"
+    ],
+    "answer_index": 0,
+    "explanation": "",
+    "wrong_reasons": {},
+    "sign": "W8-19",
+    "option_signs": [],
+    "source": "FHWA MUTCD 11th Edition, W8-19",
+    "review_status": "incomplete_seen_by_1_of_5",
+    "used_in": [
+      "60 işaret testi #3 (taslak, yayın kaydı yok)"
+    ]
+  },
+  {
+    "id": "us-adv04",
+    "state": "US",
+    "topic": "Regulatory sign",
+    "question": "What does this sign mean?",
+    "options": [
+      "Pedestrians must yield to cars here",
+      "This crosswalk is closed to pedestrians",
+      "Yield to pedestrians in the crosswalk"
+    ],
+    "answer_index": 2,
+    "explanation": "",
+    "wrong_reasons": {},
+    "sign": "R1-6",
+    "option_signs": [],
+    "source": "FHWA MUTCD 11th Edition, R1-6",
+    "review_status": "incomplete_seen_by_1_of_5",
+    "used_in": [
+      "60 işaret testi #3 (taslak, yayın kaydı yok)"
+    ]
+  },
+  {
+    "id": "us-adv05",
+    "state": "US",
+    "topic": "Warning sign",
+    "question": "What does this sign mean?",
+    "options": [
+      "Oncoming traffic keeps its green light longer",
+      "Your green light will last longer",
+      "The signal is broken: treat it as a stop"
+    ],
+    "answer_index": 0,
+    "explanation": "",
+    "wrong_reasons": {},
+    "sign": "W25-1",
+    "option_signs": [],
+    "source": "FHWA MUTCD 11th Edition, W25-1",
+    "review_status": "incomplete_seen_by_1_of_5",
+    "used_in": [
+      "60 işaret testi #3 (taslak, yayın kaydı yok)"
+    ]
+  },
+  {
+    "id": "us-adv06",
+    "state": "US",
+    "topic": "General information sign",
+    "question": "What does this sign mean?",
+    "options": [
+      "Car wash ahead",
+      "Boat launch ramp",
+      "Ferry terminal"
+    ],
+    "answer_index": 2,
+    "explanation": "",
+    "wrong_reasons": {},
+    "sign": "I-9",
+    "option_signs": [],
+    "source": "FHWA MUTCD 11th Edition, I-9",
+    "review_status": "incomplete_seen_by_1_of_5",
+    "used_in": [
+      "60 işaret testi #3 (taslak, yayın kaydı yok)"
+    ]
+  },
+  {
+    "id": "us-adv07",
+    "state": "US",
+    "topic": "Regulatory sign",
+    "question": "What does this sign mean?",
+    "options": [
+      "Parking only for emergency vehicles",
+      "Escape ramp only for runaway vehicles",
+      "Escape route to use during floods"
+    ],
+    "answer_index": 1,
+    "explanation": "",
+    "wrong_reasons": {},
+    "sign": "R4-10",
+    "option_signs": [],
+    "source": "FHWA MUTCD 11th Edition, R4-10",
+    "review_status": "incomplete_seen_by_1_of_5",
+    "used_in": [
+      "60 işaret testi #3 (taslak, yayın kaydı yok)"
+    ]
+  },
+  {
+    "id": "us-adv08",
+    "state": "US",
+    "topic": "Warning sign",
+    "question": "What does this sign mean?",
+    "options": [
+      "Two railroad lines cross each other here",
+      "A bridge carries the road over the railroad",
+      "Railroad tracks cross the road at a sharp angle"
+    ],
+    "answer_index": 2,
+    "explanation": "",
+    "wrong_reasons": {},
+    "sign": "W10-12L",
+    "option_signs": [],
+    "source": "FHWA MUTCD 11th Edition, W10-12L",
+    "review_status": "incomplete_seen_by_1_of_5",
+    "used_in": [
+      "60 işaret testi #3 (taslak, yayın kaydı yok)"
+    ]
+  },
+  {
+    "id": "us-adv09",
+    "state": "US",
+    "topic": "Regulatory sign",
+    "question": "What does this sign mean?",
+    "options": [
+      "Right-turning traffic must yield to U-turns",
+      "No U-turns and no right turns at this corner",
+      "U-turns must yield to right-turning traffic"
+    ],
+    "answer_index": 2,
+    "explanation": "",
+    "wrong_reasons": {},
+    "sign": "R10-16",
+    "option_signs": [],
+    "source": "FHWA MUTCD 11th Edition, R10-16",
+    "review_status": "incomplete_seen_by_1_of_5",
+    "used_in": [
+      "60 işaret testi #3 (taslak, yayın kaydı yok)"
+    ]
+  },
+  {
+    "id": "us-adv10",
+    "state": "US",
+    "topic": "Warning sign",
+    "question": "What does this sign mean?",
+    "options": [
+      "Trains do not sound their horn at this crossing",
+      "Do not honk your car horn near this crossing",
+      "Train horn testing area ahead"
+    ],
+    "answer_index": 0,
+    "explanation": "",
+    "wrong_reasons": {},
+    "sign": "W10-9",
+    "option_signs": [],
+    "source": "FHWA MUTCD 11th Edition, W10-9",
+    "review_status": "incomplete_seen_by_1_of_5",
+    "used_in": [
+      "60 işaret testi #3 (taslak, yayın kaydı yok)"
+    ]
+  },
+  {
+    "id": "us-adv11",
+    "state": "US",
+    "topic": "Regulatory sign",
+    "question": "What does this sign mean?",
+    "options": [
+      "The right lane is for passing only",
+      "Keep to the right only on sharp curves",
+      "Stay in the right lane unless you are passing"
+    ],
+    "answer_index": 2,
+    "explanation": "",
+    "wrong_reasons": {},
+    "sign": "R4-16",
+    "option_signs": [],
+    "source": "FHWA MUTCD 11th Edition, R4-16",
+    "review_status": "incomplete_seen_by_1_of_5",
+    "used_in": [
+      "60 işaret testi #3 (taslak, yayın kaydı yok)"
+    ]
+  },
+  {
+    "id": "us-adv12",
+    "state": "US",
+    "topic": "Warning sign",
+    "question": "What does this sign mean?",
+    "options": [
+      "Wind turbines (wind farm) next to the road",
+      "Strong, sudden winds in this area",
+      "Hurricane evacuation route"
+    ],
+    "answer_index": 1,
+    "explanation": "",
+    "wrong_reasons": {},
+    "sign": "W8-21",
+    "option_signs": [],
+    "source": "FHWA MUTCD 11th Edition, W8-21",
+    "review_status": "incomplete_seen_by_1_of_5",
+    "used_in": [
+      "60 işaret testi #3 (taslak, yayın kaydı yok)"
+    ]
+  },
+  {
+    "id": "us-adv13",
+    "state": "US",
+    "topic": "General information sign",
+    "question": "What does this sign mean?",
+    "options": [
+      "Bookstore",
+      "School zone",
+      "Library"
+    ],
+    "answer_index": 2,
+    "explanation": "",
+    "wrong_reasons": {},
+    "sign": "I-8",
+    "option_signs": [],
+    "source": "FHWA MUTCD 11th Edition, I-8",
+    "review_status": "incomplete_seen_by_1_of_5",
+    "used_in": [
+      "60 işaret testi #3 (taslak, yayın kaydı yok)"
+    ]
+  },
+  {
+    "id": "us-adv14",
+    "state": "US",
+    "topic": "Regulatory sign",
+    "question": "What does this sign mean?",
+    "options": [
+      "Right turns on a red arrow are never allowed",
+      "You may turn right on a red arrow after a full stop",
+      "Turn right on a red arrow without stopping"
+    ],
+    "answer_index": 1,
+    "explanation": "",
+    "wrong_reasons": {},
+    "sign": "R10-17a",
+    "option_signs": [],
+    "source": "FHWA MUTCD 11th Edition, R10-17a",
+    "review_status": "incomplete_seen_by_1_of_5",
+    "used_in": [
+      "60 işaret testi #3 (taslak, yayın kaydı yok)"
+    ]
+  },
+  {
+    "id": "us-adv15",
+    "state": "US",
+    "topic": "Warning sign",
+    "question": "What does this sign mean?",
+    "options": [
+      "Metal bridge deck: it may be slippery",
+      "Metal detectors on the bridge",
+      "Heavy vehicles banned on the bridge"
+    ],
+    "answer_index": 0,
+    "explanation": "",
+    "wrong_reasons": {},
+    "sign": "W8-16",
+    "option_signs": [],
+    "source": "FHWA MUTCD 11th Edition, W8-16",
+    "review_status": "incomplete_seen_by_1_of_5",
+    "used_in": [
+      "60 işaret testi #3 (taslak, yayın kaydı yok)"
+    ]
+  },
+  {
+    "id": "us-adv16",
+    "state": "US",
+    "topic": "Regulatory sign",
+    "question": "What does this sign mean?",
+    "options": [
+      "Pedestrians should walk on the right, with traffic",
+      "The left lane is reserved for walkers only",
+      "Pedestrians should walk on the left, facing traffic"
+    ],
+    "answer_index": 2,
+    "explanation": "",
+    "wrong_reasons": {},
+    "sign": "R9-1",
+    "option_signs": [],
+    "source": "FHWA MUTCD 11th Edition, R9-1",
+    "review_status": "incomplete_seen_by_1_of_5",
+    "used_in": [
+      "60 işaret testi #3 (taslak, yayın kaydı yok)"
+    ]
+  },
+  {
+    "id": "us-adv17",
+    "state": "US",
+    "topic": "Warning sign",
+    "question": "What does this sign mean?",
+    "options": [
+      "The speed limit for cars is 80 mph",
+      "Trains must slow down to 80 mph",
+      "Trains here may go faster than 80 mph"
+    ],
+    "answer_index": 2,
+    "explanation": "",
+    "wrong_reasons": {},
+    "sign": "W10-8",
+    "option_signs": [],
+    "source": "FHWA MUTCD 11th Edition, W10-8",
+    "review_status": "incomplete_seen_by_1_of_5",
+    "used_in": [
+      "60 işaret testi #3 (taslak, yayın kaydı yok)"
+    ]
+  },
+  {
+    "id": "us-adv18",
+    "state": "US",
+    "topic": "Regulatory sign",
+    "question": "What does this sign mean?",
+    "options": [
+      "Trucks over 10 tons: weigh station next right",
+      "Trucks must take the next right to rest",
+      "Trucks over 10 tons are banned from this road"
+    ],
+    "answer_index": 0,
+    "explanation": "",
+    "wrong_reasons": {},
+    "sign": "R13-1",
+    "option_signs": [],
+    "source": "FHWA MUTCD 11th Edition, R13-1",
+    "review_status": "incomplete_seen_by_1_of_5",
+    "used_in": [
+      "60 işaret testi #3 (taslak, yayın kaydı yok)"
+    ]
+  },
+  {
+    "id": "us-adv19",
+    "state": "US",
+    "topic": "Warning sign",
+    "question": "What does this sign mean?",
+    "options": [
+      "A brand-new road will open next year",
+      "Traffic flow has changed ahead: watch carefully",
+      "Traffic signals ahead are not working"
+    ],
+    "answer_index": 1,
+    "explanation": "",
+    "wrong_reasons": {},
+    "sign": "W23-2",
+    "option_signs": [],
+    "source": "FHWA MUTCD 11th Edition, W23-2",
+    "review_status": "incomplete_seen_by_1_of_5",
+    "used_in": [
+      "60 işaret testi #3 (taslak, yayın kaydı yok)"
+    ]
+  },
+  {
+    "id": "us-adv20",
+    "state": "US",
+    "topic": "Guide and service sign",
+    "question": "What does this sign mean?",
+    "options": [
+      "Police checkpoint: you must stop",
+      "Police station",
+      "Speed camera ahead"
+    ],
+    "answer_index": 1,
+    "explanation": "",
+    "wrong_reasons": {},
+    "sign": "D9-14",
+    "option_signs": [],
+    "source": "FHWA MUTCD 11th Edition, D9-14",
+    "review_status": "incomplete_seen_by_1_of_5",
+    "used_in": [
+      "60 işaret testi #3 (taslak, yayın kaydı yok)"
+    ]
+  },
+  {
+    "id": "us-adv21",
+    "state": "US",
+    "topic": "Regulatory sign",
+    "question": "What does this sign mean?",
+    "options": [
+      "Left turns are allowed only on the green arrow",
+      "You may turn left on any green light",
+      "Left turns are banned on the green arrow"
+    ],
+    "answer_index": 0,
+    "explanation": "",
+    "wrong_reasons": {},
+    "sign": "R10-5",
+    "option_signs": [],
+    "source": "FHWA MUTCD 11th Edition, R10-5",
+    "review_status": "incomplete_seen_by_1_of_5",
+    "used_in": [
+      "60 işaret testi #3 (taslak, yayın kaydı yok)"
+    ]
+  },
+  {
+    "id": "us-adv22",
+    "state": "US",
+    "topic": "Warning sign",
+    "question": "What does this sign mean?",
+    "options": [
+      "The road may be covered by water",
+      "Drainage ditch next to the road",
+      "Car wash area ahead"
+    ],
+    "answer_index": 0,
+    "explanation": "",
+    "wrong_reasons": {},
+    "sign": "W8-18",
+    "option_signs": [],
+    "source": "FHWA MUTCD 11th Edition, W8-18",
+    "review_status": "incomplete_seen_by_1_of_5",
+    "used_in": [
+      "60 işaret testi #3 (taslak, yayın kaydı yok)"
+    ]
+  },
+  {
+    "id": "us-adv24",
+    "state": "US",
+    "topic": "Regulatory sign",
+    "question": "What does this sign mean?",
+    "options": [
+      "No walkers, bikes or motor-driven cycles",
+      "Freeway lane reserved for bicycles",
+      "Pedestrian bridge over the freeway ahead"
+    ],
+    "answer_index": 0,
+    "explanation": "",
+    "wrong_reasons": {},
+    "sign": "R5-10a",
+    "option_signs": [],
+    "source": "FHWA MUTCD 11th Edition, R5-10a",
+    "review_status": "incomplete_seen_by_1_of_5",
+    "used_in": [
+      "60 işaret testi #3 (taslak, yayın kaydı yok)"
+    ]
+  },
+  {
+    "id": "us-adv25",
+    "state": "US",
+    "topic": "General information sign",
+    "question": "What does this sign mean?",
+    "options": [
+      "School bus stop",
+      "Bus station",
+      "Bus lane only"
+    ],
+    "answer_index": 1,
+    "explanation": "",
+    "wrong_reasons": {},
+    "sign": "I-6",
+    "option_signs": [],
+    "source": "FHWA MUTCD 11th Edition, I-6",
+    "review_status": "incomplete_seen_by_1_of_5",
+    "used_in": [
+      "60 işaret testi #3 (taslak, yayın kaydı yok)"
+    ]
+  },
+  {
+    "id": "us-adv26",
+    "state": "US",
+    "topic": "Warning sign",
+    "question": "What does this sign mean?",
+    "options": [
+      "The stop sign ahead has been removed",
+      "Traffic may be stopped ahead: be ready to stop",
+      "Stopping is not allowed on the road ahead"
+    ],
+    "answer_index": 1,
+    "explanation": "",
+    "wrong_reasons": {},
+    "sign": "W3-4",
+    "option_signs": [],
+    "source": "FHWA MUTCD 11th Edition, W3-4",
+    "review_status": "incomplete_seen_by_1_of_5",
+    "used_in": [
+      "60 işaret testi #3 (taslak, yayın kaydı yok)"
+    ]
+  },
+  {
+    "id": "us-adv27",
+    "state": "US",
+    "topic": "Regulatory sign",
+    "question": "What does this sign mean?",
+    "options": [
+      "Right turns on red are not allowed here",
+      "U-turning drivers must yield to right turns",
+      "Right turn on red must yield to U-turning traffic"
+    ],
+    "answer_index": 2,
+    "explanation": "",
+    "wrong_reasons": {},
+    "sign": "R10-30",
+    "option_signs": [],
+    "source": "FHWA MUTCD 11th Edition, R10-30",
+    "review_status": "incomplete_seen_by_1_of_5",
+    "used_in": [
+      "60 işaret testi #3 (taslak, yayın kaydı yok)"
+    ]
+  },
+  {
+    "id": "us-adv28",
+    "state": "US",
+    "topic": "Regulatory sign",
+    "question": "What does this sign mean?",
+    "options": [
+      "Driving at night is banned above 45 mph",
+      "The speed limit is 45 mph at night",
+      "The minimum speed at night is 45 mph"
+    ],
+    "answer_index": 1,
+    "explanation": "",
+    "wrong_reasons": {},
+    "sign": "R2-3",
+    "option_signs": [],
+    "source": "FHWA MUTCD 11th Edition, R2-3",
+    "review_status": "incomplete_seen_by_1_of_5",
+    "used_in": [
+      "60 işaret testi #3 (taslak, yayın kaydı yok)"
+    ]
+  },
+  {
+    "id": "us-adv29",
+    "state": "US",
+    "topic": "Warning sign",
+    "question": "What does this sign mean?",
+    "options": [
+      "Do not cross the center line",
+      "This road has no painted center line",
+      "Center lane is for turning only"
+    ],
+    "answer_index": 1,
+    "explanation": "",
+    "wrong_reasons": {},
+    "sign": "W8-12",
+    "option_signs": [],
+    "source": "FHWA MUTCD 11th Edition, W8-12",
+    "review_status": "incomplete_seen_by_1_of_5",
+    "used_in": [
+      "60 işaret testi #3 (taslak, yayın kaydı yok)"
+    ]
+  },
+  {
+    "id": "us-adv30",
+    "state": "US",
+    "topic": "Regulatory sign",
+    "question": "What does this sign mean?",
+    "options": [
+      "Minor crash? Move cars out of the lanes",
+      "Never move your car after a crash",
+      "Crash investigation site ahead"
+    ],
+    "answer_index": 0,
+    "explanation": "",
+    "wrong_reasons": {},
+    "sign": "R16-4",
+    "option_signs": [],
+    "source": "FHWA MUTCD 11th Edition, R16-4",
+    "review_status": "incomplete_seen_by_1_of_5",
+    "used_in": [
+      "60 işaret testi #3 (taslak, yayın kaydı yok)"
+    ]
+  },
+  {
+    "id": "us-adv31",
+    "state": "US",
+    "topic": "Regulatory sign",
+    "question": "What does this sign mean?",
+    "options": [
+      "Don't enter unless you can clear the intersection",
+      "No parking within 20 feet of the intersection",
+      "The intersection ahead is closed to traffic"
+    ],
+    "answer_index": 0,
+    "explanation": "",
+    "wrong_reasons": {},
+    "sign": "R10-7",
+    "option_signs": [],
+    "source": "FHWA MUTCD 11th Edition, R10-7",
+    "review_status": "incomplete_seen_by_1_of_5",
+    "used_in": [
+      "60 işaret testi #3 (taslak, yayın kaydı yok)"
+    ]
+  },
+  {
+    "id": "us-adv32",
+    "state": "US",
+    "topic": "General information sign",
+    "question": "What does this sign mean?",
+    "options": [
+      "Railroad crossing ahead",
+      "Train station",
+      "Train museum"
+    ],
+    "answer_index": 1,
+    "explanation": "",
+    "wrong_reasons": {},
+    "sign": "I-7",
+    "option_signs": [],
+    "source": "FHWA MUTCD 11th Edition, I-7",
+    "review_status": "incomplete_seen_by_1_of_5",
+    "used_in": [
+      "60 işaret testi #3 (taslak, yayın kaydı yok)"
+    ]
+  },
+  {
+    "id": "us-adv33",
+    "state": "US",
+    "topic": "Regulatory sign",
+    "question": "What does this sign mean?",
+    "options": [
+      "Right turn lane begins: yield to bicycles",
+      "Bicycles must yield to turning cars",
+      "The bike lane ends here"
+    ],
+    "answer_index": 0,
+    "explanation": "",
+    "wrong_reasons": {},
+    "sign": "R4-4",
+    "option_signs": [],
+    "source": "FHWA MUTCD 11th Edition, R4-4",
+    "review_status": "incomplete_seen_by_1_of_5",
+    "used_in": [
+      "60 işaret testi #3 (taslak, yayın kaydı yok)"
+    ]
+  },
+  {
+    "id": "us-adv34",
+    "state": "US",
+    "topic": "Warning sign",
+    "question": "What does this sign mean?",
+    "options": [
+      "The ramp is closed",
+      "The ramp gets narrower ahead",
+      "The ramp gets an extra lane"
+    ],
+    "answer_index": 1,
+    "explanation": "",
+    "wrong_reasons": {},
+    "sign": "W5-4",
+    "option_signs": [],
+    "source": "FHWA MUTCD 11th Edition, W5-4",
+    "review_status": "incomplete_seen_by_1_of_5",
+    "used_in": [
+      "60 işaret testi #3 (taslak, yayın kaydı yok)"
+    ]
+  },
+  {
+    "id": "us-adv35",
+    "state": "US",
+    "topic": "Regulatory sign",
+    "question": "What does this sign mean?",
+    "options": [
+      "Only emergency vehicles may use this lane",
+      "Stop on the shoulder only in an emergency",
+      "Emergency phone on the shoulder ahead"
+    ],
+    "answer_index": 1,
+    "explanation": "",
+    "wrong_reasons": {},
+    "sign": "R8-7",
+    "option_signs": [],
+    "source": "FHWA MUTCD 11th Edition, R8-7",
+    "review_status": "incomplete_seen_by_1_of_5",
+    "used_in": [
+      "60 işaret testi #3 (taslak, yayın kaydı yok)"
+    ]
+  },
+  {
+    "id": "us-adv36",
+    "state": "US",
+    "topic": "Regulatory sign",
+    "question": "What does this sign mean?",
+    "options": [
+      "Pedestrians may cross only on the walk signal",
+      "Pedestrians may cross only when cars stop",
+      "This signal is for bicycles and scooters only"
+    ],
+    "answer_index": 0,
+    "explanation": "",
+    "wrong_reasons": {},
+    "sign": "R10-2",
+    "option_signs": [],
+    "source": "FHWA MUTCD 11th Edition, R10-2",
+    "review_status": "incomplete_seen_by_1_of_5",
+    "used_in": [
+      "60 işaret testi #3 (taslak, yayın kaydı yok)"
+    ]
+  },
+  {
+    "id": "us-adv37",
+    "state": "US",
+    "topic": "Warning sign",
+    "question": "What does this sign mean?",
+    "options": [
+      "The advised speed for this exit is 25 mph",
+      "Exit 25 is next",
+      "The minimum speed on the exit is 25 mph"
+    ],
+    "answer_index": 0,
+    "explanation": "",
+    "wrong_reasons": {},
+    "sign": "W13-2",
+    "option_signs": [],
+    "source": "FHWA MUTCD 11th Edition, W13-2",
+    "review_status": "incomplete_seen_by_1_of_5",
+    "used_in": [
+      "60 işaret testi #3 (taslak, yayın kaydı yok)"
+    ]
+  },
+  {
+    "id": "us-adv38",
+    "state": "US",
+    "topic": "Regulatory sign",
+    "question": "What does this sign mean?",
+    "options": [
+      "Trucks are not allowed on this road",
+      "This road is a route for trucks",
+      "Truck stop with fuel and parking ahead"
+    ],
+    "answer_index": 1,
+    "explanation": "",
+    "wrong_reasons": {},
+    "sign": "R14-1",
+    "option_signs": [],
+    "source": "FHWA MUTCD 11th Edition, R14-1",
+    "review_status": "incomplete_seen_by_1_of_5",
+    "used_in": [
+      "60 işaret testi #3 (taslak, yayın kaydı yok)"
+    ]
+  },
+  {
+    "id": "us-adv39",
+    "state": "US",
+    "topic": "General information sign",
+    "question": "What does this sign mean?",
+    "options": [
+      "No littering zone: fines apply",
+      "Water treatment plant ahead",
+      "Recycling collection center"
+    ],
+    "answer_index": 2,
+    "explanation": "",
+    "wrong_reasons": {},
+    "sign": "I-11",
+    "option_signs": [],
+    "source": "FHWA MUTCD 11th Edition, I-11",
+    "review_status": "incomplete_seen_by_1_of_5",
+    "used_in": [
+      "60 işaret testi #3 (taslak, yayın kaydı yok)"
+    ]
+  },
+  {
+    "id": "us-adv40",
+    "state": "US",
+    "topic": "Regulatory sign",
+    "question": "What does this sign mean?",
+    "options": [
+      "The crosswalk here is closed for repairs",
+      "The sidewalk ends: walk in the road",
+      "The sidewalk ahead is closed: cross here"
+    ],
+    "answer_index": 2,
+    "explanation": "",
+    "wrong_reasons": {},
+    "sign": "R9-11",
+    "option_signs": [],
+    "source": "FHWA MUTCD 11th Edition, R9-11",
+    "review_status": "incomplete_seen_by_1_of_5",
+    "used_in": [
+      "60 işaret testi #3 (taslak, yayın kaydı yok)"
+    ]
+  },
+  {
+    "id": "us-adv41",
+    "state": "US",
+    "topic": "Warning sign",
+    "question": "What does this sign mean?",
+    "options": [
+      "The railroad ends at a T-intersection",
+      "A side road ahead crosses railroad tracks",
+      "Train station on the left"
+    ],
+    "answer_index": 1,
+    "explanation": "",
+    "wrong_reasons": {},
+    "sign": "W10-3L",
+    "option_signs": [],
+    "source": "FHWA MUTCD 11th Edition, W10-3L",
+    "review_status": "incomplete_seen_by_1_of_5",
+    "used_in": [
+      "60 işaret testi #3 (taslak, yayın kaydı yok)"
+    ]
+  },
+  {
+    "id": "us-adv42",
+    "state": "US",
+    "topic": "Regulatory sign",
+    "question": "What does this sign mean?",
+    "options": [
+      "Commercial vehicles are not allowed",
+      "Commercial vehicles only on this road",
+      "No advertising billboards along this road"
+    ],
+    "answer_index": 0,
+    "explanation": "",
+    "wrong_reasons": {},
+    "sign": "R5-4",
+    "option_signs": [],
+    "source": "FHWA MUTCD 11th Edition, R5-4",
+    "review_status": "incomplete_seen_by_1_of_5",
+    "used_in": [
+      "60 işaret testi #3 (taslak, yayın kaydı yok)"
+    ]
+  },
+  {
+    "id": "us-adv43",
+    "state": "US",
+    "topic": "Regulatory sign",
+    "question": "What does this sign mean?",
+    "options": [
+      "Emergency phone box on the road ahead",
+      "Entrance for the hospital emergency room",
+      "Traffic signal for emergency vehicles"
+    ],
+    "answer_index": 2,
+    "explanation": "",
+    "wrong_reasons": {},
+    "sign": "R10-13",
+    "option_signs": [],
+    "source": "FHWA MUTCD 11th Edition, R10-13",
+    "review_status": "incomplete_seen_by_1_of_5",
+    "used_in": [
+      "60 işaret testi #3 (taslak, yayın kaydı yok)"
+    ]
+  },
+  {
+    "id": "us-adv44",
+    "state": "US",
+    "topic": "Warning sign",
+    "question": "What does this sign mean?",
+    "options": [
+      "Rough road surface ahead",
+      "The road is closed for repairs",
+      "Off-road vehicles only"
+    ],
+    "answer_index": 0,
+    "explanation": "",
+    "wrong_reasons": {},
+    "sign": "W8-8",
+    "option_signs": [],
+    "source": "FHWA MUTCD 11th Edition, W8-8",
+    "review_status": "incomplete_seen_by_1_of_5",
+    "used_in": [
+      "60 işaret testi #3 (taslak, yayın kaydı yok)"
+    ]
+  },
+  {
+    "id": "us-adv45",
+    "state": "US",
+    "topic": "Regulatory sign",
+    "question": "What does this sign mean?",
+    "options": [
+      "Do not drive or park on the shoulder",
+      "Mowing crews working on the median ahead",
+      "Do not drive or park on the median"
+    ],
+    "answer_index": 2,
+    "explanation": "",
+    "wrong_reasons": {},
+    "sign": "R11-1",
+    "option_signs": [],
+    "source": "FHWA MUTCD 11th Edition, R11-1",
+    "review_status": "incomplete_seen_by_1_of_5",
+    "used_in": [
+      "60 işaret testi #3 (taslak, yayın kaydı yok)"
+    ]
+  },
+  {
+    "id": "us-adv46",
+    "state": "US",
+    "topic": "Guide and service sign",
+    "question": "What does this sign mean?",
+    "options": [
+      "Rest area in 1 mile",
+      "No rest area for 1 mile",
+      "Rest area 1 mile behind you"
+    ],
+    "answer_index": 0,
+    "explanation": "",
+    "wrong_reasons": {},
+    "sign": "D5-1",
+    "option_signs": [],
+    "source": "FHWA MUTCD 11th Edition, D5-1",
+    "review_status": "incomplete_seen_by_1_of_5",
+    "used_in": [
+      "60 işaret testi #3 (taslak, yayın kaydı yok)"
+    ]
+  },
+  {
+    "id": "us-adv47",
+    "state": "US",
+    "topic": "Regulatory sign",
+    "question": "What does this sign mean?",
+    "options": [
+      "Lane closed ahead",
+      "Do not change lanes",
+      "Lane for buses only"
+    ],
+    "answer_index": 1,
+    "explanation": "",
+    "wrong_reasons": {},
+    "sign": "R4-9",
+    "option_signs": [],
+    "source": "FHWA MUTCD 11th Edition, R4-9",
+    "review_status": "incomplete_seen_by_1_of_5",
+    "used_in": [
+      "60 işaret testi #3 (taslak, yayın kaydı yok)"
+    ]
+  },
+  {
+    "id": "us-adv48",
+    "state": "US",
+    "topic": "Regulatory sign",
+    "question": "What does this sign mean?",
+    "options": [
+      "Cars may only move on a green light",
+      "A green light means you may only turn",
+      "Pedestrians may cross only on the green light"
+    ],
+    "answer_index": 2,
+    "explanation": "",
+    "wrong_reasons": {},
+    "sign": "R10-1",
+    "option_signs": [],
+    "source": "FHWA MUTCD 11th Edition, R10-1",
+    "review_status": "incomplete_seen_by_1_of_5",
+    "used_in": [
+      "60 işaret testi #3 (taslak, yayın kaydı yok)"
+    ]
+  },
+  {
+    "id": "us-adv49",
+    "state": "US",
+    "topic": "General information sign",
+    "question": "What does this sign mean?",
+    "options": [
+      "Freight train depot",
+      "Cable car ride",
+      "Light rail station"
+    ],
+    "answer_index": 2,
+    "explanation": "",
+    "wrong_reasons": {},
+    "sign": "I-12",
+    "option_signs": [],
+    "source": "FHWA MUTCD 11th Edition, I-12",
+    "review_status": "incomplete_seen_by_1_of_5",
+    "used_in": [
+      "60 işaret testi #3 (taslak, yayın kaydı yok)"
+    ]
+  },
+  {
+    "id": "us-adv50",
+    "state": "US",
+    "topic": "Regulatory sign",
+    "question": "What does this sign mean?",
+    "options": [
+      "The road is closed to everyone",
+      "Only local traffic may use this road",
+      "The left lane is for through traffic"
+    ],
+    "answer_index": 1,
+    "explanation": "",
+    "wrong_reasons": {},
+    "sign": "R11-4",
+    "option_signs": [],
+    "source": "FHWA MUTCD 11th Edition, R11-4",
+    "review_status": "incomplete_seen_by_1_of_5",
+    "used_in": [
+      "60 işaret testi #3 (taslak, yayın kaydı yok)"
+    ]
+  },
+  {
+    "id": "us-adv51",
+    "state": "US",
+    "topic": "Warning sign",
+    "question": "What does this sign mean?",
+    "options": [
+      "The shoulder is for parking",
+      "The road shoulder ends ahead",
+      "The bike lane ends"
+    ],
+    "answer_index": 1,
+    "explanation": "",
+    "wrong_reasons": {},
+    "sign": "W8-25",
+    "option_signs": [],
+    "source": "FHWA MUTCD 11th Edition, W8-25",
+    "review_status": "incomplete_seen_by_1_of_5",
+    "used_in": [
+      "60 işaret testi #3 (taslak, yayın kaydı yok)"
+    ]
+  },
+  {
+    "id": "us-adv52",
+    "state": "US",
+    "topic": "Regulatory sign",
+    "question": "What does this sign mean?",
+    "options": [
+      "No cars, trucks or motorcycles allowed",
+      "Only electric and hybrid cars allowed",
+      "No bikes, walkers or other non-motor traffic"
+    ],
+    "answer_index": 2,
+    "explanation": "",
+    "wrong_reasons": {},
+    "sign": "R5-7",
+    "option_signs": [],
+    "source": "FHWA MUTCD 11th Edition, R5-7",
+    "review_status": "incomplete_seen_by_1_of_5",
+    "used_in": [
+      "60 işaret testi #3 (taslak, yayın kaydı yok)"
+    ]
+  },
+  {
+    "id": "us-adv53",
+    "state": "US",
+    "topic": "Regulatory sign",
+    "question": "What does this sign mean?",
+    "options": [
+      "Cyclists: use the walk signal to cross",
+      "Bicycles must ride on the sidewalk",
+      "Bike traffic light ahead"
+    ],
+    "answer_index": 0,
+    "explanation": "",
+    "wrong_reasons": {},
+    "sign": "R9-5",
+    "option_signs": [],
+    "source": "FHWA MUTCD 11th Edition, R9-5",
+    "review_status": "incomplete_seen_by_1_of_5",
+    "used_in": [
+      "60 işaret testi #3 (taslak, yayın kaydı yok)"
+    ]
+  },
+  {
+    "id": "us-adv54",
+    "state": "US",
+    "topic": "Regulatory sign",
+    "question": "What does this sign mean?",
+    "options": [
+      "Each axle may carry at most 5 tons",
+      "The whole vehicle may weigh at most 5 tons",
+      "Vehicles with more than 5 axles are banned"
+    ],
+    "answer_index": 0,
+    "explanation": "",
+    "wrong_reasons": {},
+    "sign": "R12-2",
+    "option_signs": [],
+    "source": "FHWA MUTCD 11th Edition, R12-2",
+    "review_status": "incomplete_seen_by_1_of_5",
+    "used_in": [
+      "60 işaret testi #3 (taslak, yayın kaydı yok)"
+    ]
+  },
+  {
+    "id": "us-adv55",
+    "state": "US",
+    "topic": "Regulatory sign",
+    "question": "What does this sign mean?",
+    "options": [
+      "Push the button to call a taxi",
+      "Push the button to report a broken light",
+      "Push for warning lights, then wait for a gap"
+    ],
+    "answer_index": 2,
+    "explanation": "",
+    "wrong_reasons": {},
+    "sign": "R10-25",
+    "option_signs": [],
+    "source": "FHWA MUTCD 11th Edition, R10-25",
+    "review_status": "incomplete_seen_by_1_of_5",
+    "used_in": [
+      "60 işaret testi #3 (taslak, yayın kaydı yok)"
+    ]
+  },
+  {
+    "id": "us-adv56",
+    "state": "US",
+    "topic": "Guide and service sign",
+    "question": "What does this sign mean?",
+    "options": [
+      "Gas station prices shown for the next miles",
+      "Only electric cars may use this route",
+      "Route with alternative fuel stations"
+    ],
+    "answer_index": 2,
+    "explanation": "",
+    "wrong_reasons": {},
+    "sign": "D9-19",
+    "option_signs": [],
+    "source": "FHWA MUTCD 11th Edition, D9-19",
+    "review_status": "incomplete_seen_by_1_of_5",
+    "used_in": [
+      "60 işaret testi #3 (taslak, yayın kaydı yok)"
+    ]
+  },
+  {
+    "id": "us-adv57",
+    "state": "US",
+    "topic": "Regulatory sign",
+    "question": "What does this sign mean?",
+    "options": [
+      "Do not stop on the paved road",
+      "Park only on the pavement",
+      "No stopping on the sidewalk"
+    ],
+    "answer_index": 0,
+    "explanation": "",
+    "wrong_reasons": {},
+    "sign": "R8-5",
+    "option_signs": [],
+    "source": "FHWA MUTCD 11th Edition, R8-5",
+    "review_status": "incomplete_seen_by_1_of_5",
+    "used_in": [
+      "60 işaret testi #3 (taslak, yayın kaydı yok)"
+    ]
+  },
+  {
+    "id": "us-adv58",
+    "state": "US",
+    "topic": "Regulatory sign",
+    "question": "What does this sign mean?",
+    "options": [
+      "Road closed ahead: local traffic only",
+      "Local roads are closed",
+      "Through traffic should keep using this road"
+    ],
+    "answer_index": 0,
+    "explanation": "",
+    "wrong_reasons": {},
+    "sign": "R11-3",
+    "option_signs": [],
+    "source": "FHWA MUTCD 11th Edition, R11-3",
+    "review_status": "incomplete_seen_by_1_of_5",
+    "used_in": [
+      "60 işaret testi #3 (taslak, yayın kaydı yok)"
+    ]
+  },
+  {
+    "id": "us-adv59",
+    "state": "US",
+    "topic": "Regulatory sign",
+    "question": "What does this sign mean?",
+    "options": [
+      "These are the store's opening hours",
+      "The rule applies only on these days and hours",
+      "The road is closed on weekdays at these times"
+    ],
+    "answer_index": 1,
+    "explanation": "",
+    "wrong_reasons": {},
+    "sign": "R10-20a",
+    "option_signs": [],
+    "source": "FHWA MUTCD 11th Edition, R10-20a",
+    "review_status": "incomplete_seen_by_1_of_5",
+    "used_in": [
+      "60 işaret testi #3 (taslak, yayın kaydı yok)"
+    ]
+  },
+  {
+    "id": "us-adv60",
+    "state": "US",
+    "topic": "Regulatory sign",
+    "question": "What does this sign mean?",
+    "options": [
+      "All crosswalks are closed",
+      "Pedestrians may cross anywhere when safe",
+      "Pedestrians may cross only at crosswalks"
+    ],
+    "answer_index": 2,
+    "explanation": "",
+    "wrong_reasons": {},
+    "sign": "R9-2",
+    "option_signs": [],
+    "source": "FHWA MUTCD 11th Edition, R9-2",
+    "review_status": "incomplete_seen_by_1_of_5",
+    "used_in": [
+      "60 işaret testi #3 (taslak, yayın kaydı yok)"
+    ]
+  }
+]

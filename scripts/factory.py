@@ -173,10 +173,10 @@ def _next_command(job_id: str, channel_id: str, current_stage: str, engine: Path
         "uploaded_private": f"python {engine / 'yt_upload.py'} --video {jdir}/05-exports/final.mp4 --title \"<TITLE>\" --channel {ch} --dry-run --json",
     }
     if channel_id == "pass-test-us":
-        # Approved Remotion template, kept outside the public repo. PT_CONTENT picks the question file.
-        build = "python ../factory/pass_test_sablon_yedek/build_long1.py"
-        cmds["sample_ok"] = f"{build} --skip-render  (PT_CONTENT={jdir}/00-source/content.json, tam yol)"
-        cmds["rendered"] = f"{build}  (PT_CONTENT={jdir}/00-source/content.json, tam yol)"
+        # Remotion template for 3-option sign questions; see templates/pass-test/README.md
+        build = f"python templates/pass-test/build_long.py --content {jdir}/00-source/content.json --out-dir {jdir}/05-exports"
+        cmds["sample_ok"] = f"{build} --sample"
+        cmds["rendered"] = f"{build} --render-evidence {jdir}/05-exports/render_evidence.json"
     return nxt, cmds.get(nxt, f"python scripts/factory.py check --job-id {job_id} --json")
 
 

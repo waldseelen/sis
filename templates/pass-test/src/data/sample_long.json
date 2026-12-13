@@ -1,0 +1,337 @@
+{
+ "title": "Road Sign Test: 30 Questions, Hardest First",
+ "introSeconds": 4.458,
+ "outroSeconds": 10.0,
+ "totalSeconds": 39.441,
+ "audioSrc": "",
+ "intro": {
+  "hook": "Thirty road signs, hardest first. Can you get them all?",
+  "words": [
+   {
+    "text": "Thirty",
+    "at": 0.415
+   },
+   {
+    "text": "road",
+    "at": 0.675
+   },
+   {
+    "text": "signs,",
+    "at": 0.895
+   },
+   {
+    "text": "hardest",
+    "at": 1.755
+   },
+   {
+    "text": "first.",
+    "at": 1.935
+   },
+   {
+    "text": "Can",
+    "at": 3.055
+   },
+   {
+    "text": "you",
+    "at": 3.175
+   },
+   {
+    "text": "get",
+    "at": 3.255
+   },
+   {
+    "text": "them",
+    "at": 3.395
+   },
+   {
+    "text": "all?",
+    "at": 3.535
+   }
+  ]
+ },
+ "outroTitle": "You finished 30 road signs",
+ "outroSubtitle": "Hardest first. Subscribe for the next road sign test.",
+ "watermark": "PASS TEST",
+ "blocks": [
+  {
+   "questionNo": 1,
+   "batchId": "LP01",
+   "start": 0.0,
+   "duration": 24.383,
+   "difficulty": 1,
+   "data": {
+    "questionNo": 1,
+    "total": 1,
+    "hook": "What does this sign mean?",
+    "sign": "no_right_turn",
+    "options": [
+     {
+      "letter": "A",
+      "text": "Pass with care",
+      "sign": "pass_with_care"
+     },
+     {
+      "letter": "B",
+      "text": "Do not pass",
+      "sign": "do_not_pass"
+     },
+     {
+      "letter": "C",
+      "text": "No right turn",
+      "sign": "no_right_turn"
+     }
+    ],
+    "correct": "C",
+    "timeline": {
+     "counterAt": 0.472,
+     "optionsEnd": 8.812,
+     "explainStart": 10.2,
+     "explainEnd": 15.58,
+     "strikes": [
+      {
+       "letter": "A",
+       "at": 10.2
+      },
+      {
+       "letter": "B",
+       "at": 13.38
+      }
+     ],
+     "answerStartAt": 16.743,
+     "answerAt": 17.443,
+     "endAt": 22.883,
+     "optionAt": [
+      3.412,
+      5.372,
+      7.452
+     ],
+     "optionWords": [
+      [
+       {
+        "text": "Pass",
+        "at": 4.112
+       },
+       {
+        "text": "with",
+        "at": 4.212
+       },
+       {
+        "text": "care",
+        "at": 4.432
+       }
+      ],
+      [
+       {
+        "text": "Do",
+        "at": 5.912
+       },
+       {
+        "text": "not",
+        "at": 6.132
+       },
+       {
+        "text": "pass",
+        "at": 6.352
+       }
+      ],
+      [
+       {
+        "text": "No",
+        "at": 8.032
+       },
+       {
+        "text": "right",
+        "at": 8.272
+       },
+       {
+        "text": "turn",
+        "at": 8.492
+       }
+      ]
+     ],
+     "headlineWords": [
+      {
+       "text": "What",
+       "at": 1.652
+      },
+      {
+       "text": "does",
+       "at": 1.732
+      },
+      {
+       "text": "this",
+       "at": 1.872
+      },
+      {
+       "text": "sign",
+       "at": 2.012
+      },
+      {
+       "text": "mean?",
+       "at": 2.292
+      }
+     ],
+     "explainText": "Not A. That is the pass with care sign. Not B. That is the do not pass sign.",
+     "explainWords": [
+      {
+       "text": "Not",
+       "at": 10.2
+      },
+      {
+       "text": "A.",
+       "at": 10.42
+      },
+      {
+       "text": "That",
+       "at": 11.24
+      },
+      {
+       "text": "is",
+       "at": 11.36
+      },
+      {
+       "text": "the",
+       "at": 11.46
+      },
+      {
+       "text": "pass",
+       "at": 11.6
+      },
+      {
+       "text": "with",
+       "at": 11.88
+      },
+      {
+       "text": "care",
+       "at": 12.1
+      },
+      {
+       "text": "sign.",
+       "at": 12.34
+      },
+      {
+       "text": "Not",
+       "at": 13.38
+      },
+      {
+       "text": "B.",
+       "at": 13.42
+      },
+      {
+       "text": "That",
+       "at": 14.2
+      },
+      {
+       "text": "is",
+       "at": 14.34
+      },
+      {
+       "text": "the",
+       "at": 14.44
+      },
+      {
+       "text": "do",
+       "at": 14.56
+      },
+      {
+       "text": "not",
+       "at": 14.7
+      },
+      {
+       "text": "pass",
+       "at": 14.94
+      },
+      {
+       "text": "sign.",
+       "at": 15.24
+      }
+     ],
+     "answerText": "The answer is C. No right turn.",
+     "answerWords": [
+      {
+       "text": "The",
+       "at": 16.743
+      },
+      {
+       "text": "answer",
+       "at": 16.923
+      },
+      {
+       "text": "is",
+       "at": 17.203
+      },
+      {
+       "text": "C.",
+       "at": 17.443
+      },
+      {
+       "text": "No",
+       "at": 18.263
+      },
+      {
+       "text": "right",
+       "at": 18.483
+      },
+      {
+       "text": "turn.",
+       "at": 18.703
+      }
+     ],
+     "answerExplain": "The picture in the red circle shows what you cannot do.",
+     "answerExplainWords": [
+      {
+       "text": "The",
+       "at": 20.043
+      },
+      {
+       "text": "picture",
+       "at": 20.243
+      },
+      {
+       "text": "in",
+       "at": 20.483
+      },
+      {
+       "text": "the",
+       "at": 20.723
+      },
+      {
+       "text": "red",
+       "at": 20.823
+      },
+      {
+       "text": "circle",
+       "at": 21.063
+      },
+      {
+       "text": "shows",
+       "at": 21.503
+      },
+      {
+       "text": "what",
+       "at": 21.823
+      },
+      {
+       "text": "you",
+       "at": 22.083
+      },
+      {
+       "text": "cannot",
+       "at": 22.243
+      },
+      {
+       "text": "do.",
+       "at": 22.543
+      }
+     ]
+    },
+    "source": {
+     "basis": "2B: R3-1 No Right Turn; distractors R4-2, R4-1 verified by name.",
+     "sources": [
+      "https://mutcd.fhwa.dot.gov/htm/2009r1r2/part2/part2b.htm"
+     ]
+    }
+   }
+  }
+ ]
+}
