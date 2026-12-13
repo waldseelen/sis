@@ -23,3 +23,14 @@ channels/*/episodes/*/05-exports/*
 !channels/*/episodes/.gitkeep
 !channels/*/.gitkeep
 workspace/
+
+# Factory state runtime locks, logs, and heavy job artifacts
+logs/*.jsonl
+state/.active_job.lock
+jobs/*/artifacts/*.mp4
+jobs/*/artifacts/*.wav
+jobs/*/01-raw/*
+jobs/*/02-cut/*
+jobs/*/03-graphics/*
+jobs/*/04-audio/*
+jobs/*/05-exports/*

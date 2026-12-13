@@ -1,0 +1,25 @@
+{
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Edit|Write|MultiEdit",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python -c \"import os,runpy,sys; p='core/scripts/stage_gate.py' if os.path.exists('core/scripts/stage_gate.py') else '../CONTENTY/scripts/stage_gate.py'; sys.argv=[p,'hook-check']; runpy.run_path(p,run_name='__main__')\""
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python -c \"import os,runpy,sys; p='core/scripts/stage_gate.py' if os.path.exists('core/scripts/stage_gate.py') else '../CONTENTY/scripts/stage_gate.py'; sys.argv=[p,'hook-check']; runpy.run_path(p,run_name='__main__')\""
+          }
+        ]
+      }
+    ]
+  }
+}
