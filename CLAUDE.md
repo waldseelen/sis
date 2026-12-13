@@ -38,5 +38,5 @@ Her aşama `stage_gate.py record` ile SHA-256 fişi (`jobs/<id>/receipts/<stage>
 ## §5. Kesin Yasaklar ve Kanal Koruması
 - **Bulut Sandbox & Chrome Hack Yasağı:** `/home/claude` içine kalıcı betik yazma; YouTube yüklemelerinde Chrome DOM hack / parçalama kullanma (`yt_upload.py` kullan).
 - **Kilit & Kural İhlali Yasağı:** `KILITLE` komutu olmadan `channels/*.json` değiştirme; ücretli ses/müzik (**ElevenLabs, Suno, Udio**) kullanma veya önerme; `core/` dosyalarını düzenleme; `git rm` ve `SACMA` karışımı yasak.
-- **Yalancı Doğrulama Yasağı:** Çalıştırmadığın kontrole "tamam" deme; her `PASS` iddiası fiş dosyasına dayanmalıdır. `channel.thumbnail_owner` dış araç ise kapağı kendin çizme.
+- **Yalancı Doğrulama & AI Slop Görsel Yasağı:** Çalıştırmadığın kontrole "tamam" deme; her `PASS` iddiası fiş dosyasına dayanmalıdır. Python PIL veya ham SVG ile profil/banner/kapak çizmek **kesinlikle yasaktır**; taban görsel `gen_image.py` ile metinsiz üretilir, yazı kompozisyonu `render_brand_kit.mjs` ile `channel.visual_brand` kilidine göre basılır. `channel.thumbnail_owner` dış araç ise kapağı kendin çizme.
 - **Kanal Disiplini:** Aynı kanala hem Shorts hem uzun atılmaz. Açıklamada tek VSL linki, başlık ≠ kapak kelimeleri, yayın `:15`/`:45` önerisi korunur. Araç 30 sn'den uzun takılırsa 2 satırda bildir.

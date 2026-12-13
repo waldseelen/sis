@@ -47,5 +47,16 @@
     "made_for_kids": false,
     "contains_synthetic_media": true,
     "token_path": ".secrets/stoic-discipline_token.json"
+  },
+  "visual_brand": {
+    "primary_hex": "#18181B",
+    "accent_hex": "#D4AF37",
+    "bg_hex": "#0A0A0B",
+    "ink_hex": "#F5F5F4",
+    "display_font": "Cinzel",
+    "body_font": "Inter",
+    "monogram": "SD",
+    "image_style": "dramatic chiaroscuro monochrome marble stoic bust and carved stone texture, deep shadows, gold rim light, museum editorial",
+    "banned_visuals": ["neon glow", "purple gradient", "clipart", "anime", "bright stock smiles", "text overlay"]
   }
 }

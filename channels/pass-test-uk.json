@@ -42,5 +42,16 @@
     "made_for_kids": false,
     "contains_synthetic_media": true,
     "token_path": ".secrets/pass-test-uk_token.json"
+  },
+  "visual_brand": {
+    "primary_hex": "#0B1F3A",
+    "accent_hex": "#F5C518",
+    "bg_hex": "#081221",
+    "ink_hex": "#F8FAFC",
+    "display_font": "Oswald",
+    "body_font": "Inter",
+    "monogram": "UK",
+    "image_style": "crisp UK road sign and British motorway photography, high contrast navy and amber, editorial realism",
+    "banned_visuals": ["neon glow", "purple gradient", "clipart", "cartoon cars", "text overlay"]
   }
 }

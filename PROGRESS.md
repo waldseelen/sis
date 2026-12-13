@@ -1,4 +1,11 @@
-## Current Gate Status (2026-12-13 — Phase 3 + 3-Agent Adversarial Audit)
+## Current Gate Status (2026-12-13 — Multi-Channel Brand Kit & Anti-Slop Visual Engine)
+
+- `CONTENTY/scripts/check_repo.py`: **PASS** exit 0 (35 Python + 2 MJS scripts, 0 `.sh`, 0 wikilinks, 0 leak tokens, 20 JSON valid)
+- `CONTENTY/scripts/gen_image.py --dry-run`: **PASS** exit 0 (resolves `channel.visual_brand.image_style` + `NO TEXT` anti-slop prompt)
+- `CONTENTY/scripts/render_brand_kit.mjs --dry-run`: **PASS** exit 0 across `profile` (`800x800`), `banner` (`2560x1440`), `thumbnail` (`1280x720`), 0 unreplaced tokens
+- `sis/channels/*.json`: 5 channels (`life-in-uk`, `meditasyon`, `pass-test-tx`, `pass-test-uk`, `stoic-discipline`) validated strict UTF-8 (no BOM) with distinct `visual_brand` locks
+
+## Earlier Gate Status (2026-12-13 — Phase 3 + 3-Agent Adversarial Audit)
 
 - `CONTENTY/scripts/check_repo.py`: **PASS** exit 0 (34 Python + 1 MJS scripts, 0 `.sh`, 0 wikilinks, 0 leak tokens incl. `sis`, 20 JSON valid)
 - `CONTENTY/scripts/doctor.py --json`: **PASS** exit 0 (`python` 3.12.10, `ffmpeg` 9.1, `ffprobe`, `node` v26.12.1)

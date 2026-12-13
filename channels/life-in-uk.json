@@ -42,5 +42,16 @@
     "made_for_kids": false,
     "contains_synthetic_media": true,
     "token_path": ".secrets/life-in-uk_token.json"
+  },
+  "visual_brand": {
+    "primary_hex": "#0F2537",
+    "accent_hex": "#C8102E",
+    "bg_hex": "#091521",
+    "ink_hex": "#F8FAFC",
+    "display_font": "Playfair Display",
+    "body_font": "Inter",
+    "monogram": "LU",
+    "image_style": "editorial British architecture and historic London landmark photography, deep navy and crimson accents, timeless documentary look",
+    "banned_visuals": ["neon glow", "purple gradient", "clipart", "glossy 3D icons", "text overlay"]
   }
 }

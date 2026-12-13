@@ -1,30 +1,34 @@
 # Hoş Geldin — Stüdyo Kullanım Kartı
 
-Burada hiçbir kod, ayar, klasör veya program bilmene gerek yok. Ne üretmek istiyorsan yapay zekâ asistanına **normal günlük Türkçe ile yazman yeterli** — araştırmadan sese, kurgudan kontrole ve önizlemeyi bilgisayarda açmaya kadar her adımı o halleder.
+Burada hiçbir kod, ayar veya klasör bilmene gerek yok. Tek kural: **her yeni video işi için yeni bir sohbet aç** ve aşağıdaki 6 kısa komutu ya da sade Türkçe istekleri yaz.
 
 ---
 
-## Asistana Yazabileceğin Hazır İstekler
+## 6 Kısa Komut (Sadece Bunları Yazman Yeterli)
+- **`DURUM`** → Tüm kanalların ve bekleyen işlerin 5 satırlık özetini verir.
+- **`YENI <kanal> <konu>`** → Yeni bölüm açar ve güncel resmî kaynakları doğrular (ör. `YENI pass-test-uk 2026 UK Mock 3`).
+- **`DEVAM`** → Kuyruktaki aktif işin sıradaki aşamasını rapor vermeden doğrudan yapar.
+- **`KONTROL`** → Aktif işin ses, görüntü ve başlık/kapak testlerini çalıştırıp `PASS/FAIL` tablosu verir.
+- **`KILITLE <kanal> <ayar>`** → Ses, şablon veya kanal kuralını kalıcı olarak kilitler.
+- **`TEMIZLE`** → Açık önizlemeleri/sekmeleri kapatır ve kuyruğu temizler.
 
-- **Genel Bakış:**
-  > *"Tüm kanallarımın durumunu göster, bu hafta hangi 3 videoyu yapalım?"*
-- **Stoic Kanalı — Rakip Videosundan Yeni Özgün Bölüm:**
-  > *"Şu YouTube linkini incele, konusundan Stoic kanalımız için tamamen özgün yeni bir İngilizce video, kapak önerisi ve başlık hazırla: [link]"*
+---
+
+## Hazır Doğal İstek Örnekleri
+- **Kanal Profili, Banner & Kapak Seti:**
+  > *"Stoic Discipline ve Pass Test UK kanalları için kanal kimliğine uygun temiz profil fotoğrafı, banner ve kapak hazırla."*
+- **Stoic Kanalı — Rakip Videosundan Özgün Bölüm:**
+  > *"Şu linki incele, konusundan Stoic kanalımız için tamamen özgün yeni bir İngilizce video ve kapak hazırla: [link]"*
 - **Stoic / Meditasyon — 1, 3 veya 8 Saatlik Sözsüz Video:**
-  > *"Stoic kanalına 3 saatlik sözsüz, sakin bir meditasyon videosu hazırla ve bitince bana önizlemesini aç."*
-- **Ehliyet (`pass test`) Kanalı:**
-  > *"Ehliyet kanalımız için ABD yaşlı sürücülere yönelik yeni bir yazılı sınav pratik videosu başlat."*
-- **Çoklu Kanal Planlama:**
-  > *"Stoic ve Ehliyet kanalları için önümüzdeki 2 haftanın video fikirlerini çıkar."*
-- **YouTube Taslak Yükleme:**
-  > *"Hazırladığın videoyu YouTube'a gizli taslak olarak yükle, yayın saatini çeyrek geçeye göre öner."*
+  > *"Stoic kanalına 3 saatlik sözsüz, sakin bir meditasyon videosu hazırla ve bitince önizlemesini aç."*
+- **YouTube Gizli Taslak Yükleme:**
+  > *"Hazırladığın videoyu YouTube'a gizli taslak olarak yükle, yayın saatini çeyrek geçeye göre ayarla."*
 
 ---
 
-## Senin Bilmen Gereken Sadece 5 Altın Kural
-
-1. **Onayın Olmadan Yayınlanmaz:** Asistan hiçbir videoyu senin son onayın olmadan herkese açık yayınlamaz; her zaman önce **gizli taslak** olarak yükler.
-2. **Shorts ve Uzun Videolar Ayrı Kanalda:** Aynı kanala hem kısa (Shorts) hem uzun video atılmaz — asistan bunu senin yerine korur.
-3. **Yayın Sonrası Sabır:** Video yayınlandıktan sonra kendi hesabından açıp 5–10 saniye izleyip kapatma ve ilk **2–3 hafta** başlık/kapak değiştirme.
-4. **Ekstra Ücretli Uygulama Yok:** ElevenLabs, Suno, Udio gibi ücretli ses/müzik uygulamaları kullanmıyoruz; asistan her şeyi ücretsiz ve telifsiz araçlarla halleder.
-5. **Giriş Ekranı Çıkarsa:** YouTube veya Google hesabına giriş ekranı / doğrulama kodu çıkarsa sadece girişi sen yap ve *"girdim, devam et"* yaz — gerisini asistan tamamlar.
+## Bilmen Gereken 5 Altın Kural
+1. **Onayın Olmadan Yayınlanmaz:** Hiçbir video senin son onayın olmadan herkese açık (`public`) yapılmaz; her zaman önce **gizli taslak** yüklenir.
+2. **Shorts ve Uzun Videolar Ayrı Kanalda:** Aynı kanala hem kısa (Shorts) hem uzun video atılmaz.
+3. **Sıfır Ucuz Çizim / AI Slop:** Asistan profil, banner ve kapaklarda kendi başına basit çizim yapamaz; her kanalın kendi kilitli renk ve tasarım dilini kullanır.
+4. **Ekstra Ücretli Uygulama Yok:** ElevenLabs, Suno, Udio kullanılmaz; her şey ücretsiz ve telifsiz araçlarla hazırlanır.
+5. **Giriş Ekranı Çıkarsa:** YouTube/Google giriş ekranı çıkarsa sadece girişi yapıp *"girdim, devam et"* yaz — gerisini asistan tamamlar.

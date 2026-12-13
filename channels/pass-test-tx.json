@@ -47,5 +47,16 @@
     "made_for_kids": false,
     "contains_synthetic_media": true,
     "token_path": ".secrets/pass-test-tx_token.json"
+  },
+  "visual_brand": {
+    "primary_hex": "#111827",
+    "accent_hex": "#DC2626",
+    "bg_hex": "#090D16",
+    "ink_hex": "#F9FAFB",
+    "display_font": "Bebas Neue",
+    "body_font": "Inter",
+    "monogram": "TX",
+    "image_style": "Texas highway asphalt and official US MUTCD warning sign photography, sharp daylight contrast, slate and red",
+    "banned_visuals": ["neon glow", "purple gradient", "clipart", "cartoon vehicles", "text overlay"]
   }
 }

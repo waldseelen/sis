@@ -42,5 +42,16 @@
     "made_for_kids": false,
     "contains_synthetic_media": true,
     "token_path": ".secrets/meditasyon_token.json"
+  },
+  "visual_brand": {
+    "primary_hex": "#162229",
+    "accent_hex": "#C28B59",
+    "bg_hex": "#0D1418",
+    "ink_hex": "#EFECE6",
+    "display_font": "Cormorant Garamond",
+    "body_font": "Inter",
+    "monogram": "MD",
+    "image_style": "calm atmospheric night nature, misty forest, gentle rain on dark water, warm candlelight amber highlights, serene 4K film still",
+    "banned_visuals": ["neon glow", "purple gradient", "clipart", "harsh contrast", "text overlay"]
   }
 }
