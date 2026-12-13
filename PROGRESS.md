@@ -1,4 +1,18 @@
-## Current Gate Status (2026-11-24)
+## Current Gate Status (2026-12-13)
+
+- `CONTENTY/scripts/check_repo.py`: **PASS** exit 0 (33 Python + 1 MJS scripts, 0 `.sh`, 0 wikilinks, 0 leak tokens, 20 JSON valid)
+- `CONTENTY/scripts/doctor.py --json`: **PASS** exit 0 (`python` 3.12.10, `ffmpeg` 9.1, `ffprobe`, `node` v26.12.1)
+- `sis/scripts/studio_status.py --json`: **PASS** exit 0 (12/12 channels parsed)
+- `sis/.claude/settings.json` hook guard (`stage_gate.py hook-check`): **PASS** exit 2 (blocks unauthorized `channels/*.json` edits)
+- `sis/scripts/factory.py` E2E `pass-test-uk` pilot (`new` -> `data_ok` -> `audio_ok` -> `sample_ok` -> `qc_gate` -> `build_publish_pack` -> `social_qc` -> `yt_title_lint --strict` -> `yt_upload --dry-run` -> `check`): **PASS** exit 0 (`all_gates_passed=True`, `privacy=private`, `notify=False`, `paidPlacement=False`, 4/4 SHA-256 receipts verified)
+
+## 2026-12-13 — Phase 1 & Phase 2: Fail-Closed Harness, Multi-Channel Locks & E2E Pilot Proof
+
+- **Touched areas**: Replaced `CLAUDE.md` with 42-line fail-closed operator constitution (`DEVAM`/`YENI`/`KILITLE`/`KONTROL`/`DURUM`/`TEMIZLE`, 1-job-per-session), added `.claude/settings.json` (`PreToolUse`/`Stop` channel lock guard), `channels/{pass-test-uk,pass-test-tx,stoic-discipline}.json`, `state/queue.json`, `scripts/factory.py` orchestrator, `OAUTH_KURULUM.md`, updated `scripts/setup.ps1` with `..\CONTENTY` sibling fallback + `doctor.py`, and extended `.gitignore` for `logs/*.jsonl`, `state/.active_job.lock`, and `jobs/*`.
+- **Evidence**: E2E synthetic `pass-test-uk` pilot passed `audio_verify.py`, `qc_gate.py` (30fps / 1920x1080 / -15.0 LUFS), `build_publish_pack.py`, `social_qc.py`, `yt_title_lint.py --strict`, `yt_upload.py --dry-run`, and `factory.py check` (4/4 SHA-256 receipts PASS).
+- **Remaining gaps**: Run one-time Google Cloud YouTube Data API v3 OAuth setup (`OAUTH_KURULUM.md`) and `scripts/bootstrap.ps1` + optional `faster-whisper`/`kokoro`/`google-api-python-client` on the target Windows machine before live production uploads.
+
+## Earlier Gate Status (2026-11-24)
 
 - `./scripts/sync_core.sh`: **PASS** exit 0 (`6be30541f1d6b247a33d799bcbae9966be7f9f55 core (heads/main)`)
 - `bash -n scripts/setup.sh scripts/sync_core.sh`: **PASS** exit 0

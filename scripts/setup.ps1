@@ -2,8 +2,7 @@
 .SYNOPSIS
   Link sis + core (CONTENTY) skills and plugins on Windows 11 for Antigravity, Claude Code, and OpenCode.
 .DESCRIPTION
-  Idempotent setup script. Uses Junctions/copies so Windows Developer Mode is NOT required.
-  Does NOT download AI models or install Python packages automatically.
+  Idempotent setup script. Uses core/ submodule if initialized, else sibling ..\CONTENTY fallback.
 #>
 param(
   [ValidateSet("antigravity", "claude", "opencode", "all")]
@@ -13,10 +12,15 @@ param(
 $ErrorActionPreference = "Stop"
 $Root = (Resolve-Path (Join-Path $PSScriptRoot "..")).Path
 $Core = Join-Path $Root "core"
-
 if (-not (Test-Path (Join-Path $Core "skills"))) {
-  Write-Error "core/ alt modulu bos gorunuyor. Once calistir: git submodule update --init --recursive"
-  exit 1
+  $SiblingCore = Join-Path (Split-Path $Root -Parent) "CONTENTY"
+  if (Test-Path (Join-Path $SiblingCore "skills")) {
+    $Core = $SiblingCore
+    Write-Host "Bilgi: core/ bos oldugu icin kardes motor kullaniliyor -> $Core"
+  } else {
+    Write-Error "CONTENTY motoru bulunamadi. Once calistir: git submodule update --init --recursive"
+    exit 1
+  }
 }
 
 function Ensure-JunctionOrCopy {
@@ -70,4 +74,8 @@ switch ($Target) {
   }
 }
 
-Write-Host "Not: Hicbir AI modeli veya pip paketi otomatik indirilmedi (playbooks/tts-and-music-stack.md)."
+$DoctorScript = Join-Path $Core "scripts\doctor.py"
+if (Test-Path $DoctorScript) {
+  Write-Host "Ortam saglik kontrolu calistiriliyor (doctor.py)..."
+  python $DoctorScript
+}
