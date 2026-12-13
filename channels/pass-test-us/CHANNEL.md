@@ -1,0 +1,13 @@
+# Pass Test US (`pass-test-us`)
+
+- **Durum:** `active`
+- **Format Kilidi:** `long-only`
+- **Dil:** İngilizce (`en`)
+- **Üretim Modu:** `spoken-essay` (ABD eyalet yazılı ehliyet sınav soruları — Texas, California, Florida vb.)
+- **Ses Motoru:** `kokoro` (`am_onyx`, `speed: 1.0`)
+- **Hedef Loudness:** `-16..-14 LUFS`, `<= -1.0 dBTP` | **Video:** `1920x1080`, `30 fps`
+
+## Sınırlar & Doğrulama Kuralları
+1. **Resmî Kaynak Kilidi:** Yalnızca ilgili eyaletin güncel resmî el kitabı (Texas DPS, California DMV, Florida FLHSMV, FHWA MUTCD) kullanılır; ikincil/eski kaynak yasaktır.
+2. **Çoklu AI Teftişi (`data_ok`):** Her soru, şık ve kısa açıklama üretimden önce çoklu model doğrulamasından (`fact_check.py`) geçer; çelişkili veya doğrulanamayan soru eklenmez.
+3. **Görsel & Anti-AI-Slop:** PIL/ham SVG çizim yasaktır; taban görsel `gen_image.py` (metinsiz), tipografi `render_brand_kit.mjs` / `render_carousel.mjs` (`--canary 2` taşma kapısı) ile üretilir.

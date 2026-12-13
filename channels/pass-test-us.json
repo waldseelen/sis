@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
-  "channel_id": "pass-test-tx",
-  "display_name": "Pass Test Texas (DPS & MUTCD)",
+  "channel_id": "pass-test-us",
+  "display_name": "Pass Test US",
   "lang": "en",
   "video": {
     "fps": 30,
@@ -28,17 +28,27 @@
       "edition_date": "2026-01"
     },
     {
+      "name": "California DMV Driver Handbook",
+      "url": "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/",
+      "edition_date": "2026-01"
+    },
+    {
+      "name": "Florida FLHSMV Official Driver License Handbook",
+      "url": "https://www.flhsmv.gov/resources/handbooks-manuals/",
+      "edition_date": "2026-01"
+    },
+    {
       "name": "FHWA MUTCD 11th Edition",
       "url": "https://mutcd.fhwa.dot.gov/kno_11th_Edition.htm",
       "edition_date": "2023-12"
     }
   ],
   "vidiq_rules": [
-    "Title <= 60 chars with Texas DPS or MUTCD keyword in first 40 chars",
+    "Title <= 60 chars with state/US DMV keyword in first 40 chars",
     "Thumbnail text 1-4 words max and never duplicate title words",
-    "First 2 description lines summarize the official 2026 Texas test scope",
+    "All questions, options, and short explanations must pass multi-model fact_check.py",
     "Include chapters starting at 00:00 with >= 3 sections",
-    "Keep Question N/30 badge and difficulty label consistent on every slide"
+    "Keep Question N/Total badge and difficulty label consistent on every slide"
   ],
   "youtube": {
     "category_id": "27",
@@ -46,7 +56,7 @@
     "notify_subscribers": false,
     "made_for_kids": false,
     "contains_synthetic_media": true,
-    "token_path": ".secrets/pass-test-tx_token.json"
+    "token_path": ".secrets/pass-test-us_token.json"
   },
   "visual_brand": {
     "primary_hex": "#111827",
@@ -55,8 +65,15 @@
     "ink_hex": "#F9FAFB",
     "display_font": "Bebas Neue",
     "body_font": "Inter",
-    "monogram": "TX",
-    "image_style": "Texas highway asphalt and official US MUTCD warning sign photography, sharp daylight contrast, slate and red",
-    "banned_visuals": ["neon glow", "purple gradient", "clipart", "cartoon vehicles", "text overlay"]
+    "monogram": "US",
+    "image_style": "US highway editorial photography and official MUTCD road sign realism, high contrast slate and crimson, clean negative space on left",
+    "banned_visuals": [
+      "no PIL or raw SVG illustrations",
+      "no neon glow",
+      "no purple gradient",
+      "no clipart or cartoon cars",
+      "no text baked into base image",
+      "no backdrop-filter blur"
+    ]
   }
 }

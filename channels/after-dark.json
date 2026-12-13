@@ -1,0 +1,64 @@
+{
+  "schema_version": "1.0.0",
+  "channel_id": "after-dark",
+  "display_name": "After Dark",
+  "lang": "en",
+  "video": {
+    "fps": 30,
+    "width": 1920,
+    "height": 1080,
+    "profile": "youtube"
+  },
+  "audio": {
+    "lufs_min": -15.0,
+    "lufs_max": -13.0,
+    "true_peak_max": -1.0
+  },
+  "tts": {
+    "backend": "kokoro",
+    "voice": "am_onyx",
+    "speed": 1.0
+  },
+  "template_path": "templates/carousel/video-16x9.html",
+  "thumbnail_owner": "html_template",
+  "official_sources": [
+    {
+      "name": "CC0 / Royalty-Free R&B Instrumental Stems & Licensed Tracks",
+      "url": "https://freemusicarchive.org/",
+      "edition_date": "2026-01"
+    }
+  ],
+  "vidiq_rules": [
+    "Title <= 60 chars with R&B mood/genre and playlist duration",
+    "Thumbnail text <= 3 words with moody editorial typography and zero title repeats",
+    "Long-only channel: never upload Shorts",
+    "Verify seamless track transitions and zero copyright/Content ID conflicts",
+    "Schedule private draft 1-2h early at :15 or :45 before late-night peak"
+  ],
+  "youtube": {
+    "category_id": "10",
+    "default_language": "en",
+    "notify_subscribers": false,
+    "made_for_kids": false,
+    "contains_synthetic_media": true,
+    "token_path": ".secrets/after-dark_token.json"
+  },
+  "visual_brand": {
+    "primary_hex": "#1F131A",
+    "accent_hex": "#E09F3E",
+    "bg_hex": "#0B080C",
+    "ink_hex": "#F5EFE6",
+    "display_font": "Playfair Display",
+    "body_font": "Inter",
+    "monogram": "AD",
+    "image_style": "moody late-night urban R&B editorial photography, rainy city window reflections, warm tungsten bokeh, 35mm film grain aesthetic",
+    "banned_visuals": [
+      "no PIL or raw SVG illustrations",
+      "no cheap cyberpunk neon pink/cyan slop",
+      "no purple gradient",
+      "no clipart",
+      "no text baked into base image",
+      "no backdrop-filter blur"
+    ]
+  }
+}

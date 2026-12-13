@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "channel_id": "pass-test-uk",
-  "display_name": "Pass Test UK (Theory & Hazard)",
+  "display_name": "Pass Test UK",
   "lang": "en",
   "video": {
     "fps": 30,
@@ -26,14 +26,24 @@
       "name": "GOV.UK Official DVSA Theory Test & Highway Code",
       "url": "https://www.gov.uk/guidance/the-highway-code",
       "edition_date": "2026-01"
+    },
+    {
+      "name": "GOV.UK Life in the UK Official Test Guide",
+      "url": "https://www.gov.uk/life-in-the-uk-test",
+      "edition_date": "2026-01"
+    },
+    {
+      "name": "RSA Ireland Driver Theory Test (Planned Expansion)",
+      "url": "https://www.rsa.ie/services/learner-drivers/theory-test",
+      "edition_date": "2026-01"
     }
   ],
   "vidiq_rules": [
-    "Title <= 60 chars with UK test keyword in first 40 chars",
+    "Title <= 60 chars with UK Theory Test or Life in the UK keyword in first 40 chars",
     "Thumbnail text 1-4 words max and never duplicate title words",
-    "First 2 description lines summarize the exact mock test value",
+    "All questions, options, and short explanations must pass multi-model fact_check.py",
     "Include chapters starting at 00:00 with >= 3 sections",
-    "Keep Question N/50 badge and difficulty label consistent on every slide"
+    "Keep Question N/Total badge and difficulty label consistent on every slide"
   ],
   "youtube": {
     "category_id": "27",
@@ -51,7 +61,14 @@
     "display_font": "Oswald",
     "body_font": "Inter",
     "monogram": "UK",
-    "image_style": "crisp UK road sign and British motorway photography, high contrast navy and amber, editorial realism",
-    "banned_visuals": ["neon glow", "purple gradient", "clipart", "cartoon cars", "text overlay"]
+    "image_style": "crisp British motorway, official UK road sign, or historic UK documentary photography, deep navy and amber contrast, clean negative space on left",
+    "banned_visuals": [
+      "no PIL or raw SVG illustrations",
+      "no neon glow",
+      "no purple gradient",
+      "no clipart or cartoon cars",
+      "no text baked into base image",
+      "no backdrop-filter blur"
+    ]
   }
 }

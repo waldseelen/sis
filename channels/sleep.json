@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
-  "channel_id": "meditasyon",
-  "display_name": "Ambient & Deep Sleep Meditation",
+  "channel_id": "sleep",
+  "display_name": "Sleep",
   "lang": "en",
   "video": {
     "fps": 30,
@@ -23,25 +23,25 @@
   "thumbnail_owner": "html_template",
   "official_sources": [
     {
-      "name": "CC0 Ambient Audio Stems & Sleep Sound Library",
+      "name": "CC0 Ambient Stems & YouTube Audio Library",
       "url": "https://freesound.org/",
       "edition_date": "2026-01"
     }
   ],
   "vidiq_rules": [
-    "Title <= 60 chars stating duration (3 Hours / 8 Hours) and mood",
-    "Thumbnail text <= 3 words with calm dark atmospheric contrast",
+    "Title <= 60 chars stating format (Sleep Story / Meditation / Ambient) and duration",
+    "Thumbnail text <= 3 words with calm low-key contrast and zero title repeats",
     "Long-only channel: never upload Shorts",
-    "Single VSL link only in description; zero external social links",
+    "Zero harsh cuts, zero sudden loud peaks (strict -19..-17 LUFS, <= -1.0 dBTP)",
     "Schedule private draft 1-2h early at :15 or :45 before sleep peak"
   ],
   "youtube": {
-    "category_id": "10",
+    "category_id": "22",
     "default_language": "en",
     "notify_subscribers": false,
     "made_for_kids": false,
     "contains_synthetic_media": true,
-    "token_path": ".secrets/meditasyon_token.json"
+    "token_path": ".secrets/sleep_token.json"
   },
   "visual_brand": {
     "primary_hex": "#162229",
@@ -50,8 +50,15 @@
     "ink_hex": "#EFECE6",
     "display_font": "Cormorant Garamond",
     "body_font": "Inter",
-    "monogram": "MD",
-    "image_style": "calm atmospheric night nature, misty forest, gentle rain on dark water, warm candlelight amber highlights, serene 4K film still",
-    "banned_visuals": ["neon glow", "purple gradient", "clipart", "harsh contrast", "text overlay"]
+    "monogram": "SL",
+    "image_style": "calm atmospheric nocturnal nature, misty lake, gentle rain, soft warm lantern glow, low-key 4K cinematic film still",
+    "banned_visuals": [
+      "no PIL or raw SVG illustrations",
+      "no neon glow",
+      "no purple gradient",
+      "no harsh white backgrounds",
+      "no text baked into base image",
+      "no backdrop-filter blur"
+    ]
   }
 }

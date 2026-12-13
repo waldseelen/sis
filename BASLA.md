@@ -2,27 +2,17 @@
 
 Burada hiçbir kod, ayar veya klasör bilmene gerek yok. Tek kural: **her yeni video işi için yeni bir sohbet aç** ve aşağıdaki 6 kısa komutu ya da sade Türkçe istekleri yaz.
 
+Aktif 4 kanal: **`pass-test-us`** · **`pass-test-uk`** · **`sleep`** · **`after-dark`**
+
 ---
 
-## 6 Kısa Komut (Sadece Bunları Yazman Yeterli)
-- **`DURUM`** → Tüm kanalların ve bekleyen işlerin 5 satırlık özetini verir.
-- **`YENI <kanal> <konu>`** → Yeni bölüm açar ve güncel resmî kaynakları doğrular (ör. `YENI pass-test-uk 2026 UK Mock 3`).
+## 6 Kısa Komut
+- **`DURUM`** → 4 kanalın ve bekleyen işlerin 5 satırlık özetini verir.
+- **`YENI <kanal> <konu>`** → Yeni bölüm açar ve güncel resmî kaynakları doğrular.
 - **`DEVAM`** → Kuyruktaki aktif işin sıradaki aşamasını rapor vermeden doğrudan yapar.
 - **`KONTROL`** → Aktif işin ses, görüntü ve başlık/kapak testlerini çalıştırıp `PASS/FAIL` tablosu verir.
 - **`KILITLE <kanal> <ayar>`** → Ses, şablon veya kanal kuralını kalıcı olarak kilitler.
 - **`TEMIZLE`** → Açık önizlemeleri/sekmeleri kapatır ve kuyruğu temizler.
-
----
-
-## Hazır Doğal İstek Örnekleri
-- **Kanal Profili, Banner & Kapak Seti:**
-  > *"Stoic Discipline ve Pass Test UK kanalları için kanal kimliğine uygun temiz profil fotoğrafı, banner ve kapak hazırla."*
-- **Stoic Kanalı — Rakip Videosundan Özgün Bölüm:**
-  > *"Şu linki incele, konusundan Stoic kanalımız için tamamen özgün yeni bir İngilizce video ve kapak hazırla: [link]"*
-- **Stoic / Meditasyon — 1, 3 veya 8 Saatlik Sözsüz Video:**
-  > *"Stoic kanalına 3 saatlik sözsüz, sakin bir meditasyon videosu hazırla ve bitince önizlemesini aç."*
-- **YouTube Gizli Taslak Yükleme:**
-  > *"Hazırladığın videoyu YouTube'a gizli taslak olarak yükle, yayın saatini çeyrek geçeye göre ayarla."*
 
 ---
 

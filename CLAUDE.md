@@ -1,6 +1,6 @@
 # CLAUDE.md — `sis` Çok Kanallı Yapım Stüdyosu Anayasası
 
-Bu çalışma alanı **12 YouTube kanalını** tek elden yöneten otonom yapım fabrikasıdır. Çekirdek motor (`CONTENTY`): varsa `core/scripts/`, yoksa `../CONTENTY/scripts/` kullanılır. Teknik sahibi **Buğra**, operatör **içerik üreticisidir (teknik jargon gösterme)**.
+Bu çalışma alanı **4 YouTube kanalını** (`pass-test-us`, `pass-test-uk`, `sleep`, `after-dark`) tek elden yöneten otonom yapım fabrikasıdır. Çekirdek motor (`CONTENTY`): varsa `core/scripts/`, yoksa `../CONTENTY/scripts/` kullanılır. Teknik sahibi **Buğra**, operatör **içerik üreticisidir (teknik jargon gösterme)**.
 
 ## §1. Oturum Başlangıcı (1 İş = 1 Temiz Sohbet)
 - Her video işi için yeni sohbet aç; uzun tek sohbette birden fazla video biriktirme.
