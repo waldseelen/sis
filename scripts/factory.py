@@ -168,7 +168,7 @@ def _next_command(job_id: str, channel_id: str, current_stage: str, engine: Path
         "data_ok": f"python scripts/fact_check_sis.py --input {jdir}/00-source/questions.json --handbook {jdir}/00-source/handbook.pdf --channel {ch} --run-gemini --out-report {jdir}/05-exports/data_ok.json --json",
         "audio_ok": f"python {engine / 'audio_verify.py'} --manifest {jdir}/04-audio/tts/manifest.json --channel {ch} --out-report {jdir}/05-exports/audio_ok.json --json",
         "sample_ok": f"node {engine / 'render_carousel.mjs'} {jdir}/03-graphics/slides.json --format video-16x9 --canary 2 --out {jdir}/03-graphics/canary --json",
-        "rendered": f"python {engine / 'vrender.py'} {jdir}/06-metadata/edit.json {jdir}/05-exports/final.mp4",
+        "rendered": f"node {engine / 'render_carousel.mjs'} {jdir}/03-graphics/slides.json --format video-16x9 --out {jdir}/03-graphics/frames --json && python {engine / 'assemble.py'} --frames {jdir}/03-graphics/frames --manifest {jdir}/04-audio/tts/manifest.json --out {jdir}/05-exports/final.mp4 --channel {ch} --json",
         "qc_passed": f"python scripts/qc_sis.py {jdir}/05-exports/final.mp4 --channel {ch} --out-report {jdir}/05-exports/qc_video.json --json",
         "uploaded_private": f"python {engine / 'yt_upload.py'} --video {jdir}/05-exports/final.mp4 --title \"<TITLE>\" --channel {ch} --dry-run --json",
     }
